@@ -1,0 +1,341 @@
+[
+ {
+  "id": "mn-9-001",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "igaz-hamis",
+  "question": "A „4+1+1” jelölés szerint Hofstede eredeti négy dimenziójához külön az időorientáció és az engedékenység–korlátozás csatlakozik.",
+  "answer": true,
+  "explanation": "Az eredeti négy: hatalmi távolság, bizonytalanságkerülés, individualizmus–kollektivizmus, férfias–nőies értékek; a további kettő: hosszú távú időorientáció és engedékenység–korlátozás.",
+  "source": "3. ZH jegyzet 4.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-9-002",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "igaz-hamis",
+  "question": "Alacsony hatalmi távolságú kultúrában a tekintély a beosztással jár együtt.",
+  "answer": false,
+  "explanation": "Ez a nagy hatalmi távolság jellemzője (a hatalom tisztelete). Alacsony PDI-nél a tekintélyt az észlelt igazságossága vagy a személyes érdekek szerint értékelik (a hatalom tolerálása).",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-003",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "igaz-hamis",
+  "question": "Magas bizonytalanságkerülés esetén a társadalom tagjai elutasítóan viszonyulnak a változtatásokhoz és az újdonságokhoz.",
+  "answer": true,
+  "explanation": "Az alacsony UAI a bizonytalanság elfogadása: pozitív reakció a változásra.",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-9-004",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "igaz-hamis",
+  "question": "A MAS-dimenzió magas pontszáma a harmóniára törekvő, alacsony pontszáma a határozott társadalmakat jelöli.",
+  "answer": false,
+  "explanation": "Fordítva: magas pontszám = határozott (verseny, siker, pénz), alacsony = harmóniára törekvő (törődés, életminőség). A dimenzió 2023 októbere óta a „Motiváció a teljesítményre és sikerre” nevet viseli.",
+  "source": "3. ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-9-005",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "igaz-hamis",
+  "question": "A kollektivista kultúrákban a csoport vállal felelősséget a tagjaiért, és cserébe lojalitást vár.",
+  "answer": true,
+  "explanation": "Az individualista kultúrákban az emberek elsősorban saját magukkal és közvetlen családjukkal törődnek.",
+  "source": "3. ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-006",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "igaz-hamis",
+  "question": "A rövid távú, normatív időorientáció a szinte azonnali eredmények preferálását jelenti.",
+  "answer": true,
+  "explanation": "A hosszú távú, pragmatikus pólus hajlandó keményen dolgozni hosszú éveken át, és támogatja a takarékosságot; a normatív a hagyományokat őrzi.",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-007",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "igaz-hamis",
+  "question": "Az engedékeny (indulgence) kultúrákban a vágyak és impulzusok kontrollja viszonylag gyenge.",
+  "answer": true,
+  "explanation": "A korlátozó kultúrákban a vágyak és impulzusok nagyfokú korlátozása jellemző.",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-008",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "igaz-hamis",
+  "question": "A jegyzet szerint az USA-ra és Kanadára magas hatalmi távolság jellemző.",
+  "answer": false,
+  "explanation": "A dia szerint a nagy hatalmi távolság számos latin-amerikai és ázsiai országra jellemző; az USA-ra, Kanadára és a nyugat-európai országokra az alacsony.",
+  "source": "3. ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-009",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy cég új szoftvert vezet be. A munkatársak többsége halogatja az átállást, ragaszkodik a bevált eljárásokhoz, és újabb szabályzatokat követel. Hofstede melyik dimenziójának magas értékére utal ez leginkább?",
+  "options": [
+   "bizonytalanságkerülés (UAI)",
+   "hatalmi távolság (PDI)",
+   "individualizmus (IDV)",
+   "engedékenység (IVR)"
+  ],
+  "answer": "bizonytalanságkerülés (UAI)",
+  "explanation": "Az ismeretlentől való tartás, a negatív reakció a változásra és a szabályokhoz ragaszkodás a magas UAI jele.",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-010",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy csapatban a döntéseket kizárólag a vezető hozza, a beosztottak nem vitatják a szavát, mert a tekintély a pozícióval jár. Melyik dimenzió magas értéke jellemzi ezt?",
+  "options": [
+   "hatalmi távolság (PDI)",
+   "bizonytalanságkerülés (UAI)",
+   "hosszú távú időorientáció (LTO)",
+   "kollektivizmus (IDV alacsony értéke)"
+  ],
+  "answer": "hatalmi távolság (PDI)",
+  "explanation": "A tekintély pozícióhoz kötése a nagy hatalmi távolság (a hatalom tisztelete).",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-011",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy munkahelyen a kollégák lojálisak egymáshoz, és ennek fejében számítanak a csoport gondoskodására. Melyik pólusra utal ez?",
+  "options": [
+   "kollektivizmus",
+   "individualizmus",
+   "magas hatalmi távolság",
+   "rövid távú orientáció"
+  ],
+  "answer": "kollektivizmus",
+  "explanation": "A kollektivista kultúrában a csoport vállal felelősséget az egyénről a lojalitásért cserébe.",
+  "source": "3. ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-012",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy társadalom az iskolától a szervezeti életig a versenyt, a pénzt és a kiemelkedő eredményt tartja a siker mércéjének. Melyik MAS-pólusra utal ez?",
+  "options": [
+   "határozott (magas pontszám)",
+   "harmóniára törekvő (alacsony pontszám)",
+   "engedékeny",
+   "normatív"
+  ],
+  "answer": "határozott (magas pontszám)",
+  "explanation": "A magas MAS-pontszám jelzi, hogy a sikert a győztes, a legjobb határozza meg.",
+  "source": "3. ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-013",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy társadalom a takarékosságot és a hosszú éveken át tartó kemény munkát értékeli. Melyik LTO-pólusra utal ez?",
+  "options": [
+   "hosszú távú, pragmatikus orientáció",
+   "rövid távú, normatív orientáció",
+   "korlátozás",
+   "magas bizonytalanságkerülés"
+  ],
+  "answer": "hosszú távú, pragmatikus orientáció",
+  "explanation": "A hosszú távú pólus hajlandó keményen dolgozni hosszú éveken át; a rövid távú a hagyományt és a szinte azonnali eredményt kedveli.",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-9-014",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik jellemzi Hofstede szerint a korlátozó (restraint) kultúrát?",
+  "options": [
+   "a vágyak és impulzusok nagyfokú korlátozása",
+   "a vágyak és impulzusok kis mértékű korlátozása",
+   "a hagyományok mellőzése",
+   "az ismeretlentől való nagyfokú félelem"
+  ],
+  "answer": "a vágyak és impulzusok nagyfokú korlátozása",
+  "explanation": "Az IVR dimenzió azt méri, hogy az emberek milyen mértékben próbálják kontrollálni vágyaikat és impulzusaikat.",
+  "source": "3. ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-9-015",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Az A országra PDI = 80 és UAI = 30, a B országra PDI = 35 és UAI = 85. Melyik következtetés helyes?",
+  "options": [
+   "Az A országban a hatalom egyenlőtlen elosztását jobban elfogadják, a B országban az ismeretlen és a változás fenyegetőbb.",
+   "Az A országban kisebb a hatalmi távolság, a B országban pozitívabb a reakció a változásra.",
+   "Az A országban nagyobb a bizonytalanságkerülés, a B országban nagyobb a hatalmi távolság.",
+   "Mindkét országban hasonlóan fogadják el a hierarchiát, a különbség csak a bizonytalanságkerülésben van."
+  ],
+  "answer": "Az A országban a hatalom egyenlőtlen elosztását jobban elfogadják, a B országban az ismeretlen és a változás fenyegetőbb.",
+  "explanation": "Magasabb PDI: A; magasabb UAI: B. Magas PDI = a hatalom tisztelete, magas UAI = negatív reakció a változásra.",
+  "source": "3. ZH jegyzet 4.3 · 8.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-9-016",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Hofstede dimenzióiról! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A jegyzet az USA-t az alacsony hatalmi távolságú országok között említi.",
+    "answer": true
+   },
+   {
+    "text": "A magas hosszú távú orientáció az azonnali eredmények preferenciáját jelenti.",
+    "answer": false
+   },
+   {
+    "text": "A MAS korábbi, maszkulin–feminin elnevezése nem a nemek arányáról, hanem az értékekről (siker, verseny ↔ harmónia) szól.",
+    "answer": true
+   },
+   {
+    "text": "Az IVR a vágyak és impulzusok kontrolljának mértékét méri.",
+    "answer": true
+   },
+   {
+    "text": "Alacsony UAI mellett a változásra negatív a reakció.",
+    "answer": false
+   }
+  ],
+  "explanation": "A hosszú távú orientáció a kitartást, az azonnali eredmény a rövid távú pólust jelzi. Alacsony UAI: pozitív reakció a változásra.",
+  "source": "3. ZH jegyzet 4.2 · 4.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-9-017",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa Hofstede dimenzióinak pólusait a jellemzésükkel!",
+  "answer": [
+   [
+    "magas hatalmi távolság",
+    "a tekintély a pozícióval jár"
+   ],
+   [
+    "individualizmus",
+    "főként a saját és a szűk család érdekeivel foglalkoznak"
+   ],
+   [
+    "határozott (MAS magas)",
+    "verseny, siker, pénz, asszertivitás"
+   ],
+   [
+    "magas bizonytalanságkerülés",
+    "elutasító viszonyulás a változásokhoz és az újdonságokhoz"
+   ],
+   [
+    "hosszú távú orientáció",
+    "hajlandók keményen dolgozni hosszú éveken át"
+   ],
+   [
+    "korlátozás",
+    "a vágyak és impulzusok nagyfokú korlátozása"
+   ]
+  ],
+  "explanation": "A jellemzések a jegyzet 4.3 összefoglaló tábláját követik.",
+  "source": "3. ZH jegyzet 4.2 · 4.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-9-018",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa a rövidítéseket a dimenziók nevével!",
+  "answer": [
+   [
+    "PDI",
+    "hatalmi távolság"
+   ],
+   [
+    "UAI",
+    "bizonytalanságkerülés"
+   ],
+   [
+    "IDV",
+    "individualizmus–kollektivizmus"
+   ],
+   [
+    "MAS",
+    "motiváció a teljesítményre és sikerre (korábban férfias–nőies)"
+   ],
+   [
+    "LTO",
+    "hosszú távú időorientáció"
+   ],
+   [
+    "IVR",
+    "engedékenység–korlátozás"
+   ]
+  ],
+  "explanation": "A hat dimenzió: 4 (eredeti) + 1 (LTO) + 1 (IVR).",
+  "source": "3. ZH jegyzet 4.1 · 4.2",
+  "official": false,
+  "difficulty": 1
+ }
+]

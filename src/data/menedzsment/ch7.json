@@ -1,0 +1,708 @@
+[
+ {
+  "id": "mn-7-001",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "Vroom szerint a motivációs erő a P(E–T), a P(T–K) és a valencia szorzata.",
+  "answer": true,
+  "explanation": "A három tényező szorzata adja a motivációs erőt, ezért ha bármelyik nulla, a motivációs erő is nulla.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-7-002",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "Vroom elméletében a valencia értéke 0 és +1 között lehet.",
+  "answer": false,
+  "explanation": "A valencia −1 (egyáltalán nem vonzó) és +1 (nagyon vonzó) között mozog; a két valószínűség (P(E–T), P(T–K)) 0 és 1 közötti.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-003",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "Ha a dolgozó szerint a kitűzött teljesítmény elérhetetlen, a nagy értékű jutalom sem eredményez magas motivációs erőt.",
+  "answer": true,
+  "explanation": "A szorzat miatt P(E–T) ≈ 0 esetén a motivációs erő is közel nulla, hiába magas a valencia.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-004",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "Vroom elváráselmélete tartalomelmélet, mert a szükségletek fajtáit sorolja fel.",
+  "answer": false,
+  "explanation": "Vroom folyamatelmélet: azt írja le, hogyan alakul ki a motiváció a várakozásokból és a jutalom értékéből.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-005",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "igaz-hamis",
+  "question": "Adams szerint méltánytalanságot csak az okoz, ha a személy output–input aránya rosszabb, mint a referenciaszemélyé.",
+  "answer": false,
+  "explanation": "A jegyzet mindkét egyenlőtlenséget (OP/IP < OR/IR és OP/IP > OR/IR) méltánytalanságnak tekinti, és mindkettő reakciót válthat ki.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-006",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "igaz-hamis",
+  "question": "Az Adams-modellben a cím, a rang és a szabadidő output tényezőnek számít.",
+  "answer": true,
+  "explanation": "Output: fizetés, juttatások, beosztottak száma, cím, rang, státuszszimbólumok, munkafeladatok, szabadidő. Input: erőfeszítés, képzés, tapasztalat, lojalitás, kor.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-007",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "igaz-hamis",
+  "question": "Adams elmélete szerint a referenciaszemély csak a saját szervezeten belüli kolléga lehet.",
+  "answer": false,
+  "explanation": "A referenciaszemély velünk hasonló helyzetű, és a szervezeten belül és kívül is lehet.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-008",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "igaz-hamis",
+  "question": "A negatív megerősítés és a büntetés ugyanazt jelenti, mert mindkettő kellemetlen következményt alkalmaz.",
+  "answer": false,
+  "explanation": "A negatív megerősítés a kellemetlen következményt megszünteti, így a kívánt viselkedés ismétlését erősíti. A büntetés kellemetlen következményt kapcsol a cselekedethez, a nem kívánt viselkedés elhagyását célozza.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-009",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "igaz-hamis",
+  "question": "A kioltás lényege, hogy a vezető a nem kívánt, de szabályt nem sértő viselkedésre nem reagál, így az elveszti jelentőségét.",
+  "answer": true,
+  "explanation": "A kioltásnál a várt pozitív következmény elmarad, ezért a viselkedés idővel megszűnik.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-010",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "igaz-hamis",
+  "question": "A változó arányú megerősítés lényege, hogy a jutalom előre meghatározott időközönként érkezik.",
+  "answer": false,
+  "explanation": "Az előre meghatározott időközönkénti megerősítés a rögzített intervallumú. A változó arányú a változó számú munkáért, az eredményért jár.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-011",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "igaz-hamis",
+  "question": "A Porter–Lawler-modellben a teljesítmény kizárólag az erőfeszítéstől függ.",
+  "answer": false,
+  "explanation": "A teljesítményt az erőfeszítésen túl a képességek (4) és az érzékelt szerep (5) is befolyásolja.",
+  "source": "3. ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-012",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "igaz-hamis",
+  "question": "A belső (intrinzik) motivációban a viselkedés alapja az élvezet és az érdeklődés, nem a viselkedéstől elválasztható következmény.",
+  "answer": true,
+  "explanation": "A külső (extrinzik) motiváció az, amelynél a cselekvést a hozzá kapcsolódó, elválasztható következmény (jutalom, büntetés elkerülése) vezérli.",
+  "source": "3. ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-7-013",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "igaz-hamis",
+  "question": "Pink szerint a tudásmunkások motivációja az önállóságra, a szakmai igényességre és a céltudatosságra épül.",
+  "answer": true,
+  "explanation": "Ez a Motiváció 3.0 három eleme.",
+  "source": "3. ZH jegyzet 2.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-7-014",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "igaz-hamis",
+  "question": "Pink Motiváció 2.0 szintjét a jutalomra törekvés és a büntetéstől való tartózkodás vezérli.",
+  "answer": true,
+  "explanation": "A Motiváció 2.0 extrinzik. A biológiai és túlélési szükségletek a Motiváció 1.0-t jellemzik, a belső késztetés a 3.0-t.",
+  "source": "3. ZH jegyzet 2.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-015",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy kolléga biztos benne, hogy a cég kifizeti a jutalmat, ha teljesíti a célt, és a célt el is tudja érni. A jutalom viszont számára nem vonzó: extra hétvégi műszak lenne. Melyik Vroom-tényező alacsony vagy negatív?",
+  "options": [
+   "a valencia",
+   "a P(E–T), az erőfeszítés–teljesítmény kapcsolat",
+   "a P(T–K), a teljesítmény–következmény kapcsolat",
+   "a képességek és a feltételek"
+  ],
+  "answer": "a valencia",
+  "explanation": "A jutalom értéke a döntéshozó értékrendjében alacsony vagy negatív: ez a valencia. A két valószínűség magas, ezért a szorzat is a valencia miatt lesz kicsi vagy negatív.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-016",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik hármas lehet Vroom modelljében rendre a P(E–T), a P(T–K) és a V megengedett értéke?",
+  "options": [
+   "0,8; 0,5; −0,4",
+   "−0,2; 0,9; 0,5",
+   "0,7; 1,3; 0,5",
+   "1,2; 0,4; −2"
+  ],
+  "answer": "0,8; 0,5; −0,4",
+  "explanation": "A két valószínűség 0 és 1 közé esik, a valencia −1 és +1 közé. Csak az első hármasnál teljesül mindhárom feltétel.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-017",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik menedzseri tanulság következik Vroom elméletéből?",
+  "options": [
+   "Legyen felismerhető az összefüggés az erőfeszítés és a teljesítmény között, és legyenek a jutalmak a munkatársak számára értékesek.",
+   "A kompenzációs rendszer átlátható kell legyen, és a referenciaszemélyekkel összehasonlíthatóvá kell tenni.",
+   "A kívánt viselkedést közvetlenül a megjelenése után büntetéssel kell megerősíteni.",
+   "A magasabb szintű szükségletekre csak az alacsonyabb szintek kielégülése után érdemes építeni."
+  ],
+  "answer": "Legyen felismerhető az összefüggés az erőfeszítés és a teljesítmény között, és legyenek a jutalmak a munkatársak számára értékesek.",
+  "explanation": "Vroomnál az erőfeszítés–teljesítmény–jutalom lánc minden eleme számít, és a jutalmak értéke (valencia) hat a legerősebben. Az átláthatóság Adams, a hierarchia Maslow tanulsága.",
+  "source": "3. ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-018",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik reakció NEM a méltánytalanság csökkentésének a jegyzetben felsorolt módja?",
+  "options": [
+   "a szervezeti kultúra szintjeinek megváltoztatása",
+   "az output tényezők felértékelése vagy leértékelése",
+   "másik referenciaszemély választása",
+   "a munkahely elhagyása"
+  ],
+  "answer": "a szervezeti kultúra szintjeinek megváltoztatása",
+  "explanation": "A jegyzet szerint pszichológiai úton (output-értékelés, saját érzékelés torzítása) vagy akcióval (input/output módosítása, másik referenciaszemély, a munkahely elhagyása) csökkenthető a méltánytalanság.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-019",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Eszter és Márk azonos beosztásban, hasonló tapasztalattal dolgozik, de Márk jóval magasabb fizetést kap. Adams elmélete szerint mit érez Eszter?",
+  "options": [
+   "Az OP/IP < OR/IR helyzet miatt méltánytalanságot, ezért feszültséget és reakciót várhatunk.",
+   "Az OP/IP = OR/IR helyzet miatt méltányosságot.",
+   "Az OP/IP > OR/IR helyzet miatt kiváltságosnak érzi magát, így nincs feszültség.",
+   "Semmit, mert csak az abszolút fizetése számít."
+  ],
+  "answer": "Az OP/IP < OR/IR helyzet miatt méltánytalanságot, ezért feszültséget és reakciót várhatunk.",
+  "explanation": "Eszter output–input aránya a referenciaszemélyénél rosszabb, ez méltánytalanság. Adamsnál nem az abszolút összeg számít, hanem az arány a másikéhoz képest.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-020",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik az Adams-elmélet menedzseri tanulsága a jegyzet szerint?",
+  "options": [
+   "A kompenzációs rendszert átláthatóvá kell tenni, és tájékoztatni kell a dolgozókat az elveiről.",
+   "A jutalmakat mindig a legmagasabb valenciájú elemekre kell koncentrálni.",
+   "A dolgozókat egyénileg, a hierarchia szintje szerint kell motiválni.",
+   "A büntetést más megerősítéssel párhuzamosan kell alkalmazni."
+  ],
+  "answer": "A kompenzációs rendszert átláthatóvá kell tenni, és tájékoztatni kell a dolgozókat az elveiről.",
+  "explanation": "A korrekt tájékoztatás és az átlátható kompenzáció csökkenti a méltánytalanság érzését.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-7-021",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy műszakvezető úgy dönt, hogy az új kollégát, aki hónapok óta megbízhatóan dolgozik, a napi ellenőrzés helyett csak hetente ellenőrzi. Melyik megerősítési forma ez?",
+  "options": [
+   "negatív megerősítés",
+   "pozitív megerősítés",
+   "büntetés",
+   "kioltás"
+  ],
+  "answer": "negatív megerősítés",
+  "explanation": "A vezető egy kellemetlen következményt (a napi ellenőrzést) megszüntet a kívánt viselkedésért, így közvetve megerősíti azt. A büntetés kellemetlent adna.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-022",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy csapattag szabályt nem sértő, de figyelemfelkeltő megjegyzésekkel zavarja az értekezletet. A vezető tudatosan nem reagál rá, és a megjegyzések idővel elmaradnak. Melyik forma ez?",
+  "options": [
+   "kioltás",
+   "büntetés",
+   "negatív megerősítés",
+   "pozitív megerősítés"
+  ],
+  "answer": "kioltás",
+  "explanation": "A kioltásnál a várt pozitív következmény (figyelem) elmarad, ezért a nem kívánt viselkedés elveszti jelentőségét.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-023",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik állítás igaz a megerősítés négy formájáról?",
+  "options": [
+   "A pozitív és a negatív megerősítés egyaránt a kívánt viselkedés ismétlését célozza.",
+   "A büntetés kellemetlen következmény megszüntetésével erősít meg egy kívánt viselkedést.",
+   "A kioltás kellemes következményt ad a nem kívánt viselkedésért.",
+   "A negatív megerősítés kellemetlen következményt kapcsol a nem kívánt viselkedéshez."
+  ],
+  "answer": "A pozitív és a negatív megerősítés egyaránt a kívánt viselkedés ismétlését célozza.",
+  "explanation": "Pozitív: kellemeset ad; negatív: kellemetlent szüntet meg; mindkettő a kívánt viselkedés ismétlését célozza. A büntetés kellemetlent ad, a kioltás nem reagál, ezek a nem kívánt viselkedés elhagyását célozzák.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-024",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy értékesítési cégnél minden 20. összeszerelt készülék után extra jutalom jár. Melyik megerősítési ütemezés ez?",
+  "options": [
+   "fix arányú",
+   "rögzített intervallumú",
+   "változó intervallumú",
+   "változó arányú"
+  ],
+  "answer": "fix arányú",
+  "explanation": "Az arány a teljesítések számához kötődik, a fix arány meghatározott számú teljesítést jelent, az időtől függetlenül.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-025",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy igazgató nem előre jelzett időpontokban látogatja meg az üzemet, és ilyenkor elismeri a jól dolgozókat. Melyik ütemezés ez?",
+  "options": [
+   "változó intervallumú",
+   "rögzített intervallumú",
+   "fix arányú",
+   "változó arányú"
+  ],
+  "answer": "változó intervallumú",
+  "explanation": "Az időhöz kötött megerősítés intervallumos; mivel az időpontok előre nem ismertek, változó.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-026",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "A Porter–Lawler-modell melyik eleme kapcsolódik Adams méltányosságelméletéhez?",
+  "options": [
+   "a méltányosság érzete (8)",
+   "az intrinzik jutalom (7a)",
+   "az erőfeszítés–következmény becsült valószínűsége (2)",
+   "az érzékelt szerep (5)"
+  ],
+  "answer": "a méltányosság érzete (8)",
+  "explanation": "A modell 8. eleme, a méltányosság érzete befolyásolja, hogy a jutalmakból elégedettség lesz-e. A 7a–7b Herzberget, az 1–2. elem Vroomot idézi.",
+  "source": "3. ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-027",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy kutatócsoport komplex, egyértelmű megoldás nélküli feladaton dolgozik. Mi várható a külső ösztönzők (jutalom, büntetés) erősítésétől a felkészítő szerint?",
+  "options": [
+   "a teljesítmény romolhat, mert a külső ösztönző a belső motiváció ellen hat",
+   "a teljesítmény mindenképp javul, mert a jutalom a legerősebb motivátor",
+   "a teljesítmény nem változik, mert a kreatív munkát semmi sem befolyásolja",
+   "a belső motiváció kialakulása felgyorsul"
+  ],
+  "answer": "a teljesítmény romolhat, mert a külső ösztönző a belső motiváció ellen hat",
+  "explanation": "Az oktató kiemelte, hogy a tudásmunkások komplex feladatainál a külső ösztönzők rontják a teljesítményt. Ilyenkor az önállóság, a szakmai igényesség és a céltudatosság számít.",
+  "source": "3. ZH jegyzet 2.5 · 2.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-028",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Pink szerint melyik három elem alkotja a Motiváció 3.0-t a tudásmunkásoknál?",
+  "options": [
+   "önállóság, szakmai igényesség, céltudatosság",
+   "biztonság, fizetés, státusz",
+   "jutalom, büntetés, ellenőrzés",
+   "teljesítmény, hatalom, társulás"
+  ],
+  "answer": "önállóság, szakmai igényesség, céltudatosság",
+  "explanation": "A harmadik válasz a Motiváció 2.0, az utolsó McClelland motívumai.",
+  "source": "3. ZH jegyzet 2.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-7-029",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Adams elméletéről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "Az OP/IP > OR/IR helyzet is méltánytalanságot jelent.",
+    "answer": true
+   },
+   {
+    "text": "Az erőfeszítés és a képzés output tényező.",
+    "answer": false
+   },
+   {
+    "text": "A fizetés és a juttatások output tényezők.",
+    "answer": true
+   },
+   {
+    "text": "Az alulértékelt személy csökkentheti az erőfeszítését, vagy emelést kérhet.",
+    "answer": true
+   },
+   {
+    "text": "A méltányosságot a dolgozó kizárólag az abszolút bére alapján ítéli meg.",
+    "answer": false
+   }
+  ],
+  "explanation": "Az erőfeszítés és a képzés input tényező. Adamsnál a ráfordítás–jutalom arány, a referenciaszemélyhez viszonyítva számít.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-030",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat az Adams-féle méltányosságelmélet inputtényezőiről, a méltánytalanság következményeiről és tanulságairól! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A méltánytalanság csak akkor vált ki reakciót, ha a személy kevesebbet kap a referenciaszemélynél.",
+    "answer": false
+   },
+   {
+    "text": "A tapasztalat és a lojalitás input tényező.",
+    "answer": true
+   },
+   {
+    "text": "Az elmélet menedzseri tanulsága az átlátható kompenzációs rendszer.",
+    "answer": true
+   },
+   {
+    "text": "A méltányosság-érzékenység minden emberben ugyanolyan.",
+    "answer": false
+   },
+   {
+    "text": "A saját érzékelés tudatos torzítása a méltánytalanság csökkentésének pszichológiai útja.",
+    "answer": true
+   }
+  ],
+  "explanation": "A felkészítő szerint a méltányosság-érzékenység emberenként más, és a felülértékelés sem mindenkit hagy hidegen.",
+  "source": "3. ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-031",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Vroomról és a Porter–Lawler-modellről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "Vroom szerint ha bármelyik tényező nulla, a motivációs erő is nulla.",
+    "answer": true
+   },
+   {
+    "text": "A P(T–K) értéke −1 és +1 között lehet.",
+    "answer": false
+   },
+   {
+    "text": "A valencia a jutalom értékét fejezi ki a döntéshozó értékrendje szerint.",
+    "answer": true
+   },
+   {
+    "text": "A Porter–Lawler-modellben a 7a jelöli a belső (intrinzik) jutalmat.",
+    "answer": true
+   },
+   {
+    "text": "A Porter–Lawler-modellben a méltányosság érzete (8) közvetlenül a teljesítményt határozza meg.",
+    "answer": false
+   }
+  ],
+  "explanation": "A P(T–K) 0 és 1 közötti. A méltányosság érzete a jutalom és az elégedettség kapcsolatát módosítja, nem a teljesítményt.",
+  "source": "3. ZH jegyzet 2.1 · 2.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-032",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat a megerősítésről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A pozitív és a negatív megerősítés egyaránt a kívánt viselkedés ismétlését célozza.",
+    "answer": true
+   },
+   {
+    "text": "A büntetés kellemetlen következmény megszüntetésével erősíti a viselkedést.",
+    "answer": false
+   },
+   {
+    "text": "A változó intervallumú megerősítés példája a meglepetésszerű ellenőrzés.",
+    "answer": true
+   },
+   {
+    "text": "A fix arányú megerősítés előre meghatározott időközönként történik.",
+    "answer": false
+   },
+   {
+    "text": "A kioltásnál a várt pozitív következmény elmarad.",
+    "answer": true
+   }
+  ],
+  "explanation": "A büntetés kellemetlent ad. A fix arány a teljesítések számához, nem az időhöz kötődik.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-033",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa a vezetői reakciókat a megerősítés megfelelő formájával vagy ütemezésével!",
+  "answer": [
+   [
+    "A vezető dicséretet és prémiumot ad a határidőre elkészült munkáért",
+    "pozitív megerősítés"
+   ],
+   [
+    "A vezető megszünteti a napi kötelező jelentést a megbízhatóan dolgozó kollégánál",
+    "negatív megerősítés"
+   ],
+   [
+    "A vezető írásbeli figyelmeztetést ad a többszörös hibáért",
+    "büntetés"
+   ],
+   [
+    "A vezető nem reagál a kolléga szabályt nem sértő, figyelemfelhívó megjegyzéseire",
+    "kioltás"
+   ],
+   [
+    "Minden hónap 5-én bérkifizetés",
+    "rögzített intervallumú megerősítés"
+   ],
+   [
+    "Minden 25. legyártott darab után prémium jár",
+    "fix arányú megerősítés"
+   ]
+  ],
+  "explanation": "Az első négy sorban azt kell eldönteni, hogy a vezető kívánt vagy nem kívánt viselkedésre reagál, és ad vagy elvesz/elmarad-e. Az utolsó kettő az ütemezés: idő (intervallum) vagy darabszám (arány).",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-034",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "parositas",
+  "points": 4,
+  "question": "Párosítsa a megerősítési ütemezéseket a példákkal!",
+  "answer": [
+   [
+    "Rögzített intervallumú",
+    "minden hét végén fizetés"
+   ],
+   [
+    "Változó intervallumú",
+    "meglepetésszerű vezetői ellenőrzéskor elismerés"
+   ],
+   [
+    "Fix arányú",
+    "minden 10. eladott gép után jutalom"
+   ],
+   [
+    "Változó arányú",
+    "dicséret a kiváló munkáért"
+   ]
+  ],
+  "explanation": "Az intervallum az időhöz, az arány a teljesítéshez kötődik; rögzített = előre ismert, változó = kiszámíthatatlan.",
+  "source": "3. ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-7-035",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa a folyamatelméleteket és kapcsolódó fogalmakat a lényegükkel!",
+  "answer": [
+   [
+    "Vroom",
+    "a motivációs erő a várakozások és a jutalom értékének szorzata"
+   ],
+   [
+    "Adams",
+    "a ráfordítás–jutalom arány összehasonlítása a referenciaszeméllyel"
+   ],
+   [
+    "Skinner",
+    "a következmények alakítják a viselkedést"
+   ],
+   [
+    "Porter–Lawler",
+    "kilenc elemű modell, benne több elmélet tartalmi elemeivel"
+   ],
+   [
+    "Pink",
+    "Motiváció 1.0-tól 3.0-ig"
+   ],
+   [
+    "külső (extrinzik) motiváció",
+    "a viselkedéstől elválasztható következmény miatti cselekvés"
+   ]
+  ],
+  "explanation": "A hat fogalom a 2. fejezet fő elemeit fedi le; mindegyiknek más a kulcsgondolata.",
+  "source": "3. ZH jegyzet 2.1 · 2.2 · 2.3 · 2.4 · 2.5 · 2.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-7-036",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "parositas",
+  "points": 4,
+  "question": "Párosítsa a Porter–Lawler-modell elemeit azzal az elmélettel, amelyhez kapcsolódnak!",
+  "answer": [
+   [
+    "az ellenszolgáltatás értéke és az erőfeszítés–következmény valószínűsége",
+    "Vroom"
+   ],
+   [
+    "az intrinzik és az extrinzik jutalom",
+    "Herzberg"
+   ],
+   [
+    "a méltányosság érzete",
+    "Adams"
+   ],
+   [
+    "a belső jutalom elemei (teljesítmény, hatalom, társulás)",
+    "McClelland"
+   ]
+  ],
+  "explanation": "A jegyzet szerint a modell Maslow, Herzberg, McClelland, Vroom és Adams tartalmi elemeit is magában foglalja.",
+  "source": "3. ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 3
+ }
+]

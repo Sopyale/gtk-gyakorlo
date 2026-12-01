@@ -66,7 +66,7 @@ export default function QuestionCard({ q, feedback, onAnswer, onOverride, onNext
   const [written, setWritten] = useState(false);
   // Relációanalízis keeps the fixed A–E order of the ZH.
   const options = useMemo(() => (q.type === 'relacio' ? Object.keys(RELACIO) : q.options ? shuffle(q.options) : null), [q]);
-  const rights = useMemo(() => (q.type === 'parositas' ? shuffle(q.answer.map(([, r]) => r)) : null), [q]);
+  const rights = useMemo(() => (q.type === 'parositas' ? shuffle([...q.answer.map(([, r]) => r), ...(q.extra ?? [])]) : null), [q]);
   const nextRef = useRef(null);
   const stemRef = useRef(null);
   const answered = response !== null;
@@ -154,6 +154,7 @@ export default function QuestionCard({ q, feedback, onAnswer, onOverride, onNext
 
       {q.type === 'parositas' && (
         <form className="match" onSubmit={(e) => { e.preventDefault(); if (canSubmitPairs) submit(pairs); }}>
+          {q.extra && <p className="multi-hint">A válaszok közé néhány nem odatartozó is be van keverve; nem mindegyiket kell felhasználni.</p>}
           {q.answer.map(([left]) => {
             const ok = answered && feedback ? pairs[left] === q.answer.find(([l]) => l === left)[1] : null;
             return (

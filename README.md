@@ -5,7 +5,7 @@ calculation tasks in 23 task types, a 60-minute mock ZH of 8 tasks), Menedzsment
 és egyén; the Közgazdaságtan 1. ZH is written and off the site (1.13.0), and further ZHs are added by the owner's
 daily automation as their material arrives. The site itself is in Hungarian.
 
-Live site: https://sopyale.github.io/gtk-gyakorlo/ · Current version: 2.1.0 ([change log](log/LOG.md))
+Live site: https://sopyale.github.io/gtk-gyakorlo/ · Current version: 2.4.0 ([change log](log/LOG.md))
 
 > For personal use only, not to be distributed. The site is based on ELTE's internal teaching materials; the copyright
 > of the original materials belongs to the lecturers and ELTE GTK. The notes, the textbook and the ZH materials
@@ -64,7 +64,7 @@ npm run preview    # serve the build
 ## Editing questions
 
 Only questions that resemble the real ZH stay in the bank (owner's rule): true/false, 4-option multiple choice,
-1–2 word technical terms and figure questions; no matching questions.
+1–2 word technical terms, figure questions and, where the ZH has them (Menedzsment 2. and 3. ZH), matching questions.
 
 Questions live in `src/data/<subject>/ch<N>.json`, one file per chapter. One question:
 
@@ -88,11 +88,11 @@ Questions live in `src/data/<subject>/ch<N>.json`, one file per chapter. One que
 | `igaz-hamis` | `true` / `false` | |
 | `feleletvalasztos` | text of the correct option | `options`: 4 options, including the correct one; optional `why`: `{ "wrong option text": "why it is wrong" }`, shown as "Miért rossz?" (also on `abra` with options) |
 | `rovid-valasz` | list of accepted answers, the first is the model answer | `keywords`: an answer containing one counts as correct. Typed answers also match with Hungarian endings, any word order and one typo (not in a word's first 4 letters); in practice the student can mark "Más szavakkal, de ugyanezt írtam" |
-| `parositas` | `[["left", "right"], …]` pairs | |
+| `parositas` | `[["left", "right"], …]` pairs | optional `extra`: wrong "bekevert" answers shown among the right-hand options and paired with nothing (none equal to a right-hand item). Mock ZH: points per right pair |
 | `abra` | a true/false or multiple-choice answer | `figure`: figure id from `src/figures/index.js` |
-| `tobbszoros` | (none) | `statements`: 3+ `{ text, answer: true/false }`; the student ticks the true ones; `points`. Practice: right when every statement is right; mock ZH: points shared per statement |
+| `tobbszoros` | (none) | `statements`: 3+ `{ text, answer: true/false }`; the student ticks the true ones; `points`. Practice: right when every statement is right; mock ZH: points shared per statement, or with the exam's `multiScoring: "deduct"` a ticked false and a missed true statement each lose one share (floor 0, a perfect answer = all points) |
 | `relacio` | `"A"`–`"E"` | `statements`: the two halves joined by "MERT"; options A–E are fixed (A both true and related, B both true not related, C first true, D second true, E both false) |
-| `kifejtos` | 2+ key points of the model answer | `points`; the student writes the answer, then ticks the points it contains (self-check); mock ZH: ticked share of the points, rounded down to half points |
+| `kifejtos` | 2+ key points of the model answer | `points`; the student writes the answer, then ticks the points it contains (self-check); mock ZH: ticked points, rounded down to half points; a point written "(N p)" in the model answer weighs N when the weights add up to `points` |
 | `szamolas` | (none) | `points`; `steps`: the numbered derivation shown as "Levezetés" (the easiest way); optional `solutions`: `[{ title, steps }]` other ways, shown folded after it; `fields`: `[{ label, answer, accept, format }]`. `accept`: `int` exact whole number, `dec` decimal within 0.001, `frac` also a fraction, `round` decimal with 2+ decimals rounded from the answer, `text` typed text such as an account name (`alts`: other accepted forms, e.g. the account number; case and accents ignored). `format` is the hint shown under the field |
 
 `official: true` marks the real practice-ZH questions. `zhType: true` marks own tasks modelled on a real ZH's task
@@ -117,6 +117,11 @@ from the sources.
    A ZH with its own question mix (e.g. Menedzsment: többszörös választás, párosítás, kifejtős) sets
    `"mock": { "minutes", "mix": { "<type>": <count>, … } }`. Kakukktojás is a `feleletvalasztos`, an esettörténet a
    `rovid-valasz`.
+   A `mix` value may also be an object `{ "n", "chapters", "boost", "pairs", "points" }`: draw only from these chapters,
+   weight a chapter by `boost[chapter]` (default 1), only matching items with that many pairs, and share `points` among
+   the n questions (Menedzsment 3. ZH: igaz-hamis 8 = 5 p). The mock may also set `ordered` (keep the exam's parts in
+   order), `multiScoring: "deduct"` and `points` (the total; `check-data` draws the mock 30 times and checks the count
+   and this total). An exam can set its own `sources` line.
    `chapterLabel` on the subject renames the "Fejezetek" filter (Matematika: "Feladattípusok").
 
 ## Accounts setup

@@ -609,5 +609,1057 @@
     "alkalmazkodó vezető"
    ]
   ]
+ },
+ {
+  "term": "Szükséglet",
+  "definition": "Hiány vagy kívánt állapot, amely cselekvésre késztethet.",
+  "section": "6.1",
+  "star": true,
+  "concepts": [
+   [
+    "hiány"
+   ],
+   [
+    "kívánt állapot"
+   ]
+  ]
+ },
+ {
+  "term": "Késztetés",
+  "definition": "A cselekvésre irányuló belső indíttatás.",
+  "section": "6.1",
+  "star": true,
+  "concepts": [
+   [
+    "belső indíttatás",
+    "belső hajtóerő",
+    "belső inger"
+   ],
+   [
+    "cselekvésre irányuló",
+    "cselekvésre késztet",
+    "cselekvésre"
+   ]
+  ]
+ },
+ {
+  "term": "Motiváció",
+  "definition": "A késztetést célirányos cselekvéssé szervező folyamat; meghatározza a viselkedés irányát, intenzitását és tartósságát.",
+  "section": "6.1",
+  "star": true,
+  "concepts": [
+   [
+    "irány"
+   ],
+   [
+    "intenzitás"
+   ],
+   [
+    "tartósság"
+   ]
+  ]
+ },
+ {
+  "term": "Tartalomelmélet",
+  "definition": "Azt vizsgálja, mi motiválja az embert (Maslow, Alderfer, Herzberg, McClelland).",
+  "section": "6.2",
+  "star": true,
+  "concepts": [
+   [
+    "mi motiválja az embert",
+    "mi motivál",
+    "mi motiválja"
+   ],
+   [
+    "Maslow",
+    "Alderfer",
+    "Herzberg",
+    "McClelland",
+    "szükségletek"
+   ]
+  ]
+ },
+ {
+  "term": "Folyamatelmélet",
+  "definition": "Azt vizsgálja, milyen folyamat során alakul ki a motiváció (Vroom, Adams, Skinner, Porter–Lawler).",
+  "section": "6.2",
+  "star": true,
+  "concepts": [
+   [
+    "milyen folyamat során alakul ki",
+    "hogyan alakul ki",
+    "folyamat során"
+   ],
+   [
+    "Vroom",
+    "Adams",
+    "Skinner",
+    "Porter",
+    "várakozás",
+    "összehasonlítás"
+   ]
+  ]
+ },
+ {
+  "term": "Hierarchiatörvény",
+  "definition": "A magasabb szintű szükséglet csak akkor hat, ha az alacsonyabbak ki vannak elégítve; mindig a következő, még kielégítetlen szükséglet motivál.",
+  "section": "6.4",
+  "star": true,
+  "concepts": [
+   [
+    "alacsonyabb szükségletek",
+    "alacsonyabbak",
+    "alulról felfelé"
+   ],
+   [
+    "következő kielégítetlen",
+    "következő szükséglet"
+   ]
+  ]
+ },
+ {
+  "term": "ERG-elmélet (Alderfer)",
+  "definition": "Létérdek (E), kapcsolati (R) és fejlődési (G) szükségletek; a hierarchia nem szigorú.",
+  "section": "6.5",
+  "star": true,
+  "concepts": [
+   [
+    "E"
+   ],
+   [
+    "R"
+   ],
+   [
+    "G"
+   ],
+   [
+    "nem szigorú"
+   ]
+  ]
+ },
+ {
+  "term": "Frusztráció–regresszió",
+  "definition": "A magasabb szükséglet tartós kielégítetlensége felerősíti az alacsonyabbak iránti vágyat (G → R → E).",
+  "section": "6.5",
+  "star": true,
+  "concepts": [
+   [
+    "tartós kielégítetlen",
+    "nem teljesül",
+    "frusztráció"
+   ],
+   [
+    "alacsonyabbak iránti vágy",
+    "alacsonyabb",
+    "lefelé"
+   ]
+  ]
+ },
+ {
+  "term": "Higiénés tényezők (Herzberg)",
+  "definition": "A munka körülményei (fizetés, biztonság, kapcsolatok, szabályzat); megfelelő szintjük az elégedetlenséget csökkenti, de nem motivál tartósan.",
+  "section": "6.6",
+  "star": true,
+  "concepts": [
+   [
+    "munka körülményei",
+    "munkafeltételek",
+    "munkakörülmények"
+   ],
+   [
+    "elégedetlenséget csökkent",
+    "elégedetlenség"
+   ],
+   [
+    "nem motivál tartósan",
+    "nem motivál"
+   ]
+  ]
+ },
+ {
+  "term": "Motivátorok (Herzberg)",
+  "definition": "A munka tartalma (felelősség, teljesítmény, fejlődés, elismerés, előrelépés); az elégedettséget növelik.",
+  "section": "6.6",
+  "star": true,
+  "concepts": [
+   [
+    "munka tartalma"
+   ],
+   [
+    "elégedettség"
+   ]
+  ]
+ },
+ {
+  "term": "McClelland tanult szükségletei",
+  "definition": "Teljesítmény (erős pozitív korreláció), hatalom (gyenge pozitív), társulás (nincs korreláció a teljesítménnyel).",
+  "section": "6.7",
+  "star": true,
+  "concepts": [
+   [
+    "teljesítmény"
+   ],
+   [
+    "hatalom"
+   ],
+   [
+    "társulás"
+   ]
+  ]
+ },
+ {
+  "term": "Vroom elváráselmélete",
+  "definition": "Motivációs erő = P(E–T) × P(T–K) × valencia; a P-k 0…1, a valencia −1…+1.",
+  "section": "7.1",
+  "star": true,
+  "concepts": [
+   [
+    "valencia"
+   ],
+   [
+    "motivációs erő",
+    "motiváció ereje"
+   ],
+   [
+    "P(E–T)",
+    "várakozás",
+    "valószínűség"
+   ]
+  ]
+ },
+ {
+  "term": "Adams méltányosságelmélete",
+  "definition": "A saját output/input arány összehasonlítása a referenciaszeméllyel; mind a <, mind a > méltánytalanság.",
+  "section": "7.2",
+  "star": true,
+  "concepts": [
+   [
+    "output input",
+    "kimenet bemenet",
+    "ráfordítás"
+   ],
+   [
+    "referenciaszemély",
+    "referencia személy",
+    "másik személy"
+   ],
+   [
+    "összehasonlítás",
+    "összehasonlít"
+   ],
+   [
+    "méltánytalanság",
+    "méltánytalan"
+   ]
+  ]
+ },
+ {
+  "term": "Pozitív megerősítés",
+  "definition": "Kellemes következményt ad a kívánt viselkedésért; a viselkedés ismétlését célozza.",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "kellemes következmény",
+    "jutalom",
+    "jutalmaz"
+   ],
+   [
+    "kívánt viselkedés"
+   ],
+   [
+    "ismétlés",
+    "ismétlését",
+    "ismétel"
+   ]
+  ]
+ },
+ {
+  "term": "Negatív megerősítés",
+  "definition": "Kellemetlen következményt szüntet meg a kívánt viselkedésért; ismétlést célozza, nem büntetés.",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "kellemetlen következmény",
+    "kellemetlen"
+   ],
+   [
+    "szüntet meg",
+    "megszüntet",
+    "elhárít"
+   ],
+   [
+    "kívánt viselkedés"
+   ],
+   [
+    "ismétlés",
+    "ismétlését"
+   ]
+  ]
+ },
+ {
+  "term": "Büntetés",
+  "definition": "Kellemetlen következményt kapcsol a cselekedethez; a nem kívánt viselkedés elhagyását célozza.",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "kellemetlen következmény",
+    "kellemetlen"
+   ],
+   [
+    "nem kívánt viselkedés",
+    "nem kívánt"
+   ],
+   [
+    "elhagyás",
+    "elhagyását",
+    "abbahagy"
+   ]
+  ]
+ },
+ {
+  "term": "Kioltás",
+  "definition": "A várt pozitív következmény elmarad, a vezető nem reagál; a nem kívánt viselkedés elhagyását célozza.",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "nem reagál"
+   ],
+   [
+    "elmarad"
+   ]
+  ]
+ },
+ {
+  "term": "Megerősítési ütemezés",
+  "definition": "Rögzített/változó intervallum (idő) és fix/változó arány (teljesítések száma).",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "intervallum"
+   ],
+   [
+    "arány"
+   ],
+   [
+    "rögzített"
+   ],
+   [
+    "változó"
+   ]
+  ]
+ },
+ {
+  "term": "Porter–Lawler-modell",
+  "definition": "Kilenc elemű folyamatmodell, amelyben több elmélet (Maslow, Herzberg, McClelland, Vroom, Adams) elemei is megjelennek.",
+  "section": "7.4",
+  "concepts": [
+   [
+    "kilenc elem",
+    "9 elem"
+   ],
+   [
+    "folyamatmodell",
+    "folyamatelmélet"
+   ],
+   [
+    "több elmélet",
+    "Maslow",
+    "Vroom",
+    "Adams"
+   ]
+  ]
+ },
+ {
+  "term": "Belső (intrinzik) motiváció",
+  "definition": "A cselekvés alapja az élvezet és az érdeklődés, nem az elválasztható következmény.",
+  "section": "7.5",
+  "star": true,
+  "concepts": [
+   [
+    "élvezet"
+   ],
+   [
+    "érdeklődés"
+   ]
+  ]
+ },
+ {
+  "term": "Külső (extrinzik) motiváció",
+  "definition": "A cselekvést a viselkedéstől elválasztható következmény (jutalom, büntetés elkerülése) hajtja.",
+  "section": "7.5",
+  "star": true,
+  "concepts": [
+   [
+    "következmény"
+   ],
+   [
+    "elválasztható"
+   ]
+  ]
+ },
+ {
+  "term": "Pink: Motiváció 3.0",
+  "definition": "Tudásmunkások motivációja: önállóság, szakmai igényesség, céltudatosság.",
+  "section": "7.6",
+  "star": true,
+  "concepts": [
+   [
+    "önállóság",
+    "autonómia"
+   ],
+   [
+    "szakmai igényesség",
+    "mesterré válás",
+    "mesterség"
+   ],
+   [
+    "céltudatosság",
+    "cél"
+   ]
+  ]
+ },
+ {
+  "term": "Szervezeti kultúra (Schein)",
+  "definition": "A csoport által kifejlesztett, bevált alapvető feltevések mintái a külső (adaptációs) és belső (integrációs) problémákra, amelyeket az újaknak is megtanítanak.",
+  "section": "8.4",
+  "star": true,
+  "concepts": [
+   [
+    "alapvető feltevések",
+    "alapfeltevések",
+    "feltevések"
+   ],
+   [
+    "külső belső probléma",
+    "adaptáció integráció"
+   ],
+   [
+    "megtanítják",
+    "megtanít",
+    "tanítják"
+   ]
+  ]
+ },
+ {
+  "term": "Jéghegymodell",
+  "definition": "1. látható jelek; 2. értékek (pl. küldetésnyilatkozat); 3. előfeltevések, alapvető hiedelmek.",
+  "section": "8.3",
+  "star": true,
+  "concepts": [
+   [
+    "látható jelek",
+    "látható"
+   ],
+   [
+    "értékek"
+   ],
+   [
+    "előfeltevések",
+    "alapvető hiedelmek",
+    "tudattalan"
+   ]
+  ]
+ },
+ {
+  "term": "A kultúra alakítói",
+  "definition": "Alapító tagok döntései, vezérelvek és misszió, társadalmi szerkezet, normák és értékek (központ), történetek és szimbólumok, intézményesített működés.",
+  "section": "8.5",
+  "star": true,
+  "concepts": [
+   [
+    "alapító tagok",
+    "alapítók"
+   ],
+   [
+    "normák és értékek",
+    "normák",
+    "értékek"
+   ],
+   [
+    "történetek és szimbólumok",
+    "szimbólumok"
+   ]
+  ]
+ },
+ {
+  "term": "Machokultúra",
+  "definition": "Magas kockázat, gyors visszacsatolás; a stressz a magas kockázat; jelenre fókuszál.",
+  "section": "8.6",
+  "star": true,
+  "concepts": [
+   [
+    "magas kockázat"
+   ],
+   [
+    "gyors"
+   ]
+  ]
+ },
+ {
+  "term": "Kockázatkultúra",
+  "definition": "Magas kockázat, lassú visszacsatolás; „mindent vagy semmit”, hosszú távú döntések.",
+  "section": "8.6",
+  "star": true,
+  "concepts": [
+   [
+    "magas kockázat"
+   ],
+   [
+    "lassú"
+   ]
+  ]
+ },
+ {
+  "term": "„Kenyér és játék” kultúra",
+  "definition": "Alacsony kockázat, gyors visszacsatolás; kemény munka, sok öröm; a stressz a munka mennyisége.",
+  "section": "8.6",
+  "star": true,
+  "concepts": [
+   [
+    "alacsony kockázat"
+   ],
+   [
+    "gyors"
+   ]
+  ]
+ },
+ {
+  "term": "Folyamatkultúra",
+  "definition": "Alacsony kockázat, lassú, csekély visszacsatolás; bürokrácia, a „hogyan” számít.",
+  "section": "8.6",
+  "star": true,
+  "concepts": [
+   [
+    "alacsony kockázat"
+   ],
+   [
+    "lassú"
+   ],
+   [
+    "bürokrácia"
+   ]
+  ]
+ },
+ {
+  "term": "Hatalomkultúra (Zeusz)",
+  "definition": "Központi személy, kevés írott szabály; kisméretű szervezet. Kérdés: Kihez kell fordulni?",
+  "section": "8.7",
+  "star": true,
+  "concepts": [
+   [
+    "központi személy",
+    "egy személy"
+   ],
+   [
+    "kevés írott szabály",
+    "kevés szabály",
+    "nincs szabály"
+   ],
+   [
+    "kisméretű szervezet",
+    "kis szervezet"
+   ]
+  ]
+ },
+ {
+  "term": "Szerepkultúra (Apollón)",
+  "definition": "A szerep (munkaköri leírás) és a szabályok fontosabbak a személynél. Kérdés: Kinek van hatásköre?",
+  "section": "8.7",
+  "star": true,
+  "concepts": [
+   [
+    "szerep",
+    "munkaköri leírás"
+   ],
+   [
+    "szabályok",
+    "szabály"
+   ],
+   [
+    "hatáskör",
+    "hatásköre"
+   ]
+  ]
+ },
+ {
+  "term": "Feladatkultúra (Athéné)",
+  "definition": "A feladat megoldása számít, a hatalom forrása a szakértelem; projekt, mátrix. Kérdés: Ki tudja megoldani?",
+  "section": "8.7",
+  "star": true,
+  "concepts": [
+   [
+    "szakértelem"
+   ],
+   [
+    "projekt"
+   ]
+  ]
+ },
+ {
+  "term": "Személyiségkultúra (Dionüszosz)",
+  "definition": "Autonóm, kiemelkedő szaktudású egyének, a szervezet őket szolgálja; nincs menedzseri hierarchia.",
+  "section": "8.7",
+  "star": true,
+  "concepts": [
+   [
+    "autonómia"
+   ],
+   [
+    "egyének"
+   ]
+  ]
+ },
+ {
+  "term": "Szubkultúra",
+  "definition": "Egyes csoportok sajátos értékei és normái; támogathatja vagy ellenezheti a domináns kultúrát.",
+  "section": "8.9",
+  "star": true,
+  "concepts": [
+   [
+    "domináns kultúra"
+   ],
+   [
+    "csoport"
+   ]
+  ]
+ },
+ {
+  "term": "Vezérek – technokraták – végrehajtók",
+  "definition": "Schein három szakmakultúrája: pénzügyi eredmény és kontroll; hatékony, kiszámítható működés; helyi tapasztalat és együttműködés.",
+  "section": "8.9",
+  "star": true,
+  "concepts": [
+   [
+    "pénzügyi eredmény",
+    "pénzügyi",
+    "kontroll"
+   ],
+   [
+    "hatékony kiszámítható",
+    "hatékony",
+    "kiszámítható"
+   ],
+   [
+    "helyi tapasztalat",
+    "együttműködés",
+    "alkalmazkodás"
+   ]
+  ]
+ },
+ {
+  "term": "Hatalmi távolság (PDI)",
+  "definition": "A kevésbé befolyásosak mennyire fogadják el a hatalom egyenlőtlen elosztását; nagy = a hatalom tisztelete, alacsony = tolerálása.",
+  "section": "9.2",
+  "star": true,
+  "concepts": [
+   [
+    "egyenlőtlen elosztás",
+    "egyenlőtlenség"
+   ],
+   [
+    "elfogad",
+    "elfogadás",
+    "tolerál"
+   ],
+   [
+    "kevésbé befolyásos"
+   ]
+  ]
+ },
+ {
+  "term": "Bizonytalanságkerülés (UAI)",
+  "definition": "Mennyire fenyegető az ismeretlen; magas = negatív reakció a változásra.",
+  "section": "9.3",
+  "star": true,
+  "concepts": [
+   [
+    "ismeretlen"
+   ],
+   [
+    "változás"
+   ]
+  ]
+ },
+ {
+  "term": "Individualizmus–kollektivizmus (IDV)",
+  "definition": "Az egyén és a csoport viszonya: saját/közvetlen család ↔ csoport gondoskodása lojalitásért cserébe.",
+  "section": "9.2",
+  "star": true,
+  "concepts": [
+   [
+    "egyén"
+   ],
+   [
+    "csoport"
+   ],
+   [
+    "lojalitás"
+   ]
+  ]
+ },
+ {
+  "term": "Motiváció a teljesítményre és sikerre (MAS)",
+  "definition": "2023 óta ez a MAS neve; határozott (verseny, siker, pénz) ↔ harmóniára törekvő (törődés, életminőség).",
+  "section": "9.2",
+  "star": true,
+  "concepts": [
+   [
+    "határozott"
+   ],
+   [
+    "harmónia"
+   ]
+  ]
+ },
+ {
+  "term": "Hosszú távú időorientáció (LTO)",
+  "definition": "Hosszú távú, pragmatikus (takarékosság, kitartás) ↔ rövid távú, normatív (hagyomány, azonnali eredmény).",
+  "section": "9.3",
+  "star": true,
+  "concepts": [
+   [
+    "pragmatikus"
+   ],
+   [
+    "normatív"
+   ]
+  ]
+ },
+ {
+  "term": "Engedékenység–korlátozás (IVR)",
+  "definition": "A vágyak és impulzusok kontrolljának mértéke: gyenge = engedékeny, erős = korlátozó.",
+  "section": "9.3",
+  "star": true,
+  "concepts": [
+   [
+    "kontroll"
+   ],
+   [
+    "vágyak"
+   ]
+  ]
+ },
+ {
+  "term": "Csoport",
+  "definition": "Két vagy több egyén közti kommunikáció és interakció egy feladat elvégzése során; egymásra hatás nélkül csak személyek együttese.",
+  "section": "10.1",
+  "star": true,
+  "concepts": [
+   [
+    "interakció"
+   ],
+   [
+    "feladat"
+   ]
+  ]
+ },
+ {
+  "term": "Csapat (team)",
+  "definition": "Meghatározott időn belül viszonylag szűk célokat valósít meg; egyértelmű közös cél, kölcsönös függés.",
+  "section": "10.4",
+  "star": true,
+  "concepts": [
+   [
+    "közös cél"
+   ],
+   [
+    "kölcsönös függés"
+   ]
+  ]
+ },
+ {
+  "term": "Társas lógás",
+  "definition": "A csoport méretének növekedésével az átlagos termelékenység csökken; az együttes erőfeszítés kisebb az egyéni hozzájárulások összegénél.",
+  "section": "10.3",
+  "star": true,
+  "concepts": [
+   [
+    "méret"
+   ],
+   [
+    "termelékenység csökken"
+   ]
+  ]
+ },
+ {
+  "term": "Csoportkohézió",
+  "definition": "A csoporttagság fenntartására ösztönző erők eredője; erősíti a közös cél, a külső fenyegetés, a kis méret, a csoportösztönző.",
+  "section": "10.5",
+  "star": true,
+  "concepts": [
+   [
+    "csoporttagság fenntartás",
+    "tagság fenntartása",
+    "összetartás"
+   ],
+   [
+    "ösztönző erők",
+    "erők eredője",
+    "erők"
+   ],
+   [
+    "közös cél",
+    "kis méret"
+   ]
+  ]
+ },
+ {
+  "term": "Csoportfejlődés",
+  "definition": "Alakulás → ütközés → normázás → teljesítés → szétválás.",
+  "section": "10.8",
+  "star": true,
+  "concepts": [
+   [
+    "alakulás",
+    "forming"
+   ],
+   [
+    "ütközés",
+    "storming"
+   ],
+   [
+    "normázás",
+    "norming"
+   ],
+   [
+    "teljesítés",
+    "performing"
+   ],
+   [
+    "szétválás",
+    "adjourning"
+   ]
+  ]
+ },
+ {
+  "term": "Elsőfokú / másodfokú változás",
+  "definition": "Elsőfokú: a működési mód változik, a felépítés marad (morfostatikus). Másodfokú: új felépítésű rendszer (morfogenetikus); a változásmenedzsment erre vonatkozik.",
+  "section": "11.2",
+  "star": true,
+  "concepts": [
+   [
+    "működési mód"
+   ],
+   [
+    "felépítés"
+   ]
+  ]
+ },
+ {
+  "term": "Lewin szakaszai",
+  "definition": "Felengedés → mozgatás → megszilárdítás.",
+  "section": "11.5",
+  "star": true,
+  "concepts": [
+   [
+    "felengedés",
+    "unfreezing"
+   ],
+   [
+    "mozgatás",
+    "moving",
+    "változtatás"
+   ],
+   [
+    "megszilárdítás",
+    "freezing",
+    "rögzítés"
+   ]
+  ]
+ },
+ {
+  "term": "Erőtér (Lewin)",
+  "definition": "Hajtóerők és fékezőerők egyensúlya; az elmozduláshoz a hajtóerőket kell erősíteni vagy a fékezőerőket oldani.",
+  "section": "11.6",
+  "star": true,
+  "concepts": [
+   [
+    "hajtóerő"
+   ],
+   [
+    "fékezőerő"
+   ]
+  ]
+ },
+ {
+  "term": "Kotter–Schlesinger módszerek",
+  "definition": "Képzés + kommunikáció, részvétel + bevonás, támogatás + segítségnyújtás, tárgyalás + megállapodás, manipuláció + kooptálás, kényszerítés.",
+  "section": "11.8",
+  "star": true,
+  "concepts": [
+   [
+    "képzés",
+    "kommunikáció"
+   ],
+   [
+    "részvétel",
+    "bevonás"
+   ],
+   [
+    "támogatás",
+    "segítségnyújtás"
+   ],
+   [
+    "tárgyalás",
+    "megállapodás"
+   ],
+   [
+    "manipuláció",
+    "kooptálás"
+   ],
+   [
+    "kényszerítés",
+    "kényszer"
+   ]
+  ]
+ },
+ {
+  "term": "Fenntartható fejlődés",
+  "definition": "Brundtland (1987): a jelen szükségleteinek kielégítése a jövő generációk lehetőségeinek veszélyeztetése nélkül.",
+  "section": "12.3",
+  "star": true,
+  "concepts": [
+   [
+    "jelen"
+   ],
+   [
+    "jövő generációk"
+   ]
+  ]
+ },
+ {
+  "term": "Növekedés ↔ fejlődés (Daly)",
+  "definition": "A növekedés azt jelenti, hogy nagyobbak leszünk, a fejlődés azt, hogy jobbak.",
+  "section": "12.7",
+  "star": true,
+  "concepts": [
+   [
+    "nagyobb"
+   ],
+   [
+    "jobb"
+   ]
+  ]
+ },
+ {
+  "term": "Ökológiai lábnyom",
+  "definition": "Globális hektárban mért mutató; a teljes (Kína 1.) és az egy főre jutó (Luxemburg 1.) rangsor eltér.",
+  "section": "12.4",
+  "star": true,
+  "concepts": [
+   [
+    "globális hektár"
+   ],
+   [
+    "teljes ↔ egy főre"
+   ]
+  ]
+ },
+ {
+  "term": "Hartwick-szabály",
+  "definition": "A kitermelés járadékát újratermelhető tőkébe és innovációba fektetve a teljes tőkeállomány szinten tartható.",
+  "section": "12.5",
+  "star": true,
+  "concepts": [
+   [
+    "járadék"
+   ],
+   [
+    "újratermelhető tőke"
+   ]
+  ]
+ },
+ {
+  "term": "Gyenge ↔ erős fenntarthatóság",
+  "definition": "Gyenge: metsző körök, a természeti tőke helyettesíthető (Nauru). Erős: gazdaság ⊂ társadalom ⊂ bioszféra.",
+  "section": "12.6",
+  "star": true,
+  "concepts": [
+   [
+    "metsző körök",
+    "metsző"
+   ],
+   [
+    "helyettesíthető",
+    "helyettesít"
+   ],
+   [
+    "egymásba ágyazott",
+    "bioszféra"
+   ]
+  ]
+ },
+ {
+  "term": "Lineáris ↔ körforgásos gazdaság",
+  "definition": "Lineáris: take–make–dispose. Körforgásos: az erőforrások körforgása az érték visszanyerésével, megőrzésével, növelésével.",
+  "section": "12.8",
+  "star": true,
+  "concepts": [
+   [
+    "take make dispose",
+    "kinyerés lerakás"
+   ],
+   [
+    "erőforrások körforgása",
+    "körforgás"
+   ],
+   [
+    "érték visszanyerés",
+    "érték megőrzés",
+    "újrahasznosítás"
+   ]
+  ]
+ },
+ {
+  "term": "Vállalati fenntarthatóság",
+  "definition": "Három oszlop: környezeti (öko-hatékonyság), társadalmi (alapnormák), gazdasági (nyereséges, versenyképes); hármas optimalizálás.",
+  "section": "12.9",
+  "star": true,
+  "concepts": [
+   [
+    "környezeti",
+    "öko-hatékonyság"
+   ],
+   [
+    "társadalmi",
+    "alapnormák"
+   ],
+   [
+    "gazdasági",
+    "nyereséges versenyképes"
+   ],
+   [
+    "hármas optimalizálás",
+    "triple bottom line",
+    "három oszlop"
+   ]
+  ]
+ },
+ {
+  "term": "Fenntarthatósági menedzsment",
+  "definition": "A tág környezet felelős vállalati kezelése, a menedzsment minden szintjén; eszközök: környezetmenedzsment-rendszer, fenntarthatósági számvitel, életciklus-elemzés.",
+  "section": "12.9",
+  "star": true,
+  "concepts": [
+   [
+    "tág környezet",
+    "tág környezet felelős kezelése"
+   ],
+   [
+    "minden szint",
+    "menedzsment minden szintjén"
+   ],
+   [
+    "környezetmenedzsment-rendszer",
+    "fenntarthatósági számvitel",
+    "életciklus-elemzés",
+    "eszközök"
+   ]
+  ]
  }
 ]

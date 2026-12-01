@@ -122,3 +122,50 @@ console.log('calculation checks ok');
   assert.ok(m2.every((x) => x.type !== 'igaz-hamis'));
 }
 console.log('new ZH type checks ok');
+
+// Menedzsment 3. ZH: matching with extra answers, deduction scoring, filtered and weighted mock draw
+{
+  const { essayWeights, mixCount } = await import('./quiz.js');
+  const match = { type: 'parositas', points: 6, answer: [['a', '1'], ['b', '2']], extra: ['x'] };
+  assert.match(correctText(match), /Nincs hozzájuk pár: x$/);
+  assert.equal(score(match, { a: '1', b: 'x' }), 3, 'matching scores per right pair');
+  assert.equal(score(match, { a: '1', b: '2' }), 6);
+  const multi = { type: 'tobbszoros', points: 5, statements: [true, false, true, false, true].map((answer, k) => ({ text: `s${k}`, answer })) };
+  const deduct = { multiScoring: 'deduct' };
+  assert.equal(score(multi, [true, false, true, false, true], deduct), 5, 'all right = all points');
+  assert.equal(score(multi, [true, true, true, false, true], deduct), 3, 'a wrong tick loses one share');
+  assert.equal(score(multi, [true, false, true, false, false], deduct), 1.5, 'a missed true statement loses one share');
+  assert.equal(score(multi, [false, false, false, false, false], deduct), 0, 'never below 0');
+  assert.equal(score(multi, [true, true, false, true, false], deduct), 0, 'never below 0, wrong ticks');
+  assert.equal(score(multi, [true, false, true, false, false]), 4, 'without deduct: per statement');
+  const essay = { type: 'kifejtos', points: 8, answer: ['Típus (1 p): a', 'Indoklás (2 p): b', 'Stressz (1 p): c', 'Más (3 p): d', 'Különbség (1 p): e'] };
+  assert.deepEqual(essayWeights(essay), [1, 2, 1, 3, 1]);
+  assert.equal(score(essay, { text: 'x', got: [0, 1, 4] }), 4);
+  assert.deepEqual(essayWeights({ ...essay, points: 9 }), [1.8, 1.8, 1.8, 1.8, 1.8], 'weights that do not add up are ignored');
+
+  const mk = (type, chapter, k, extra = {}) => ({ id: `${type}${chapter}${k}`, type, chapter, difficulty: 3, ...extra });
+  const bank = [
+    ...[6, 7, 8, 9, 10, 11, 12].flatMap((c) => Array.from({ length: 6 }, (_, k) => mk('igaz-hamis', c, k))),
+    ...[6, 8, 12].flatMap((c) => Array.from({ length: 3 }, (_, k) => mk('tobbszoros', c, k, { points: 5, statements: [] }))),
+    ...[6, 7, 9].flatMap((c) => [4, 6].map((n, k) => mk('parositas', c, k, { points: n, answer: Array.from({ length: n }, (_, j) => [`l${j}`, `r${j}`]) }))),
+    ...Array.from({ length: 3 }, (_, k) => mk('kifejtos', 8, k, { points: 8, answer: ['a', 'b'] })),
+  ];
+  const cfg = { ordered: true, mix: {
+    'igaz-hamis': { n: 8, points: 5, boost: { 10: 3, 11: 3, 12: 3 } },
+    tobbszoros: { n: 1, chapters: [6, 7] }, parositas: { n: 1, chapters: [6, 7, 8], pairs: 6 }, kifejtos: { n: 1, chapters: [8] } } };
+  assert.equal(mixCount(cfg.mix), 11);
+  let late = 0;
+  for (let i = 0; i < 50; i++) {
+    const d = drawMock(bank, cfg);
+    assert.deepEqual(d.map((q) => q.type), [...Array(8).fill('igaz-hamis'), 'tobbszoros', 'parositas', 'kifejtos'], 'parts stay in order');
+    assert.equal(d.filter((q) => q.type === 'igaz-hamis').reduce((s, q) => s + q.points, 0), 5, '8 questions share 5 points');
+    assert.ok(d[8].chapter === 6 && d[9].chapter !== 9 && d[9].answer.length === 6 && d[10].chapter === 8);
+    late += d.slice(0, 8).filter((q) => q.chapter >= 10).length;
+    assert.equal(new Set(d.map((q) => q.id)).size, 11, 'no question twice');
+  }
+  assert.ok(late / 50 > 4, 'boosted chapters 10–12 get most of the true/false part');
+  // a chapter with fewer questions than its share is topped up from the rest
+  const small = [mk('igaz-hamis', 1, 0), ...Array.from({ length: 5 }, (_, k) => mk('igaz-hamis', 2, k))];
+  assert.equal(drawMock(small, { mix: { 'igaz-hamis': { n: 5, boost: { 1: 100 } } } }).length, 5);
+}
+console.log('Menedzsment 3. ZH checks ok');

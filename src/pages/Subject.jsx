@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowUpRight, CalendarDays, Layers, Play, Puzzle, Repeat, Ro
 import Ring from '../components/Ring.jsx';
 import { scopeGlossary, scopeQuestions } from '../lib/data.js';
 import { daysBetween, today } from '../lib/plan.js';
-import { due, TYPES, zhLevel } from '../lib/quiz.js';
+import { due, mixCount, TYPES, zhLevel } from '../lib/quiz.js';
 import { href } from '../lib/route.js';
 import { clearProgress, load } from '../lib/storage.js';
 
@@ -56,7 +56,7 @@ export default function Subject({ subject }) {
       <div className="subject-head">
         <div>
           <h1>{subject.exam.name}</h1>
-          <p className="lede">{subject.name}, {subject.chapters.length} {calc ? 'feladattípus' : 'fejezet'}, {qs.length} {calc ? 'feladat' : 'kérdés'}. {subject.sources}.</p>
+          <p className="lede">{subject.name}, {subject.chapters.length} {calc ? 'feladattípus' : 'fejezet'}, {qs.length} {calc ? 'feladat' : 'kérdés'}. {subject.exam.sources ?? subject.sources}.</p>
         </div>
         <Ring value={qs.length ? done / qs.length : 0} size={104} label={`Haladás: ${done} / ${qs.length}`} />
       </div>
@@ -104,7 +104,7 @@ export default function Subject({ subject }) {
         </a>
         <a className="card mode glow" href={href(subject.path, 'szimulacio')}>
           <ArrowUpRight className="go" size={22} aria-hidden="true" /><Timer size={24} className="mi" aria-hidden="true" /><h3>ZH-szimuláció</h3>
-          <p>{calc ? `${mock.minutes} perc, típusonként ${mock.perChapter} feladat, ${(mock.chapters ?? subject.chapters).length * mock.perChapter} feladat. Értékelés csak a végén.` : mock?.mix ? `${mock.minutes} perc, ${Object.values(mock.mix).reduce((a, b) => a + b, 0)} ZH-szintű kérdés. Értékelés csak a végén.` : '20 perc, 25 ZH-szintű kérdés, sok ábrással. Értékelés csak a végén.'}</p>
+          <p>{calc ? `${mock.minutes} perc, típusonként ${mock.perChapter} feladat, ${(mock.chapters ?? subject.chapters).length * mock.perChapter} feladat. Értékelés csak a végén.` : mock?.mix ? `${mock.minutes} perc, ${mixCount(mock.mix)} ZH-szintű kérdés. Értékelés csak a végén.` : '20 perc, 25 ZH-szintű kérdés, sok ábrással. Értékelés csak a végén.'}</p>
         </a>
         {cards > 0 && <>
           <a className="card mode glow" href={href(subject.path, 'flashcard')}>

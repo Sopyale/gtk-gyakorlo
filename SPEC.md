@@ -182,7 +182,7 @@ Question object:
 | `chapter` | `3` |
 | `section` | `"3.4"` |
 | `question` | Hungarian text |
-| `answer` | igaz-hamis / abra-as-TF: `true`/`false`; feleletvalasztos / abra-as-choice: the correct option text (also first in `options`); rovid-valasz: array of accepted answers (first = model answer); parositas: array of `[left, right]` pairs (3–5) |
+| `answer` | igaz-hamis / abra-as-TF: `true`/`false`; feleletvalasztos / abra-as-choice: the correct option text (also first in `options`); rovid-valasz: array of accepted answers (first = model answer); parositas: array of `[left, right]` pairs (3–6; optional `extra`: unpaired "bekevert" right-hand answers) |
 | `options` | feleletvalasztos and abra-as-choice: exactly 4 strings, correct first, shuffled at runtime |
 | `why` | optional, with `options`: `{ "wrong option text": "one sentence on its trap" }` ("Miért rossz?") |
 | `solutions` | optional, szamolas: `[{ title, steps }]` other solution methods; `steps` stays the easiest one |
@@ -201,7 +201,7 @@ Short answers are compared case-, accent- and whitespace-insensitively; the mode
 
 Other ZH formats map onto these types: kakukktojás (odd one out) is `feleletvalasztos` ("Melyik NEM …?"), esettörténet
 and definition completion are `rovid-valasz`, "fogalom + indoklás" is `kifejtos` with its points. An exam's mock ZH can set
-its own type mix in `subjects.json`: `"mock": { "minutes": 25, "mix": { "tobbszoros": 2, "feleletvalasztos": 6, … } }`.
+its own type mix in `subjects.json`: `"mock": { "minutes": 25, "mix": { "tobbszoros": 2, "feleletvalasztos": 6, … } }`; a mix value can be `{ n, chapters, boost, pairs, points }` to filter and weight the draw by chapter, and `multiScoring: "deduct"` scores többszörös with deductions (see README).
 
 `npm run check-data` (plain Node script) validates every file against this table, rejects duplicate ids and duplicate
 question texts, checks that every numbered section of chapters 1–6 has at least one question, and prints counts per

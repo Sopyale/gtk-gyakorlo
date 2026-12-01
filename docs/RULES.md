@@ -61,7 +61,7 @@ Do this on your own for every subject and every ZH, without being asked again:
 2. Cover the whole ZH material with questions that closely resemble the practice ZH: same types, same style, same level.
    Many figure questions if the ZH has them (our own SVG figures of the textbook's figures).
 3. Keep only ZH-like questions. Remove anything that doesn't resemble the ZH: types the ZH doesn't use (for example
-   matching), trivia about the sources ("a könyv szerint", author names), giveaways and near-duplicates.
+   matching where the ZH has none; Menedzsment's ZHs do have it), trivia about the sources ("a könyv szerint", author names), giveaways and near-duplicates.
    Never put Moodle practice-test, practice-ZH or példatár items on the site word for word (owner's rule since 1.13.0:
    he could be penalised, and the repository is public). Write similar questions from the note with their own wording,
    word order, names, numbers and option order.

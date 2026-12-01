@@ -1,0 +1,411 @@
+[
+ {
+  "id": "mn-12-001",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "igaz-hamis",
+  "question": "A Brundtland Bizottság (1987) szerint a fenntartható fejlődés a jelen szükségleteinek kielégítése anélkül, hogy a jövő generációk lehetőségeit veszélyeztetnénk.",
+  "answer": true,
+  "explanation": "Ez a fenntartható fejlődés alapdefiníciója a diákon; a jelen és a jövő generációk szükségletei közötti egyensúlyról szól.",
+  "source": "3. ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-12-002",
+  "chapter": 12,
+  "section": "12.7",
+  "type": "igaz-hamis",
+  "question": "Daly szerint a növekedés azt jelenti, hogy jobbak leszünk, a fejlődés pedig azt, hogy nagyobbak.",
+  "answer": false,
+  "explanation": "Fordítva: a növekedés azt jelenti, hogy nagyobbak leszünk, a fejlődés pedig azt, hogy jobbak. A fenntartható növekedés és a fenntartható fejlődés ezért nem szinonima.",
+  "source": "3. ZH jegyzet 7.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-003",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "igaz-hamis",
+  "question": "A gyenge fenntarthatóság szerint a természeti tőke helyettesíthető mesterséges tőkével.",
+  "answer": true,
+  "explanation": "A gyenge felfogásban a teljes tőkeállomány számít (a Hartwick-logika); az erős felfogás szerint a természeti tőke nem pótolható teljesen.",
+  "source": "3. ZH jegyzet 7.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-12-004",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "igaz-hamis",
+  "question": "Az erős fenntarthatóság ábráján a gazdaság, a társadalom és a bioszféra három egyenrangú, egymást metsző kör.",
+  "answer": false,
+  "explanation": "Ez a gyenge felfogás ábrája. Az erős felfogásban a körök egymásba ágyazottak: a gazdaság a társadalom része, a társadalom a bioszféráé.",
+  "source": "3. ZH jegyzet 7.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-005",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "igaz-hamis",
+  "question": "A Hartwick-szabály szerint a természeti erőforrások kitermeléséből származó járadékot újratermelhető tőkébe és innovációba érdemes fektetni.",
+  "answer": true,
+  "explanation": "Bizonyos feltételek mellett így az egy főre eső fogyasztás hosszú távon, az erőforrások kimerülése után is állandó maradhat; a teljes tőkeállomány szinten tartható.",
+  "source": "3. ZH jegyzet 7.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-006",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "igaz-hamis",
+  "question": "Az Alaska Permanent Fund teljes mértékben megfelel a Hartwick-szabálynak.",
+  "answer": false,
+  "explanation": "A Hartwick-szabálynak csak akkor felelne meg, ha a teljes gazdasági járadékot az alapba tennék; az alap az olajbevételek egy részét (min. 25%) gyűjti a jövő generációknak.",
+  "source": "3. ZH jegyzet 7.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-12-007",
+  "chapter": 12,
+  "section": "12.4",
+  "type": "igaz-hamis",
+  "question": "Az ökológiai lábnyom rangsorában Kína az első helyen áll mind az összes lábnyom, mind az egy főre jutó lábnyom szerint.",
+  "answer": false,
+  "explanation": "Az összes lábnyomban Kína az első, de egy főre jutóan csak 67. (3,6 globális hektár); az egy főre jutó rangsor élén Luxemburg áll.",
+  "source": "3. ZH jegyzet 7.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-008",
+  "chapter": 12,
+  "section": "12.8",
+  "type": "igaz-hamis",
+  "question": "A lineáris gazdaságban az erőforrásokat kinyerik (take), elkészítik és elhasználják (make), majd lerakják (dispose).",
+  "answer": true,
+  "explanation": "A végén hulladék keletkezik; a körforgásos gazdaság ezzel szemben az erőforrások körforgását tartja fenn.",
+  "source": "3. ZH jegyzet 7.8",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-12-009",
+  "chapter": 12,
+  "section": "12.9",
+  "type": "igaz-hamis",
+  "question": "A vállalati fenntarthatóság három oszlopa a környezeti, a társadalmi és a technológiai fenntarthatóság.",
+  "answer": false,
+  "explanation": "A harmadik oszlop a gazdasági fenntarthatóság (hármas optimalizálás, triple bottom line).",
+  "source": "3. ZH jegyzet 7.9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-010",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "igaz-hamis",
+  "question": "A vízstressz a vízkivétel és a rendelkezésre álló megújuló vízkészlet aránya; 80% fölött rendkívül magasnak számít.",
+  "answer": true,
+  "explanation": "Magas vízstressz: 40–80%; rendkívül magas: 80% fölött.",
+  "source": "3. ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-011",
+  "chapter": 12,
+  "section": "12.7",
+  "type": "igaz-hamis",
+  "question": "A Tyteca-féle ábra szerint ami a gazdasági rendszernek értékteremtés, az az ökológiai rendszer felől nézve erőforrás-felhasználás és hulladéktermelés.",
+  "answer": true,
+  "explanation": "Az ipari alrendszer energiát és nyersanyagot vesz fel, hozzáadott értéket ad, de hulladékot is termel; az ökológiai rendszer ezt a hulladékot kapja vissza.",
+  "source": "3. ZH jegyzet 7.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-12-012",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "igaz-hamis",
+  "question": "A 2026-os ábra szerint a kilenc planetáris határból kettőt léptünk már át.",
+  "answer": false,
+  "explanation": "A dia szerint a kilenc planetáris határból hetet már átléptünk.",
+  "source": "3. ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-013",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy ország kimeríthető ásványkincséből gazdagodik, a bevételt pénzügyi tőkébe fekteti, és úgy gondolja, hogy a teljes tőkeállomány szinten tartása pótolja a kimerülő természeti tőkét. Melyik felfogást követi?",
+  "options": [
+   "a gyenge fenntarthatóságot",
+   "az erős fenntarthatóságot",
+   "a nemnövekedést",
+   "a körforgásos gazdaság elvét"
+  ],
+  "answer": "a gyenge fenntarthatóságot",
+  "explanation": "A természeti tőke helyettesíthetőségének feltevése és a teljes tőkeállomány számítása a gyenge felfogás jellemzője (Hartwick; Nauru mint extrém példa).",
+  "source": "3. ZH jegyzet 7.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-014",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik állítás igaz az erős fenntarthatóság ábrájára?",
+  "options": [
+   "A gazdaság a társadalom része, a társadalom pedig a bioszféra része.",
+   "A három kör egyenrangú, és részben fedi egymást.",
+   "A bioszféra a gazdaság egyik alrendszere.",
+   "A társadalom a gazdaság és a bioszféra közös metszete."
+  ],
+  "answer": "A gazdaság a társadalom része, a társadalom pedig a bioszféra része.",
+  "explanation": "Az egymásba ágyazott körök (gazdaság ⊂ társadalom ⊂ bioszféra) mutatják, hogy a gazdaság a bioszféra határain belül működhet.",
+  "source": "3. ZH jegyzet 7.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-015",
+  "chapter": 12,
+  "section": "12.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik ország áll az összes ökológiai lábnyom szerinti rangsor élén, ugyanakkor az egy főre jutó rangsorban csak a 67. helyen?",
+  "options": [
+   "Kína",
+   "USA",
+   "Luxemburg",
+   "Katar"
+  ],
+  "answer": "Kína",
+  "explanation": "Kína összes lábnyoma a legnagyobb, de a népessége miatt egy főre jutóan alacsony (3,6 gha). Egy főre jutóan Luxemburg (13,1) és Katar (12,6) vezet.",
+  "source": "3. ZH jegyzet 7.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-12-016",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Mit javasol Rawls gondolatmenete a generációk közötti igazságossággal kapcsolatban a jegyzet szerint?",
+  "options": [
+   "A jelen és a jövő generációit is a tudatlanság fátyla mögé helyezve kellene az erőforrások megosztásáról dönteni.",
+   "A jövő generációk igényeit figyelmen kívül kell hagyni, mert nem tudják képviselni magukat.",
+   "Az erőforrásokat teljes egészében a jelen generációnak kell elfogyasztania.",
+   "Az erőforrások megosztását a piacra kell bízni."
+  ],
+  "answer": "A jelen és a jövő generációit is a tudatlanság fátyla mögé helyezve kellene az erőforrások megosztásáról dönteni.",
+  "explanation": "Rawls társadalmi szerződése a tudatlanság fátyla mögött köttetik; a jövő nemzedékei nem tudják képviselni az igényeiket, ezért őket is a fátyol mögé kell helyezni.",
+  "source": "3. ZH jegyzet 7.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-017",
+  "chapter": 12,
+  "section": "12.7",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Daly szerint mit jelent a fejlődés a növekedéssel szemben?",
+  "options": [
+   "azt, hogy jobbak leszünk",
+   "azt, hogy nagyobbak leszünk",
+   "azt, hogy több erőforrást használunk",
+   "azt, hogy a népesség gyorsabban nő"
+  ],
+  "answer": "azt, hogy jobbak leszünk",
+  "explanation": "A növekedés a méret nagyobbodása, a fejlődés a minőségi javulás.",
+  "source": "3. ZH jegyzet 7.7",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-12-018",
+  "chapter": 12,
+  "section": "12.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik a körforgásos gazdaság jellemzője?",
+  "options": [
+   "az erőforrások körforgását értékük visszanyerése, megőrzése vagy növelése révén tartja fenn",
+   "az erőforrások egyirányú útja a kinyeréstől a lerakásig",
+   "a hulladék növelése a gazdasági teljesítmény érdekében",
+   "a természeti környezet figyelmen kívül hagyása"
+  ],
+  "answer": "az erőforrások körforgását értékük visszanyerése, megőrzése vagy növelése révén tartja fenn",
+  "explanation": "A körforgásos gazdaságot a diák rendszerszemléletű megközelítésként írják le; a lineáris gazdaság a take–make–dispose út.",
+  "source": "3. ZH jegyzet 7.8",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-12-019",
+  "chapter": 12,
+  "section": "12.9",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "A vállalati fenntarthatóság melyik oszlopát azonosítják az öko-hatékonysággal a diák?",
+  "options": [
+   "a környezeti fenntarthatóságot",
+   "a társadalmi fenntarthatóságot",
+   "a gazdasági fenntarthatóságot",
+   "a technológiai fenntarthatóságot"
+  ],
+  "answer": "a környezeti fenntarthatóságot",
+  "explanation": "A társadalmi oszlopot leginkább bizonyos alapnormákhoz való ragaszkodással, a gazdaságit a nyereséges, hosszú távon versenyképes céggel azonosítják.",
+  "source": "3. ZH jegyzet 7.9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-020",
+  "chapter": 12,
+  "section": "12.9",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik állítás igaz a fenntarthatósági menedzsmentre?",
+  "options": [
+   "A környezet védelmét a gazdálkodásba integrálja, és a menedzsment minden szintjén megjelenik.",
+   "Kizárólag a felsővezetés külön feladata.",
+   "Egyetlen környezetvédelmi osztályra korlátozódik.",
+   "Csak a pénzügyi beszámolók elkészítését jelenti."
+  ],
+  "answer": "A környezet védelmét a gazdálkodásba integrálja, és a menedzsment minden szintjén megjelenik.",
+  "explanation": "A diák szerint az áthatja a szervezeti folyamatokat; eszközei: környezetmenedzsment-rendszerek, fenntarthatósági számvitel, életciklus-elemzés, környezeti és társadalmi marketing.",
+  "source": "3. ZH jegyzet 7.9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-021",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik NEM nehezíti a környezeti kihívásokra adandó megfelelő választ a jegyzet szerint?",
+  "options": [
+   "az, hogy a problémák csak egyetlen országra korlátozódnak",
+   "az, hogy a problémák földrajzi határokon és generációkon átívelnek",
+   "az, hogy a különböző mértékben érintett feleknek kell megegyezniük",
+   "az, hogy a piaci rendszer hiányosságokkal küzd"
+  ],
+  "answer": "az, hogy a problémák csak egyetlen országra korlátozódnak",
+  "explanation": "A jegyzet négy pontja: határokon és generációkon átívelő problémák, eltérően érintett felek, versenyképességi problémák, a piaci rendszer hiányosságai.",
+  "source": "3. ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-022",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat a fenntarthatóságról! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A gyenge felfogás ábráján a gazdaság, a társadalom és a bioszféra egyenrangú, egymást metsző körök.",
+    "answer": true
+   },
+   {
+    "text": "A Hartwick-szabály szerint a kitermelésből származó járadékot azonnal el kell fogyasztani.",
+    "answer": false
+   },
+   {
+    "text": "A Costanza-féle becslés szerint vannak olyan ökoszisztéma-szolgáltatások, amelyek nem helyettesíthetők.",
+    "answer": true
+   },
+   {
+    "text": "A vállalati fenntarthatóság három oszlopa a környezeti, a társadalmi és a gazdasági fenntarthatóság.",
+    "answer": true
+   },
+   {
+    "text": "A lineáris gazdaság az újrahasznosításra épül.",
+    "answer": false
+   }
+  ],
+  "explanation": "A Hartwick-szabály újratermelhető tőkébe fektetést javasol. A lineáris gazdaság a kinyerés–elhasználás–lerakás egyirányú útja.",
+  "source": "3. ZH jegyzet 7.5 · 7.6 · 7.8 · 7.9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-023",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "parositas",
+  "points": 5,
+  "question": "Párosítsa a fogalmakat a jellemzésükkel!",
+  "answer": [
+   [
+    "gyenge fenntarthatóság",
+    "metsző körök, a teljes tőkeállomány számít"
+   ],
+   [
+    "erős fenntarthatóság",
+    "egymásba ágyazott körök, a természeti tőke nem pótolható teljesen"
+   ],
+   [
+    "Hartwick-szabály",
+    "a kitermelés járadékát újratermelhető tőkébe és innovációba fektetik"
+   ],
+   [
+    "lineáris gazdaság",
+    "kinyerés → elkészítés, elhasználás → lerakás"
+   ],
+   [
+    "körforgásos gazdaság",
+    "az erőforrások körforgása értékük visszanyerése, megőrzése, növelése révén"
+   ]
+  ],
+  "explanation": "A gyenge–erős pár a legfontosabb a felkészítő szerint.",
+  "source": "3. ZH jegyzet 7.5 · 7.6 · 7.8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-12-024",
+  "chapter": 12,
+  "section": "12.9",
+  "type": "parositas",
+  "points": 3,
+  "question": "Párosítsa a vállalati fenntarthatóság oszlopait a megvalósításuk jellemzésével!",
+  "answer": [
+   [
+    "környezeti oszlop",
+    "az öko-hatékonysággal azonosítják"
+   ],
+   [
+    "társadalmi oszlop",
+    "bizonyos alapnormákhoz való ragaszkodás"
+   ],
+   [
+    "gazdasági oszlop",
+    "nyereséges, hosszú távon versenyképes cég"
+   ]
+  ],
+  "explanation": "A három oszlop együtt a hármas optimalizálás (triple bottom line).",
+  "source": "3. ZH jegyzet 7.9",
+  "official": false,
+  "difficulty": 2
+ }
+]

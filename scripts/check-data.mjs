@@ -1,6 +1,6 @@
 // Validates the question bank: format per type, duplicate ids/texts, section coverage. Exits 1 on errors.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
-import { checkDefinition, fieldCorrect, parseNumber } from '../src/lib/quiz.js';
+import { checkDefinition, drawMock, fieldCorrect, mixCount, parseNumber } from '../src/lib/quiz.js';
 
 const root = new URL('../src/data/', import.meta.url);
 const read = (p) => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
@@ -16,10 +16,11 @@ const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().rep
 for (const s of subjects.filter((x) => x.active)) {
   const dir = new URL(`${s.id}/`, root);
   const files = readdirSync(dir).filter((f) => /^ch\d+\.json$/.test(f));
-  const ids = new Map(), texts = new Map(), bySection = {}, byType = {}, byChapter = {};
+  const ids = new Map(), texts = new Map(), bySection = {}, byType = {}, byChapter = {}, bank = [];
   for (const f of files) {
     const chapter = +f.match(/\d+/)[0];
     for (const q of read(`${s.id}/${f}`)) {
+      bank.push(q);
       const at = `${f} ${q.id ?? '?'}`;
       const err = (m) => errors.push(`${at}: ${m}`);
       if (!/^[a-z][a-z0-9]*-\d+-\d{3}$/.test(q.id ?? '')) err('id must look like kg-3-017');
@@ -63,6 +64,9 @@ for (const s of subjects.filter((x) => x.active)) {
         if (!strs(q.answer, 2)) err('kifejtős needs 2+ model answer points (answer)');
       }
       if (q.type === 'parositas' && !(Array.isArray(q.answer) && q.answer.length >= 2 && q.answer.every((p) => p.length === 2))) err('matching needs [[left, right], ...]');
+      if (q.type === 'parositas' && Array.isArray(q.answer) && new Set(q.answer.map((p) => p[1])).size !== q.answer.length) err('matching: the right-hand items must be unique');
+      // extra ("bekevert") answers: shown among the right-hand items, never paired.
+      if (q.extra !== undefined && !(q.type === 'parositas' && strs(q.extra, 1) && new Set(q.extra).size === q.extra.length && q.extra.every((x) => !q.answer.some((p) => p[1] === x)))) err('extra: unique strings, only on matching, none equal to a right-hand item');
       const t = norm(q.question ?? '');
       if (texts.has(t)) err(`duplicate question text (also ${texts.get(t)})`); else texts.set(t, q.id);
       bySection[q.section] = (bySection[q.section] ?? 0) + 1;
@@ -75,6 +79,17 @@ for (const s of subjects.filter((x) => x.active)) {
   const sections = s.id === 'kozgazdasagtan' && existsSync(plan) ? [...readFileSync(plan, 'utf8').matchAll(/^\| (\d\.\d+) /gm)].map((m) => m[1]) : [];
   const missing = sections.filter((x) => !bySection[x]);
   if (missing.length) (strict ? errors : warnings).push(`${s.id}: ${missing.length} section(s) without questions: ${missing.join(', ')}`);
+
+  // Every active exam's mock ZH must be drawable: the right number of questions, and the stated total points.
+  for (const e of (s.exams ?? []).filter((x) => x.active && x.mock?.mix)) {
+    const pool = bank.filter((q) => e.chapters.includes(q.chapter));
+    for (let i = 0; i < 30; i++) {
+      const d = drawMock(pool, e.mock);
+      if (d.length !== mixCount(e.mock.mix)) { errors.push(`${s.id} ${e.id} mock: drew ${d.length} questions, expected ${mixCount(e.mock.mix)}`); break; }
+      const total = d.reduce((a, q) => a + (q.points ?? 1), 0);
+      if (e.mock.points && Math.abs(total - e.mock.points) > 1e-9) { errors.push(`${s.id} ${e.id} mock: drew ${total} points, expected ${e.mock.points}`); break; }
+    }
+  }
 
   const glossary = existsSync(new URL(`${s.id}/glossary.json`, root)) ? read(`${s.id}/glossary.json`) : [];
   glossary.forEach((g, k) => {

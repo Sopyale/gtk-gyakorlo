@@ -89,9 +89,44 @@
         "n": 5,
         "title": "Vezetés",
         "short": "Vezetés"
+      },
+      {
+        "n": 6,
+        "title": "Motiváció I.: tartalomelméletek",
+        "short": "Motiváció I."
+      },
+      {
+        "n": 7,
+        "title": "Motiváció II.: folyamatelméletek",
+        "short": "Motiváció II."
+      },
+      {
+        "n": 8,
+        "title": "Szervezeti kultúra",
+        "short": "Szervezeti kultúra"
+      },
+      {
+        "n": 9,
+        "title": "Nemzeti kultúra: Hofstede",
+        "short": "Hofstede"
+      },
+      {
+        "n": 10,
+        "title": "Csoportok",
+        "short": "Csoportok"
+      },
+      {
+        "n": 11,
+        "title": "Változásmenedzsment",
+        "short": "Változásmenedzsment"
+      },
+      {
+        "n": 12,
+        "title": "Fenntarthatóság",
+        "short": "Fenntarthatóság"
       }
     ],
-    "sources": "A 2. ZH jegyzete alapján",
+    "sources": "A 2. és 3. ZH jegyzete alapján",
     "exams": [
       {
         "id": "zh2",
@@ -113,14 +148,71 @@
             "parositas": 1,
             "kifejtos": 2
           }
-        }
+        },
+        "sources": "A 2. ZH jegyzete alapján"
       },
       {
         "id": "zh3",
         "name": "3. ZH",
-        "active": false,
+        "active": true,
         "date": "2026-12-02",
-        "chapters": []
+        "chapters": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sources": "A 3. ZH jegyzete és felkészítője alapján",
+        "mock": {
+          "minutes": 25,
+          "points": 33,
+          "ordered": true,
+          "multiScoring": "deduct",
+          "mix": {
+            "igaz-hamis": {
+              "n": 8,
+              "points": 5,
+              "boost": {
+                "10": 2,
+                "11": 2,
+                "12": 2
+              }
+            },
+            "feleletvalasztos": {
+              "n": 9,
+              "boost": {
+                "10": 1.5,
+                "11": 1.5,
+                "12": 1.5
+              }
+            },
+            "tobbszoros": {
+              "n": 1,
+              "chapters": [
+                6,
+                7
+              ]
+            },
+            "parositas": {
+              "n": 1,
+              "chapters": [
+                6,
+                7,
+                8
+              ],
+              "pairs": 6
+            },
+            "kifejtos": {
+              "n": 1,
+              "chapters": [
+                8
+              ]
+            }
+          }
+        }
       }
     ]
   },

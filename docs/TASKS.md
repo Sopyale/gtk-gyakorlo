@@ -180,10 +180,24 @@ Every change the owner asks for is added here as a new task before work starts, 
 
 - [x] 2.3.1: the 2. ZH mock draws from the ZH-type chapters 24–30 (2026-11-01)
 
+## 2.4.0 (Menedzsment 3. ZH)
+
+- [x] Upload the Menedzsment 3. ZH bank (198 questions, chapters 6-12 "mn-6-…" to "mn-12-…", 82 igaz-hamis, 76
+      feleletvalasztos, 15 tobbszoros, 19 parositas, 6 kifejtos) and its glossary; owner approved 2026-12-01
+- [x] `parositas` with extra ("bekevert") answers: optional `extra` list shown among the right-hand options, never paired
+      (owner approved; the README rule "no matching questions" is replaced: matching is allowed, as in the 2. and 3. ZH)
+- [x] Mock scoring: `mock.multiScoring: "deduct"` for tobbszoros (wrong tick or missed true statement loses one unit,
+      floor 0, a perfect answer = all points); matching scores per pair; kifejtős uses the "(N p)" weights of the
+      model answer; igaz-hamis gets its share of the part's points (`mix` spec `points`)
+- [x] Mock draw per type: `mix` values may be `{ n, chapters, boost, pairs, points }` (chapter filter, chapter weight,
+      pair count, part points); `mock.ordered` keeps the exam's part order; the draw tops up when a chapter is short
+- [x] 3. ZH mock: 25 min, 33 p: igaz-hamis 8 (5 p), feleletvalasztos 9 (9 p), tobbszoros 1 (5 p), parositas 1 (6 p,
+      6-pair items), kifejtos 1 (8 p, Deal-Kennedy case)
+
 ## Open
 
-- [ ] 2.4.0: ranks bronze to diamond, profile card, opt-in leaderboard under a nickname (new non-destructive SQL,
+- [ ] 2.5.0: ranks bronze to diamond, profile card, opt-in leaderboard under a nickname (new non-destructive SQL,
       privacy-notice update)
-- [ ] 2.5.0: friends and messages with blocking, reporting and moderation
-- [ ] 2.6.0: student "tanár" applications approved by the owner, external video links
+- [ ] 2.6.0: friends and messages with blocking, reporting and moderation
+- [ ] 2.7.0: student "tanár" applications approved by the owner, external video links
 - [ ] Background push notification before a ZH (needs a server: VAPID keys, scheduled sender)

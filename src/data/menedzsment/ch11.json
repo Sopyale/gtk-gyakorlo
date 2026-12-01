@@ -1,0 +1,441 @@
+[
+ {
+  "id": "mn-11-001",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "igaz-hamis",
+  "question": "Elsőfokú változásnál a rendszer működési módja módosul, de a felépítése változatlan marad.",
+  "answer": true,
+  "explanation": "Az elsőfokú (morfostatikus) változás a beállítás, a munkapont, az üzemmód megváltozása; a felépítés a másodfokú (morfogenetikus) változásnál változik.",
+  "source": "3. ZH jegyzet 6.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-11-002",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "igaz-hamis",
+  "question": "Minden nagy és költséges változtatás másodfokú.",
+  "answer": false,
+  "explanation": "A mérce a rendszer felépítése, nem a változtatás mérete vagy költsége.",
+  "source": "3. ZH jegyzet 6.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-003",
+  "chapter": 11,
+  "section": "11.3",
+  "type": "igaz-hamis",
+  "question": "Rossz szinten változtat az a szervezet, amely másodfokú változtatás helyett csak elsőfokút hajt végre.",
+  "answer": true,
+  "explanation": "A rossz szintű változtatás lehet első- helyett másodfokú és másodfokú helyett elsőfokú változtatás is.",
+  "source": "3. ZH jegyzet 6.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-004",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "igaz-hamis",
+  "question": "A Pareto-elemzés a problémamegoldás folyamatában a döntés szakaszához tartozik.",
+  "answer": false,
+  "explanation": "A Pareto-elemzés a problémaelemzés része: az okok súlyozására szolgál (az azonosítás és az okok feltárása mellett).",
+  "source": "3. ZH jegyzet 6.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-005",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "igaz-hamis",
+  "question": "Lewin szerint a változtatás megvalósításának első szakasza a mozgatás.",
+  "answer": false,
+  "explanation": "A sorrend: felengedés → mozgatás → megszilárdítás.",
+  "source": "3. ZH jegyzet 6.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-006",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "igaz-hamis",
+  "question": "Lewin szerint a megszilárdítás szakaszában az új viselkedés folyamatos jutalmazása és a visszahúzóktól való elhatárolódás a teendő.",
+  "answer": true,
+  "explanation": "Ezen kívül folyamatos támogatás kell a szervezet többi tagjától, de a tolerálható kritikát is támogatni kell.",
+  "source": "3. ZH jegyzet 6.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-007",
+  "chapter": 11,
+  "section": "11.6",
+  "type": "igaz-hamis",
+  "question": "Az erőtérelemzés Kotter nevéhez köthető.",
+  "answer": false,
+  "explanation": "Az erőtér Lewin (1947, 1951) modellje: hajtó- és fékezőerők egyensúlya. Kotter a Schlesingerrel közös módszer-táblázat miatt kerül elő.",
+  "source": "3. ZH jegyzet 6.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-008",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "igaz-hamis",
+  "question": "A változtatásra adott reakció mindig ellenállás.",
+  "answer": false,
+  "explanation": "A fogadtatás lehet elfogadás, semlegesség vagy ellenállás; az ellenállás csak az egyik reakció.",
+  "source": "3. ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-11-009",
+  "chapter": 11,
+  "section": "11.1",
+  "type": "igaz-hamis",
+  "question": "A diák adatai szerint az 1970-es évekről az 1990-es évekre a szüntelen, egymást átfedő változtatások aránya jelentősen megnőtt.",
+  "answer": true,
+  "explanation": "A dián a szüntelen, átfedő változtatások aránya 5%-ról 75%-ra nőtt.",
+  "source": "3. ZH jegyzet 6.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-010",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "igaz-hamis",
+  "question": "A tárgyalás és megállapodás módszere olcsó, de lassú.",
+  "answer": false,
+  "explanation": "A tárgyalás előnye, hogy viszonylag egyszerű módja a jelentős ellenállás elkerülésének; hátránya, hogy drága lehet, és másokat is kedvezményekért való tárgyalásra ösztönözhet.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-011",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy gyárban az új gyártásirányítási rendszer bevezetése ellen azért tiltakoznak a dolgozók, mert nem értik a változás okait, és hiányosak az információik. Melyik Kotter–Schlesinger-módszer a legjobb?",
+  "options": [
+   "képzés + kommunikáció",
+   "tárgyalás + megállapodás",
+   "manipuláció + kooptálás",
+   "nyílt + burkolt kényszerítés"
+  ],
+  "answer": "képzés + kommunikáció",
+  "explanation": "Információhiány vagy pontatlan információ esetén ez a módszer a megfelelő. Hátránya, hogy sok érintettnél nagyon időigényes.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-012",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy cégnél a karbantartók erős szervezete egyértelműen veszítene az átszervezésen, és jelentős hatalommal rendelkezik az ellenálláshoz. Melyik módszer illik legjobban?",
+  "options": [
+   "tárgyalás + megállapodás",
+   "képzés + kommunikáció",
+   "támogatás + segítségnyújtás",
+   "manipuláció + kooptálás"
+  ],
+  "answer": "tárgyalás + megállapodás",
+  "explanation": "Ha valaki vagy egy csoport egyértelműen veszít a változáson, és erős, a tárgyalás kerülheti el az ellenállást; hátránya: drága, és másokat is tárgyalásra ösztönözhet.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-013",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "A tervezőknek nincs meg minden információjuk az új munkarend kialakításához, az érintettek viszont jelentős ellenállási potenciállal bírnak. Melyik módszer illik legjobban?",
+  "options": [
+   "részvétel + bevonás",
+   "képzés + kommunikáció",
+   "nyílt + burkolt kényszerítés",
+   "tárgyalás + megállapodás"
+  ],
+  "answer": "részvétel + bevonás",
+  "explanation": "A bevont személyek elkötelezettebbek, és releváns információik beépíthetők a tervbe. Hátrány: időigényes, ha rosszul tervezett változást alakítanak ki.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-014",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy bank új ügyfélkezelő rendszerre áll át, és a dolgozók főleg azért ellenkeznek, mert nehezen szokják meg az új működést. Melyik módszer illik legjobban?",
+  "options": [
+   "támogatás + segítségnyújtás",
+   "tárgyalás + megállapodás",
+   "manipuláció + kooptálás",
+   "nyílt + burkolt kényszerítés"
+  ],
+  "answer": "támogatás + segítségnyújtás",
+  "explanation": "Alkalmazkodási problémák kezelésében semmilyen más módszer nem működik ilyen jól; hátránya: időigényes, költséges, és még így is kudarcot vallhat.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-015",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy üzemrészleg azonnali felfüggesztése szükséges, a gyorsaság létfontosságú, és a vezetés erős pozícióban van. Melyik módszer illik legjobban?",
+  "options": [
+   "nyílt + burkolt kényszerítés",
+   "képzés + kommunikáció",
+   "részvétel + bevonás",
+   "támogatás + segítségnyújtás"
+  ],
+  "answer": "nyílt + burkolt kényszerítés",
+  "explanation": "A kényszerítés gyors, és bármilyen ellenállást le tud törni; kockázatos, ha az emberek haragot éreznek.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-016",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik módszer előnye, hogy viszonylag gyors és olcsó, hátránya viszont, hogy később gondot okozhat, ha az emberek manipuláltnak érzik magukat?",
+  "options": [
+   "manipuláció + kooptálás",
+   "képzés + kommunikáció",
+   "tárgyalás + megállapodás",
+   "támogatás + segítségnyújtás"
+  ],
+  "answer": "manipuláció + kooptálás",
+  "explanation": "Akkor használható, ha más módszerek nem működnek, vagy túl költségesek lennének.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-017",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy cég a műszakbeosztást módosítja, és a gyártósort gyorsabb üzemmódra állítja; a szervezet felépítése nem változik. Milyen típusú változás ez?",
+  "options": [
+   "elsőfokú (morfostatikus)",
+   "másodfokú (morfogenetikus)",
+   "mindkettő egyszerre",
+   "egyik sem, mert nem változtatás"
+  ],
+  "answer": "elsőfokú (morfostatikus)",
+  "explanation": "Csak a működési mód változik, a felépítés marad: elsőfokú. A változásmenedzsment a másodfokú változásokra vonatkozik.",
+  "source": "3. ZH jegyzet 6.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-018",
+  "chapter": 11,
+  "section": "11.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy vezetőség tagadja, hogy a piac megváltozott, ezért nem változtat. Melyik elvi hibalehetőségnek felel ez meg?",
+  "options": [
+   "nem változtatnak, pedig kellene",
+   "változtatnak, pedig nem kellene",
+   "rossz szinten változtatnak",
+   "rossz módszerrel változtatnak"
+  ],
+  "answer": "nem változtatnak, pedig kellene",
+  "explanation": "A tagadás a problémát nem veszi észre; ez a „nem változtatnak, pedig kellene” hiba.",
+  "source": "3. ZH jegyzet 6.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-019",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik tevékenység tartozik Lewin felengedési szakaszához?",
+  "options": [
+   "többszöri kommunikáció az új értékekről, a régi hozzáállás támogatásának megszüntetése",
+   "a bevezetők személyes példamutatása",
+   "a kívánt viselkedés módszeres tanítása",
+   "az új viselkedés folyamatos jutalmazása"
+  ],
+  "answer": "többszöri kommunikáció az új értékekről, a régi hozzáállás támogatásának megszüntetése",
+  "explanation": "A példamutatás és a módszeres tanítás a mozgatás, a folyamatos jutalmazás a megszilárdítás teendője.",
+  "source": "3. ZH jegyzet 6.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-11-020",
+  "chapter": 11,
+  "section": "11.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik a Lewin-féle erőtér fékezőerejére a jegyzet példája?",
+  "options": [
+   "félelem az ismeretlentől",
+   "szakmai ambíció",
+   "az újdonság varázsa",
+   "a magasabb fizetés reménye"
+  ],
+  "answer": "félelem az ismeretlentől",
+  "explanation": "A hajtóerők: ambíció, újdonság, fizetés reménye; a fékezőerők: félelem az ismeretlentől, lustaság az új megtanulására.",
+  "source": "3. ZH jegyzet 6.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-11-021",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "„Bajba fogunk kerülni, ha nem cselekszünk!” – a problémahelyzetek táblája szerint melyik helyzethez illik ez a mondat?",
+  "options": [
+   "várható, megvalósuló negatívum",
+   "jelenlegi, megvalósuló negatívum",
+   "jelenlegi, meg nem valósuló pozitívum",
+   "várható, meg nem valósuló pozitívum"
+  ],
+  "answer": "várható, megvalósuló negatívum",
+  "explanation": "A „bajban vagyunk” a jelenlegi negatívum; a „bajba fogunk kerülni” a várható negatívum. A pozitív esetek a kihasználatlan lehetőségekről szólnak.",
+  "source": "3. ZH jegyzet 6.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-022",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat a változásmenedzsmentről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "Az elsőfokú változás a rendszer működési módjának megváltozása, a felépítés változatlan marad.",
+    "answer": true
+   },
+   {
+    "text": "A döntés kedvező következményeinek kisebbítése a racionalizálás egyik formája.",
+    "answer": false
+   },
+   {
+    "text": "A probléma lehet megvalósuló negatívum és meg nem valósuló pozitívum is.",
+    "answer": true
+   },
+   {
+    "text": "A változások fogadtatása lehet elfogadás, semlegesség vagy ellenállás.",
+    "answer": true
+   },
+   {
+    "text": "Az erőtér egyensúlya esetén a változás magától megindul.",
+    "answer": false
+   }
+  ],
+  "explanation": "A racionalizálás a kedvező következmények felnagyítása és a kedvezőtlenek kisebbítése. Egyensúlyban nincs változás; a hajtóerők növelésével vagy a fékezőerők csökkentésével lehet elmozdulni.",
+  "source": "3. ZH jegyzet 6.2 · 6.4 · 6.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-023",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa a fogalmakat a leírásukkal!",
+  "answer": [
+   [
+    "felengedés",
+    "a régi hozzáállás támogatásának megszüntetése"
+   ],
+   [
+    "mozgatás",
+    "a bevezetők személyes példamutatása"
+   ],
+   [
+    "megszilárdítás",
+    "az új viselkedés folyamatos jutalmazása"
+   ],
+   [
+    "hajtóerő",
+    "szakmai ambíció, a magasabb fizetés reménye"
+   ],
+   [
+    "fékezőerő",
+    "tartás az ismeretlentől, vonakodás az új tanulásától"
+   ],
+   [
+    "másodfokú változás",
+    "új felépítésű rendszer létrehozása"
+   ]
+  ],
+  "explanation": "Lewin három szakasza és az erőtér elemei, plusz a másodfokú változás definíciója.",
+  "source": "3. ZH jegyzet 6.5 · 6.6 · 6.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-11-024",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa az ellenállás okát vagy helyzetét a megfelelő Kotter–Schlesinger-módszerrel!",
+  "answer": [
+   [
+    "pontatlan információk miatt ellenállnak",
+    "képzés + kommunikáció"
+   ],
+   [
+    "a kezdeményezőknek hiányzik az információ, az érintettek erősek",
+    "részvétel + bevonás"
+   ],
+   [
+    "az ellenállás oka főleg az új helyzethez való nehéz hozzászokás",
+    "támogatás + segítségnyújtás"
+   ],
+   [
+    "egy erős csoport egyértelműen veszítene",
+    "tárgyalás + megállapodás"
+   ],
+   [
+    "más módszer nem működik, vagy túl költséges lenne",
+    "manipuláció + kooptálás"
+   ],
+   [
+    "a gyorsaság létfontosságú, a kezdeményezők erősek",
+    "nyílt + burkolt kényszerítés"
+   ]
+  ],
+  "explanation": "A hat módszer a 11. előadás 33–34. diáján szerepel; a feleletválasztós kérdés biztosan ebből a táblából érkezik.",
+  "source": "3. ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 3
+ }
+]

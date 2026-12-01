@@ -1,0 +1,813 @@
+[
+ {
+  "id": "mn-8-001",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "igaz-hamis",
+  "question": "A szervezeti kultúra a szervezet „puha” tényezője.",
+  "answer": true,
+  "explanation": "A kultúra hiedelmekre, közös értékekre és elfogadott magatartási szabályokra épül, szemben a „kemény” oldallal, a struktúrával.",
+  "source": "3. ZH jegyzet 3.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-8-002",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "igaz-hamis",
+  "question": "A „kinek a kultúrája?” lánc legtágabb szintje a nemzeti kultúra, a legszűkebb az egyéni kultúra.",
+  "answer": true,
+  "explanation": "A sor: nemzeti kultúra → társadalmi csoportok (régiók, szakmák, iparágak) → vállalati kultúra → szubkultúra → egyéni kultúra.",
+  "source": "3. ZH jegyzet 3.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-003",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "igaz-hamis",
+  "question": "Schein jéghegymodelljében a küldetésnyilatkozat a látható jelek szintjéhez tartozik.",
+  "answer": false,
+  "explanation": "A küldetésnyilatkozat explicit módon megfogalmazott érték, ezért a 2. szinthez (értékek) tartozik. A látható jelek: ceremóniák, történetek, zsargon, szimbólumok.",
+  "source": "3. ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-004",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "igaz-hamis",
+  "question": "A jéghegy legmélyén lévő előfeltevések, alapvető hiedelmek gyakran nem tudatosak, és magától értetődőnek tűnnek.",
+  "answer": true,
+  "explanation": "A 3. szint tényként, adottságként elfogadott hiedelmeket tartalmaz, ezekről a tagok általában nem is vitatkoznak.",
+  "source": "3. ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-8-005",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "igaz-hamis",
+  "question": "A látható jelekből mindig egyértelműen visszafejthető a mögöttük lévő érték.",
+  "answer": false,
+  "explanation": "A látható jelek megragadhatók, de gyakran nem megfejthetők: önmagukban nem mutatják meg a mögöttük lévő értékeket és feltevéseket.",
+  "source": "3. ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-006",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "igaz-hamis",
+  "question": "A szervezeti kultúra általában rövid idő alatt kialakul, ezért az újonnan alapított szervezetekben is azonnal erős.",
+  "answer": false,
+  "explanation": "A kultúra a jegyzet szerint hosszabb idő alatt alakul ki, csak hosszabb ideje fennálló szervezetekben jöhet létre.",
+  "source": "3. ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-007",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "igaz-hamis",
+  "question": "A szervezeti kultúra hat alakítója közül a normák és az értékek a kultúra központi elemei.",
+  "answer": true,
+  "explanation": "A dia szerint a normák és az értékek állnak a középpontban; az alapító tagok döntései, a vezérelvek és a misszió, a társadalmi szerkezet, a megőrzött történetek és szimbólumok, valamint az intézményesített működés ezeket alakítják.",
+  "source": "3. ZH jegyzet 3.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-008",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "igaz-hamis",
+  "question": "A Deal–Kennedy-modell két dimenziója a kockázat mértéke és a visszacsatolás sebessége.",
+  "answer": true,
+  "explanation": "E két dimenzió kombinációjából jön ki a négy kultúratípus.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-8-009",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "igaz-hamis",
+  "question": "A folyamatkultúrában a kockázat alacsony, a visszacsatolás pedig lassú és csekély.",
+  "answer": true,
+  "explanation": "A magas kockázat–gyors visszacsatolás a machokultúra, az alacsony kockázat–gyors visszacsatolás a „kenyér és játék” kultúra. A folyamatkultúrában a teljesítmény nehezen mérhető, a „hogyan” számít.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-010",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "igaz-hamis",
+  "question": "A „kenyér és játék” kultúrában a stressz fő forrása a bizonytalanság.",
+  "answer": false,
+  "explanation": "Itt a kockázat alacsony; a stressz oka a munka mennyisége, nem a bizonytalanság.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-011",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "igaz-hamis",
+  "question": "Handy szerint a feladatkultúrában (Athéné) a hatalom forrása a szakértelem.",
+  "answer": true,
+  "explanation": "A feladatkultúrában a formális pozíció másodlagos; a szakértelem (és valamelyest a személyiség) adja a hatalmat. Jellemzően gyorsan változó környezetben, erős verseny mellett sikeres.",
+  "source": "3. ZH jegyzet 3.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-012",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "igaz-hamis",
+  "question": "A hatalomkultúra (Zeusz) a szervezet növekedésekor is problémamentes, mert a központi személy hatása korlátlanul kiterjeszthető.",
+  "answer": false,
+  "explanation": "A növekedés éppen a gyenge pontja: a központi személy közvetlen hatása egy mértéken túl nem terjeszthető ki.",
+  "source": "3. ZH jegyzet 3.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-013",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "igaz-hamis",
+  "question": "Ha egy cég megváltoztatja a szervezeti struktúráját, az automatikusan a kultúra megváltozását is eredményezi.",
+  "answer": false,
+  "explanation": "A struktúra a kultúra látható szintje; a struktúraváltás önmagában nem garantál kultúraváltást, mert a mélyebb feltevések megmaradhatnak.",
+  "source": "3. ZH jegyzet 3.8",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-8-014",
+  "chapter": 8,
+  "section": "8.9",
+  "type": "igaz-hamis",
+  "question": "A szubkultúra lehet a domináns kultúra támasza, de szembe is fordulhat vele.",
+  "answer": true,
+  "explanation": "A szubkultúrák csoportok sajátos értékei, normái; nem feltétlenül gyengítik a domináns kultúrát.",
+  "source": "3. ZH jegyzet 3.9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-015",
+  "chapter": 8,
+  "section": "8.9",
+  "type": "igaz-hamis",
+  "question": "Schein szakmakultúrái a vezérek, a technokraták és a végrehajtók.",
+  "answer": true,
+  "explanation": "Három jellegzetes szakmai szubkultúra, eltérő fókusszal és alapfeltevésekkel.",
+  "source": "3. ZH jegyzet 3.9",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-8-016",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik tartozik Schein jéghegymodelljében az 1. szinthez, a látható jelekhez?",
+  "options": [
+   "a vállalat belső rövidítései és szakzsargonja",
+   "a „minden vásárló számít” kinyilvánított érték",
+   "az a magától értetődő hiedelem, hogy a főnöknek mindig igaza van",
+   "a kimondott küldetés"
+  ],
+  "answer": "a vállalat belső rövidítései és szakzsargonja",
+  "explanation": "A nyelvezet, zsargon látható jel. A kinyilvánított érték és a küldetés a 2. szint, a magától értetődő hiedelem a 3.",
+  "source": "3. ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-017",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Schein definíciója szerint mikor tanítják meg a csoport tagjai a feltevéseket az újonnan belépőknek?",
+  "options": [
+   "ha a feltevések elég jól beváltak, és a tagok érvényesnek fogadják el őket",
+   "ha a vezető ezt kifejezetten elrendeli",
+   "ha a feltevések a látható jelek szintjén jelennek meg",
+   "ha a csoport a külső problémákat már nem érzékeli"
+  ],
+  "answer": "ha a feltevések elég jól beváltak, és a tagok érvényesnek fogadják el őket",
+  "explanation": "A bevált feltevéseket a tagok érvényesnek fogadják el, ezért az újaknak is megtanítják, mert megadják a helyes érzékelés, gondolkodás és érzelmi viszonyulás módját.",
+  "source": "3. ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-018",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "A szervezeti kultúra alakítói közül melyik az intézményesített működés eleme?",
+  "options": [
+   "az ösztönzési rendszer és a hatáskörök megosztása",
+   "az alapító tagok meghatározó döntései",
+   "a szervezet misszója",
+   "a megőrzött történetek és szimbólumok"
+  ],
+  "answer": "az ösztönzési rendszer és a hatáskörök megosztása",
+  "explanation": "Az intézményesített működéshez a vállalati politikák, az ösztönzési rendszer, a hatáskörök megosztása és a kommunikáció jellemzői tartoznak.",
+  "source": "3. ZH jegyzet 3.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-019",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy új vezérigazgató átfesti az irodákat, új logót vezet be, és átszervezi a részlegeket. A jéghegymodell és az oktató kiemelése szerint mi történik?",
+  "options": [
+   "A látható szinten változtat, ami lassan „lekúszhat” az értékekre és a hiedelmekre; az egész kultúra nem változik meg egy csapásra.",
+   "Közvetlenül az alapvető előfeltevéseket változtatja meg, ezért a kultúra azonnal átalakul.",
+   "A kultúra nem változik meg, mert a látható jeleknek semmi közük a mélyebb szintekhez.",
+   "Az értékeket változtatja meg, a látható szintet érintetlenül hagyja."
+  ],
+  "answer": "A látható szinten változtat, ami lassan „lekúszhat” az értékekre és a hiedelmekre; az egész kultúra nem változik meg egy csapásra.",
+  "explanation": "Látható szinten (iroda, logó, struktúra) könnyebb változtatni, és ez idővel hat a mélyebb szintekre, de a kultúrát nem lehet „egy pofonnal” megváltoztatni.",
+  "source": "3. ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-020",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik NEM jellemzője a szervezeti kultúrának a jegyzet szerint?",
+  "options": [
+   "Az alapítók döntései nem befolyásolják a kialakulását.",
+   "Általában hosszabb idő alatt alakul ki.",
+   "Magatartásalapú jelenség.",
+   "A tagok szocializáció révén sajátítják el."
+  ],
+  "answer": "Az alapítók döntései nem befolyásolják a kialakulását.",
+  "explanation": "A jegyzet szerint az alapítók döntései, értékrendje és a közösen megélt események formálják a kultúrát.",
+  "source": "3. ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-021",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy élő sportközvetítést rendező tévés stáb minden adásnál nagy tétben dolgozik, és az eredmény (a nézettség) azonnal látszik. Melyik Deal–Kennedy-típus ez?",
+  "options": [
+   "machokultúra („erős férfiak”)",
+   "kockázatkultúra („mindent vagy semmit”)",
+   "„kenyér és játék” kultúra",
+   "folyamatkultúra"
+  ],
+  "answer": "machokultúra („erős férfiak”)",
+  "explanation": "Magas kockázat és gyors visszacsatolás: macho. Ha a visszajelzés évek múlva jönne, kockázatkultúráról beszélnénk.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-022",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy gyógyszercég szabályozott engedélyezési osztályán minden lépést előírások rögzítenek, az eredményről ritkán és későn jön visszajelzés, egy-egy döntés tétje alacsony. Melyik típus?",
+  "options": [
+   "folyamatkultúra (bürokrácia)",
+   "machokultúra",
+   "kockázatkultúra",
+   "„kenyér és játék” kultúra"
+  ],
+  "answer": "folyamatkultúra (bürokrácia)",
+  "explanation": "Alacsony kockázat + lassú, csekély visszacsatolás: folyamatkultúra, ahol a „hogyan” számít.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-023",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy helyi sütőüzemben sok kis rendelés fut be, a vevők azonnal visszajeleznek, a hangulat jó, a nehézséget a rengeteg munka jelenti. Melyik típus?",
+  "options": [
+   "„kenyér és játék” kultúra",
+   "machokultúra",
+   "kockázatkultúra",
+   "folyamatkultúra"
+  ],
+  "answer": "„kenyér és játék” kultúra",
+  "explanation": "Alacsony kockázat, gyors visszacsatolás, a stressz a munka mennyiségéből ered.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-024",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy olajtársaság egy új fúrósziget építéséről dönt: milliárdos tét, a megtérülés csak évek múlva derül ki. Melyik típus?",
+  "options": [
+   "kockázatkultúra („mindent vagy semmit”)",
+   "machokultúra",
+   "„kenyér és játék” kultúra",
+   "folyamatkultúra"
+  ],
+  "answer": "kockázatkultúra („mindent vagy semmit”)",
+  "explanation": "Magas kockázat és lassú visszacsatolás: hosszú távú, nagy tétű döntések.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-025",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Mi a fő különbség a machokultúra és a kockázatkultúra között?",
+  "options": [
+   "a visszacsatolás sebessége: a macho gyors, a kockázatkultúra lassú",
+   "a kockázat mértéke: a macho alacsony, a kockázatkultúra magas",
+   "a stressz hiánya a kockázatkultúrában",
+   "a macho kultúrában a bürokrácia a fő érték"
+  ],
+  "answer": "a visszacsatolás sebessége: a macho gyors, a kockázatkultúra lassú",
+  "explanation": "Mindkettő magas kockázatú; a különbség a visszacsatolás sebessége.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-026",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik kultúratípus stresszforrása a bürokratikus folyamatok és a rendszer bénultsága?",
+  "options": [
+   "folyamatkultúra",
+   "machokultúra",
+   "kockázatkultúra",
+   "„kenyér és játék” kultúra"
+  ],
+  "answer": "folyamatkultúra",
+  "explanation": "A folyamatkultúrában kulcsfontosságú a bürokrácia és a status quo fenntartása, ebből fakad a stressz.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-027",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy tizenöt fős családi cégben minden fontosabb kérdésben az alapítóhoz fordulnak, kevés az írott szabály, és gyorsan döntenek. Melyik Handy-típus ez?",
+  "options": [
+   "hatalomkultúra (Zeusz)",
+   "szerepkultúra (Apollón)",
+   "feladatkultúra (Athéné)",
+   "személyiségkultúra (Dionüszosz)"
+  ],
+  "answer": "hatalomkultúra (Zeusz)",
+  "explanation": "A központi személy, a kevés formalizált szabály és a gyors reakció a hatalomkultúra jellemzői; főleg kisméretű szervezetekre jellemző.",
+  "source": "3. ZH jegyzet 3.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-028",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy projektalapú fejlesztőcégben a szakértelem dönt a beosztás helyett, a csapatok a feladatra szerveződnek. Melyik Handy-típus ez?",
+  "options": [
+   "feladatkultúra (Athéné)",
+   "szerepkultúra (Apollón)",
+   "hatalomkultúra (Zeusz)",
+   "személyiségkultúra (Dionüszosz)"
+  ],
+  "answer": "feladatkultúra (Athéné)",
+  "explanation": "Feladat- és projektirányultság, a hatalom forrása a szakértelem.",
+  "source": "3. ZH jegyzet 3.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-029",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Az oktató párhuzamot vont a Handy-típusok és a szervezeti struktúrák között. Melyik illik a feladatkultúrához?",
+  "options": [
+   "a jól működő mátrix szervezet",
+   "a lineáris szervezet",
+   "a funkcionális, bürokratikusabb szervezet",
+   "az ügyvédi iroda"
+  ],
+  "answer": "a jól működő mátrix szervezet",
+  "explanation": "Hatalom ~ jellemzően lineáris; szerep ~ funkcionális, bürokratikus; feladat ~ jól működő mátrix; személyiség ~ pl. ügyvédi iroda. A párhuzam nem egyenlőség.",
+  "source": "3. ZH jegyzet 3.7 · 3.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-030",
+  "chapter": 8,
+  "section": "8.9",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik Schein-féle szakmakultúra fókuszál a hatékony, kiszámítható, lehetőleg automatizált működésre?",
+  "options": [
+   "technokraták",
+   "vezérek",
+   "végrehajtók",
+   "szakértők"
+  ],
+  "answer": "technokraták",
+  "explanation": "A vezérek a pénzügyi eredményre, fennmaradásra és kontrollra figyelnek, a végrehajtók a helyi tapasztalatra, együttműködésre és alkalmazkodásra.",
+  "source": "3. ZH jegyzet 3.9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-031",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy gyártócég lapos struktúrát vezet be, és megszünteti a középvezetői szintet, a dolgozók viszont továbbra is minden apróságot a régi főnökükkel hagyatnak jóvá, és ugyanúgy óvatosan, a bevált módon dolgoznak. Mit mutat az eset?",
+  "options": [
+   "A formális struktúra megváltozott, de a kultúra nem feltétlenül; a mélyebb feltevések és normák megmaradtak.",
+   "A szervezeti kultúra mindig azonnal követi a struktúra változását.",
+   "A kultúra változtatása kizárólag a látható jelek (iroda, logó) cseréjén múlik.",
+   "A kultúra és a struktúra egymástól teljesen független."
+  ],
+  "answer": "A formális struktúra megváltozott, de a kultúra nem feltétlenül; a mélyebb feltevések és normák megmaradtak.",
+  "explanation": "A struktúra a kultúra látható szintje; a struktúraváltás önmagában nem garantál kultúraváltást. A kapcsolat kétirányú, nem független: a mélyebb feltevések befolyásolják, hogyan működtetjük a struktúrát.",
+  "source": "3. ZH jegyzet 3.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-032",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Schein jéghegymodelljéről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A látható jelek közé tartoznak a történetek, a legendák és a szakzsargon.",
+    "answer": true
+   },
+   {
+    "text": "A jéghegy 2. szintjén az előfeltevések, az alapvető hiedelmek állnak.",
+    "answer": false
+   },
+   {
+    "text": "Az értékek explicit módon megfogalmazhatók, és vitathatók.",
+    "answer": true
+   },
+   {
+    "text": "Az alapfeltevéseket a tagok tudatosan, rendszeresen megvitatják.",
+    "answer": false
+   },
+   {
+    "text": "A 3. szint magától értetődő, nem vitatható, sokszor nem tudatos hiedelmeket tartalmaz.",
+    "answer": true
+   }
+  ],
+  "explanation": "A 2. szint az értékeké, a 3. az előfeltevéseké. Az alapfeltevések vitatását a tagok gyakran támadásnak érzik.",
+  "source": "3. ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-033",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat a Deal–Kennedy-típusokról! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A kockázatkultúrában a döntések hosszú távúak, és sokáig nem derül ki, kifizetődnek-e.",
+    "answer": true
+   },
+   {
+    "text": "A machokultúrában lassú a visszacsatolás.",
+    "answer": false
+   },
+   {
+    "text": "A „kenyér és játék” kultúrában a stressz oka a munka mennyisége.",
+    "answer": true
+   },
+   {
+    "text": "A folyamatkultúrában a teljesítmény könnyen mérhető, és a visszajelzés gyors.",
+    "answer": false
+   },
+   {
+    "text": "A modellek szerint nem létezik egyetlen „jó” kultúratípus.",
+    "answer": true
+   }
+  ],
+  "explanation": "A macho gyors visszacsatolású, a folyamatkultúrában a teljesítmény nehezen mérhető és a visszajelzés csekély.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-034",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "parositas",
+  "points": 4,
+  "question": "Párosítsa a helyzeteket a Handy-féle kultúratípusokkal!",
+  "answer": [
+   [
+    "Az alapító mindenről dönt, kevés az írott szabály",
+    "hatalomkultúra (Zeusz)"
+   ],
+   [
+    "A munkaköri leírás és a hatáskörök fontosabbak, mint a személy",
+    "szerepkultúra (Apollón)"
+   ],
+   [
+    "A szakértelem a hatalom forrása, a munka projektek köré szerveződik",
+    "feladatkultúra (Athéné)"
+   ],
+   [
+    "Autonóm szakértők közös irodát tartanak fenn, a szervezet őket szolgálja",
+    "személyiségkultúra (Dionüszosz)"
+   ]
+  ],
+  "extra": [
+   "machokultúra",
+   "folyamatkultúra",
+   "technokraták"
+  ],
+  "explanation": "A válaszok közé a ZH-hoz hasonlóan más tipológiák elemei is be vannak keverve (Deal–Kennedy-nevek, Schein szakmakultúrái); ezek nem Handy-típusok.",
+  "source": "3. ZH jegyzet 3.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-035",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "parositas",
+  "points": 4,
+  "question": "Párosítsa a dimenziók értékeit a Deal–Kennedy-típusokkal!",
+  "answer": [
+   [
+    "magas kockázat, gyors visszacsatolás",
+    "machokultúra"
+   ],
+   [
+    "magas kockázat, lassú visszacsatolás",
+    "kockázatkultúra"
+   ],
+   [
+    "alacsony kockázat, gyors visszacsatolás",
+    "„kenyér és játék” kultúra"
+   ],
+   [
+    "alacsony kockázat, lassú visszacsatolás",
+    "folyamatkultúra"
+   ]
+  ],
+  "explanation": "A kockázat és a visszacsatolás sebessége együtt jelöli ki a negyedet.",
+  "source": "3. ZH jegyzet 3.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-8-036",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa a leírásokat Schein szakmakultúráival és a jéghegy szintjeivel!",
+  "answer": [
+   [
+    "a pénzügyi eredményt, a fennmaradást és a kontrollt nézi",
+    "vezérek"
+   ],
+   [
+    "hatékony, kiszámítható, automatizált működést akar",
+    "technokraták"
+   ],
+   [
+    "helyi tapasztalatra, együttműködésre és alkalmazkodásra épít",
+    "végrehajtók"
+   ],
+   [
+    "ceremóniák, logó, zsargon",
+    "látható jelek (1. szint)"
+   ],
+   [
+    "küldetésnyilatkozat",
+    "értékek (2. szint)"
+   ],
+   [
+    "magától értetődő, sokszor nem tudatos hiedelmek",
+    "előfeltevések (3. szint)"
+   ]
+  ],
+  "explanation": "A szakmakultúrák és a jéghegy szintjei különböző csoportok; a küldetésnyilatkozat az értékek szintje.",
+  "source": "3. ZH jegyzet 3.3 · 3.9",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-037",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "parositas",
+  "points": 4,
+  "question": "Párosítsa a Handy-típusokat a jellemzően hozzájuk kapcsolódó szervezeti formával vagy példával!",
+  "answer": [
+   [
+    "hatalomkultúra",
+    "jellemzően lineáris szervezet"
+   ],
+   [
+    "szerepkultúra",
+    "funkcionális, bürokratikusabb szervezet"
+   ],
+   [
+    "feladatkultúra",
+    "jól működő mátrix szervezet"
+   ],
+   [
+    "személyiségkultúra",
+    "ügyvédi iroda, közös orvosi rendelő"
+   ]
+  ],
+  "explanation": "A párhuzam nem egyenlőség: a struktúra átírható úgy, hogy a kultúra megmarad.",
+  "source": "3. ZH jegyzet 3.7 · 3.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-038",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Egy nagyvárosi mentőszolgálat riasztási csapata minden kivonuláskor élet-halál tétben dolgozik, és a beavatkozás eredménye a helyszínen azonnal kiderül. A mentők a pillanatnyi helyzetre koncentrálnak. Határozza meg a Deal–Kennedy-modell alapján, melyik kultúratípusba tartozik az eset, indokolja a modell dimenzióival, és mutassa be a másik három típust és a fő különbségeket! (8 pont)",
+  "answer": [
+   "Típus (1 p): machokultúra – „erős férfiak”.",
+   "Indoklás a két dimenzióval (2 p): a kockázat mértéke magas (nagy a tét), a visszacsatolás gyors (azonnal látszik az eredmény).",
+   "A stressz forrása (1 p): a magas kockázat és a jutalom (siker) megszerzésének vagy elvesztésének lehetősége; a jelenre fókuszál.",
+   "Kockázatkultúra („mindent vagy semmit”) (1 p): magas kockázat, lassú visszacsatolás; hosszú távú, nagy tétű döntések (pl. repülőgépgyártó, olajtársaság).",
+   "„Kenyér és játék” kultúra (1 p): alacsony kockázat, gyors visszacsatolás; a stressz a munka mennyiségéből ered (pl. gyorsétterem).",
+   "Folyamatkultúra (1 p): alacsony kockázat, lassú, csekély visszacsatolás; a „hogyan” számít, bürokrácia (pl. minisztérium).",
+   "Fő különbség (1 p): a macho és a kockázatkultúra is magas kockázatú, a visszacsatolás sebességében térnek el (gyors ↔ lassú); a másik kettő alacsony kockázatú."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): a felsorolt pontok, 1 + 2 + 1 + 3 + 1 = 8 pont.",
+  "source": "3. ZH jegyzet 3.6 · 8.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-039",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Egy hajógyár évekig épít egyetlen óriás tengerjáró hajót, a cég a saját tőkéjét teszi fel rá. A megrendelő elégedettsége és a megtérülés a vízre bocsátás után, évekkel később derül ki; a vezetők a hosszú távú tervek biztonságos végrehajtására figyelnek. Határozza meg a Deal–Kennedy-modell alapján, melyik kultúratípusba tartozik az eset, indokolja a modell dimenzióival, és mutassa be a másik három típust és a fő különbségeket! (8 pont)",
+  "answer": [
+   "Típus (1 p): kockázatkultúra – „mindent vagy semmit”.",
+   "Indoklás a két dimenzióval (2 p): a kockázat mértéke magas (a cég sorsa múlik egy hosszú távú döntésen), a visszacsatolás lassú (évekig nem derül ki az eredmény).",
+   "A stressz forrása (1 p): a magas kockázat, és hogy jó ideig nem lehet tudni, kifizetődik-e a munka.",
+   "Machokultúra (1 p): magas kockázat, gyors visszacsatolás; a jelenre fókuszál (pl. sebészet, reklám).",
+   "„Kenyér és játék” kultúra (1 p): alacsony kockázat, gyors visszacsatolás; a stressz a munka mennyisége (pl. kereskedelem).",
+   "Folyamatkultúra (1 p): alacsony kockázat, lassú visszacsatolás; bürokrácia, a hogyan fontos (pl. gyógyszeripar, minisztérium).",
+   "Fő különbség (1 p): a kockázatkultúra és a macho kockázata magas, de a visszacsatolás lassú ↔ gyors; a hosszú táv és a jelen a fókusz."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): 1 + 2 + 1 + 3 + 1 = 8 pont.",
+  "source": "3. ZH jegyzet 3.6 · 8.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-040",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Egy áruház pénztárosai és eladói naponta több száz kis értékű vásárlást bonyolítanak le, minden vásárlónál azonnal látszik, hogy elégedett-e. A hangulat jó, a csapat szorgalmasan dolgozik, a nehézséget a rengeteg munka jelenti. Határozza meg a Deal–Kennedy-modell alapján, melyik kultúratípusba tartozik az eset, indokolja a modell dimenzióival, és mutassa be a másik három típust és a fő különbségeket! (8 pont)",
+  "answer": [
+   "Típus (1 p): „kenyér és játék” kultúra (a leírása: kemény munka, sok öröm).",
+   "Indoklás a két dimenzióval (2 p): a kockázat alacsony (kis tétű ügyletek), a visszacsatolás gyors (azonnali vevői reakció).",
+   "A stressz forrása (1 p): a munka mennyisége, nem a bizonytalanság.",
+   "Machokultúra (1 p): magas kockázat, gyors visszacsatolás; a stressz a magas kockázat, jelenre fókuszál (pl. sebészet).",
+   "Kockázatkultúra (1 p): magas kockázat, lassú visszacsatolás; hosszú távú, nagy tétű döntések (pl. olajtársaság).",
+   "Folyamatkultúra (1 p): alacsony kockázat, lassú, csekély visszacsatolás; a „hogyan” számít (pl. minisztérium).",
+   "Fő különbség (1 p): a „kenyér és játék” és a folyamatkultúra is alacsony kockázatú, a visszacsatolás gyors ↔ lassú; a másik kettőnél a kockázat magas."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): 1 + 2 + 1 + 3 + 1 = 8 pont.",
+  "source": "3. ZH jegyzet 3.6 · 8.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-041",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Egy kormányhivatal engedélyezési osztályán minden ügyet pontos eljárásrend szerint intéznek. Egy-egy döntés tétje a dolgozó számára kicsi, a munka eredményéről ritkán és késve kapnak visszajelzést; az a fontos, hogy az előírásokat betartsák, és az állás biztonságos. Határozza meg a Deal–Kennedy-modell alapján, melyik kultúratípusba tartozik az eset, indokolja a modell dimenzióival, és mutassa be a másik három típust és a fő különbségeket! (8 pont)",
+  "answer": [
+   "Típus (1 p): folyamatkultúra – bürokrácia.",
+   "Indoklás a két dimenzióval (2 p): a kockázat alacsony (kis tétű döntések), a visszacsatolás lassú és csekély (a teljesítmény nehezen mérhető).",
+   "A stressz forrása (1 p): a bürokratikus folyamatok, a rendszer bénultsága; a cél a biztonságos munkaviszony és a status quo fenntartása.",
+   "Machokultúra (1 p): magas kockázat, gyors visszacsatolás (pl. sebészet, rendőrség).",
+   "Kockázatkultúra (1 p): magas kockázat, lassú visszacsatolás; hosszú távú, nagy tétű döntések (pl. befektetési bank).",
+   "„Kenyér és játék” kultúra (1 p): alacsony kockázat, gyors visszacsatolás; a stressz a munka mennyisége (pl. gyorsétterem).",
+   "Fő különbség (1 p): a folyamatkultúra és a „kenyér és játék” is alacsony kockázatú, a visszacsatolás lassú ↔ gyors."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): 1 + 2 + 1 + 3 + 1 = 8 pont.",
+  "source": "3. ZH jegyzet 3.6 · 8.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-042",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Egy reklámügynökség csapata élőben indít el egy országos kampányt: a költségvetés nagy része egyetlen hétvégén múlik, a közösségi médiában és az eladási számokban a reakciók percek alatt megjelennek, a csapat a pillanatra figyel. Határozza meg a Deal–Kennedy-modell alapján, melyik kultúratípusba tartozik az eset, indokolja a modell dimenzióival, és mutassa be a másik három típust és a fő különbségeket! (8 pont)",
+  "answer": [
+   "Típus (1 p): machokultúra – „erős férfiak”.",
+   "Indoklás a két dimenzióval (2 p): a kockázat magas (a költségvetés nagy része múlik rajta), a visszacsatolás gyors (percek alatt látszanak a reakciók).",
+   "A stressz forrása (1 p): a magas kockázat, a siker elnyerésének vagy elvesztésének lehetősége; a jelenre fókuszál.",
+   "Kockázatkultúra (1 p): magas kockázat, lassú visszacsatolás; „mindent vagy semmit”, hosszú távú döntések (pl. repülőgépgyártó).",
+   "„Kenyér és játék” kultúra (1 p): alacsony kockázat, gyors visszacsatolás; a munka mennyisége a stressz.",
+   "Folyamatkultúra (1 p): alacsony kockázat, lassú visszacsatolás; bürokrácia (pl. minisztérium).",
+   "Fő különbség (1 p): a macho és a kockázatkultúra is magas kockázatú, a visszacsatolás gyors ↔ lassú."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): 1 + 2 + 1 + 3 + 1 = 8 pont.",
+  "source": "3. ZH jegyzet 3.6 · 8.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-8-043",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Egy biztosító kockázatelemző osztálya évtizedes kötelezettségekről dönt nagy összegekkel. A döntések helyességét csak évek, évtizedek múlva lehet megítélni, ezért a csapat a tervezett folyamatok biztonságos végrehajtására törekszik. Határozza meg a Deal–Kennedy-modell alapján, melyik kultúratípusba tartozik az eset, indokolja a modell dimenzióival, és mutassa be a másik három típust és a fő különbségeket! (8 pont)",
+  "answer": [
+   "Típus (1 p): kockázatkultúra – „mindent vagy semmit”.",
+   "Indoklás a két dimenzióval (2 p): a kockázat magas (nagy összegek, hosszú távú kötelezettségek), a visszacsatolás lassú (évtizedek múlva derül ki).",
+   "A stressz forrása (1 p): a magas kockázat, és hogy sokáig nem tudni, megérte-e.",
+   "Machokultúra (1 p): magas kockázat, gyors visszacsatolás; jelenre fókuszál (pl. sportolók, rendőrség).",
+   "„Kenyér és játék” kultúra (1 p): alacsony kockázat, gyors visszacsatolás; a stressz a munka mennyisége (pl. kereskedelem).",
+   "Folyamatkultúra (1 p): alacsony kockázat, lassú visszacsatolás; bürokrácia, a hogyan számít.",
+   "Fő különbség (1 p): a kockázatkultúra és a macho kockázata is magas, a visszacsatolás lassú ↔ gyors."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): 1 + 2 + 1 + 3 + 1 = 8 pont.",
+  "source": "3. ZH jegyzet 3.6 · 8.2",
+  "official": false,
+  "difficulty": 3
+ }
+]

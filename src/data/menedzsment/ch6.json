@@ -1,0 +1,639 @@
+[
+ {
+  "id": "mn-6-001",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "igaz-hamis",
+  "question": "A motiváció dönt arról, hogy a viselkedés milyen irányú, mennyire intenzív és mennyi ideig tartós.",
+  "answer": true,
+  "explanation": "A jegyzet szerint a motiváció a késztetést célirányos cselekvéssé szervezi, és ennek során dönt a viselkedés irányáról (merre), erősségéről (mennyire) és kitartásáról (meddig).",
+  "source": "3. ZH jegyzet 1.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-6-002",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "igaz-hamis",
+  "question": "A késztetés szervezi célirányos cselekvéssé a motivációt.",
+  "answer": false,
+  "explanation": "Fordítva van: a motiváció szervezi célirányos cselekvéssé a késztetést. A késztetés maga a cselekvésre irányuló belső indíttatás, amelyet a szükséglet (hiány vagy kívánt állapot) vált ki.",
+  "source": "3. ZH jegyzet 1.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-003",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "igaz-hamis",
+  "question": "A folyamatelméletek azt vizsgálják, hogy milyen folyamat során alakul ki a motiváció.",
+  "answer": true,
+  "explanation": "A tartalomelméletek (Maslow, Alderfer, Herzberg, McClelland) azt kérdezik, mi motiválja az embert; a folyamatelméletek (Vroom, Adams, Skinner, Porter–Lawler) azt, hogyan alakul ki a motiváció.",
+  "source": "3. ZH jegyzet 1.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-004",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "igaz-hamis",
+  "question": "A hatalomvágy és a társulási igény a szocializáció során kialakuló, tanult szükséglet.",
+  "answer": true,
+  "explanation": "A teljesítmény-, a hatalom- és a társulási szükségletet a jegyzet a tanulás és szocializáció eredményének tekinti, szemben az éhséggel vagy a szomjúsággal, amelyek veleszületettek.",
+  "source": "3. ZH jegyzet 1.7",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-6-005",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "igaz-hamis",
+  "question": "Maslow modelljében a dicséret és a munkahelyi pozíció a szociális szükségletek szintjének szervezeti példája.",
+  "answer": false,
+  "explanation": "Ezek az elismerés iránti szükséglet szintjéhez tartoznak. A szociális szint szervezeti példája a munkahelyi barátság.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-006",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "igaz-hamis",
+  "question": "Maslow szerint egy magasabb szintű szükséglet csak akkor kezd el hatni, ha az alatta lévők már kielégültek.",
+  "answer": true,
+  "explanation": "Ez a modell alapgondolata: a motivációs alapelv szerint mindig a következő, még kielégítetlen szükséglet motivál.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-6-007",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "igaz-hamis",
+  "question": "A nyolcszintű Maslow-modellben a transzcendencia igény áll a hierarchia csúcsán.",
+  "answer": true,
+  "explanation": "A nyolcszintű változatban a kognitív és az esztétikai szükséglet az elismerés és az önmegvalósítás között áll, a legfelső szint pedig a transzcendencia igény (másokat segíteni a kiteljesedésben).",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-008",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "igaz-hamis",
+  "question": "Alderfer ERG-elméletében a mások általi elismerés a fejlődési (G) szükségletek közé tartozik.",
+  "answer": false,
+  "explanation": "A mások általi elismerés az R (kapcsolati) csoportba tartozik. A G a bennünk rejlő potenciál kibontakoztatása: az önbecsülés és az önmegvalósítás.",
+  "source": "3. ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-009",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "igaz-hamis",
+  "question": "Alderfer szerint ha a fejlődési igény tartósan nem teljesül, az a kapcsolati, majd az anyagi szükségletek felé fordíthatja a figyelmet.",
+  "answer": true,
+  "explanation": "Ez a frusztráció–regresszió (G → R → E), amely Maslow merev hierarchiájától megkülönbözteti az ERG-modellt.",
+  "source": "3. ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-010",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "igaz-hamis",
+  "question": "Herzberg szerint a higiénés tényezők javítása az átlagos szint fölött is meredeken növeli az elégedettséget.",
+  "answer": false,
+  "explanation": "A higiénés görbe az átlagos szint után vízszintes: az elégedetlenséget szünteti meg, elégedettséget nem teremt. A motivátorok emelik az elégedettséget az átlagos szint fölött.",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-011",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "igaz-hamis",
+  "question": "Herzberg eredeti kutatásának mintája mérnökökből és könyvelőkből állt, ami az eredmények általánosíthatóságát korlátozza.",
+  "answer": true,
+  "explanation": "A jegyzet a kritikák között említi, hogy a minta szűk volt (203 mérnök és könyvelő).",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-012",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "igaz-hamis",
+  "question": "McClelland szerint a társulási motívum erős pozitív korrelációban áll a teljesítménnyel.",
+  "answer": false,
+  "explanation": "A teljesítménymotívum korrelál erősen pozitívan, a hatalommotívum gyengén; a társulásnál nincs korreláció.",
+  "source": "3. ZH jegyzet 1.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-013",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "igaz-hamis",
+  "question": "A jegyzet szerint a menedzseri sikerhez mindig a legerősebb teljesítménymotívum kell.",
+  "answer": false,
+  "explanation": "A teljesítménymotivált embert a saját teljesítménye érdekli. A menedzseri sikerhez a szerephez illeszkedő motívumprofil fontos, nem egyetlen motívum maximuma.",
+  "source": "3. ZH jegyzet 1.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-014",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy hallgató két éjszaka alig aludt, és most mindenáron le akar dőlni pihenni. A motivált magatartás láncának melyik elemét írja le, hogy „le akar dőlni”?",
+  "options": [
+   "késztetés",
+   "szükséglet",
+   "motiváció",
+   "célirányos viselkedés"
+  ],
+  "answer": "késztetés",
+  "explanation": "Az alváshiány a szükséglet; a „le akar dőlni” a cselekvésre irányuló belső indíttatás, vagyis a késztetés. A motiváció a késztetést szervezi célirányos cselekvéssé, a viselkedés maga a lefekvés.",
+  "source": "3. ZH jegyzet 1.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-015",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik elmélet tartalomelmélet?",
+  "options": [
+   "McClelland tanult szükségletek elmélete",
+   "Vroom elváráselmélete",
+   "Adams méltányosságelmélete",
+   "Skinner megerősítéselmélete"
+  ],
+  "answer": "McClelland tanult szükségletek elmélete",
+  "explanation": "A tartalomelméletek azt kérdezik, mi motiválja az embert (Maslow, Alderfer, Herzberg, McClelland). Vroom, Adams és Skinner folyamatelméletek.",
+  "source": "3. ZH jegyzet 1.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-6-016",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik szükséglet tanult, szocializáció során kialakuló szükséglet a jegyzet szerint?",
+  "options": [
+   "hatalomvágy",
+   "éhség",
+   "szomjúság",
+   "autonómia"
+  ],
+  "answer": "hatalomvágy",
+  "explanation": "A fiziológiai szükségletek és a pszichológiai alapszükségletek (autonómia, kompetencia, kötődés) veleszületettek; a teljesítmény-, hatalom- és társulási igény tanult.",
+  "source": "3. ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-6-017",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy cég nyugdíj-előtakarékossági programot és biztonságos munkakörnyezetet kínál. Maslow szervezeti példái szerint melyik szintet szolgálja ez?",
+  "options": [
+   "biztonsági szükségletek",
+   "szociális szükségletek",
+   "fiziológiai szükségletek",
+   "az elismerés iránti szükséglet"
+  ],
+  "answer": "biztonsági szükségletek",
+  "explanation": "A stabilitás és a munkabiztonság a biztonsági szint szervezeti példája; az alapfizetés a fiziológiai szinté.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-018",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik NEM tartozik a Maslow-modell nyolcszintű változatának új, kiegészítő szintjei közé?",
+  "options": [
+   "társulási szükséglet",
+   "kognitív szükséglet",
+   "esztétikai szükséglet",
+   "transzcendencia igény"
+  ],
+  "answer": "társulási szükséglet",
+  "explanation": "A kognitív, az esztétikai szükséglet és a transzcendencia igény Maslow későbbi kiegészítése. A társulás McClelland tanult motívuma.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-019",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik a Maslow-modell jegyzetben említett kritikája?",
+  "options": [
+   "Az, hogy a szükségletek sorrendje minden kultúrában érvényes-e, kérdéses, mert az önmegvalósítás hangsúlya nyugati, individualista értékeket tükrözhet.",
+   "A modell nem tartalmaz fizikai szükségleteket.",
+   "A modell szerint egyszerre csak egy szükséglet lehet jelen.",
+   "A modell szerint a pénz az egyetlen motivációs eszköz."
+  ],
+  "answer": "Az, hogy a szükségletek sorrendje minden kultúrában érvényes-e, kérdéses, mert az önmegvalósítás hangsúlya nyugati, individualista értékeket tükrözhet.",
+  "explanation": "A kritika a sorrend kulturális érvényére és az empirikus igazolás hiányára vonatkozik. Maslow maga is megengedi, hogy egyszerre több szükséglet legyen jelen.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-020",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy fejlesztő évek óta ugyanazt a feladatot kapja, tanulási lehetősége nincs. Egyre többet beszélget a kollégákkal, majd már csak a fizetésemelés érdekli. Melyik jelenséget mutatja ez Alderfer elmélete szerint?",
+  "options": [
+   "frusztráció–regresszió",
+   "kielégülés–előrelépés",
+   "hierarchiatörvény",
+   "racionalizálás"
+  ],
+  "answer": "frusztráció–regresszió",
+  "explanation": "A fejlődési (G) szükséglet kielégítetlensége felerősíti a kapcsolati (R), végül a létérdekeket (E): ez a G → R → E irányú regresszió. A kielégülés–előrelépés E → R → G irányú.",
+  "source": "3. ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-021",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik felsorolás tartalmaz kizárólag Herzberg-féle motivátorokat?",
+  "options": [
+   "felelősség, előrelépés, teljesítmény",
+   "elismerés, biztonság, fejlődés",
+   "fizetés, felelősség, fejlődés",
+   "a munka maga, kapcsolat a főnökkel, elismerés"
+  ],
+  "answer": "felelősség, előrelépés, teljesítmény",
+  "explanation": "A biztonság, a fizetés és a kapcsolat a főnökkel higiénés tényező; a felelősség, az előrelépés, a teljesítmény, az elismerés, a fejlődés és a munka maga motivátor.",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-022",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy cég modern irodát, kiszámítható fizetést és jó munkafeltételeket ad, de a munka monoton, felelősség és előrelépés nincs. Mi várható Herzberg szerint?",
+  "options": [
+   "nem lesz elégedetlenség, de tartós motiváció sem alakul ki",
+   "a dolgozók elégedettek és motiváltak lesznek",
+   "a dolgozók elégedetlenek lesznek, mert a motivátorok hiánya elégedetlenséget okoz",
+   "a fizetés emelése tartósan motiválni fog"
+  ],
+  "answer": "nem lesz elégedetlenség, de tartós motiváció sem alakul ki",
+  "explanation": "A higiénés tényezők megfelelő szintje csak az elégedetlenséget szünteti meg. A motivációhoz a munka tartalmát kell gazdagítani.",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-023",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy dolgozó a legjobban csapatban, sok emberi kapcsolat mellett érzi jól magát, és nehezen vállal népszerűtlen döntést. Melyik McClelland-motívum dominál nála?",
+  "options": [
+   "társulási motívum",
+   "teljesítménymotívum",
+   "hatalommotívum",
+   "létérdek (E)"
+  ],
+  "answer": "társulási motívum",
+  "explanation": "A kapcsolódás és az elfogadás iránti szükséglet a társulási motívum, amely nehezítheti a konfliktusvállalást és a népszerűtlen döntéseket.",
+  "source": "3. ZH jegyzet 1.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-024",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "McClelland motívumai közül melyik áll erős pozitív korrelációban a teljesítménnyel?",
+  "options": [
+   "a teljesítménymotívum",
+   "a hatalommotívum",
+   "a társulási motívum",
+   "mindhárom egyformán"
+  ],
+  "answer": "a teljesítménymotívum",
+  "explanation": "Teljesítmény: erős pozitív; hatalom: gyenge pozitív; társulás: nincs korreláció.",
+  "source": "3. ZH jegyzet 1.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-025",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Herzberg elméletéről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A munkahely biztonsága és a vállalati szabályzat higiénés tényező.",
+    "answer": true
+   },
+   {
+    "text": "A higiénés tényezők javítása az átlagos szint fölött is meredeken növeli az elégedettséget.",
+    "answer": false
+   },
+   {
+    "text": "A motivátorok a munka tartalmához kötődnek (pl. felelősség, előrelépés, fejlődés).",
+    "answer": true
+   },
+   {
+    "text": "Az elégedettség és az elégedetlenség egyetlen skála két végpontja.",
+    "answer": false
+   },
+   {
+    "text": "Az eredeti kutatás mintája 203 mérnök és könyvelő volt.",
+    "answer": true
+   }
+  ],
+  "explanation": "Herzbergnél két külön dimenzió van: a higiénés tényezők az elégedetlenséget csökkentik, a motivátorok az elégedettséget növelik. A minta szűk volta a modell kritikája.",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-026",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Herzberg tényezőinek besorolásáról! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "Higiénés tényezők: fizetés, munkafelügyelet, kapcsolat a főnökkel.",
+    "answer": true
+   },
+   {
+    "text": "Motivátorok: teljesítmény, elismerés, a munka maga.",
+    "answer": true
+   },
+   {
+    "text": "Higiénés tényezők: beosztás, magánélet, fejlődés.",
+    "answer": false
+   },
+   {
+    "text": "Motivátorok: felelősség, előrelépés, munkahelyi biztonság.",
+    "answer": false
+   },
+   {
+    "text": "Higiénés tényezők: vállalati szabályzat, munkahelyi biztonság, kapcsolat a kollégákkal.",
+    "answer": true
+   }
+  ],
+  "explanation": "A fejlődés motivátor, a munkahelyi biztonság higiénés tényező, ezért a harmadik és a negyedik állítás hamis.",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-027",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Herzbergről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A fizetés motivátor, mert tartósan növeli a teljesítményt.",
+    "answer": false
+   },
+   {
+    "text": "A jó munkafeltételek az elégedetlenséget csökkentik, de elégedettséget nem teremtenek.",
+    "answer": true
+   },
+   {
+    "text": "A kapcsolat a kollégákkal motivátor.",
+    "answer": false
+   },
+   {
+    "text": "A munkakör gazdagítása a motivátorokra épít.",
+    "answer": true
+   },
+   {
+    "text": "Maslow-val összevetve a higiénés tényezők nagyjából az alsó három szintnek felelnek meg.",
+    "answer": true
+   }
+  ],
+  "explanation": "A fizetés és a kollégákkal való kapcsolat higiénés tényező. A motivátorok a munka tartalmát gazdagítják, és nagyjából Maslow felső két szintjének felelnek meg.",
+  "source": "3. ZH jegyzet 1.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-6-028",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat Maslow és Alderfer elméletéről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "Maslow modelljében egy időben több szükséglet is jelen lehet, különböző mértékben kielégítve.",
+    "answer": true
+   },
+   {
+    "text": "Alderfernél csak felfelé, E → R → G irányban lehet elmozdulni.",
+    "answer": false
+   },
+   {
+    "text": "Az ERG-modell Maslow öt szükségletcsoportját három tágabb kategóriába rendezi.",
+    "answer": true
+   },
+   {
+    "text": "Maslow modelljét az empirikus vizsgálatok következetesen igazolták.",
+    "answer": false
+   },
+   {
+    "text": "A nyolcszintű Maslow-modellben a kognitív és az esztétikai szükséglet az elismerés és az önmegvalósítás között áll.",
+    "answer": true
+   }
+  ],
+  "explanation": "Alderfernél a frusztráció–regresszió lefelé (G → R → E) is mozgat. Maslow ötszintű modelljét az empirikus kutatások nem támasztották alá következetesen.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-029",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat McClellandről! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A teljesítménymotívumú személyt a pénz nem motiválja erősen.",
+    "answer": true
+   },
+   {
+    "text": "A hatalommotívum soha nem fontos a menedzseri szerepben.",
+    "answer": false
+   },
+   {
+    "text": "A társulási motívum nehezítheti a népszerűtlen döntések meghozatalát.",
+    "answer": true
+   },
+   {
+    "text": "A motívumokat a tanulás és a szocializáció alakítja ki.",
+    "answer": true
+   },
+   {
+    "text": "A hatalommotívum erős pozitív korrelációban áll a teljesítménnyel.",
+    "answer": false
+   }
+  ],
+  "explanation": "A hatalommotívum a menedzseri szerephez lehet fontos, különösen ha közös célt szolgál, a teljesítménnyel pedig csak gyenge pozitív kapcsolatban áll.",
+  "source": "3. ZH jegyzet 1.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-030",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "parositas",
+  "points": 5,
+  "question": "Párosítsa a Maslow-szinteket a szervezeti példájukkal!",
+  "answer": [
+   [
+    "Fiziológiai szükséglet",
+    "az alapfizetés"
+   ],
+   [
+    "Biztonsági szükséglet",
+    "nyugdíj-előtakarékossági lehetőség"
+   ],
+   [
+    "Szociális szükséglet",
+    "jó baráti viszony a kollégákkal"
+   ],
+   [
+    "Elismerés iránti szükséglet",
+    "előléptetés és dicséret"
+   ],
+   [
+    "Önmegvalósítás",
+    "kihívást jelentő, kreatív munka"
+   ]
+  ],
+  "explanation": "A példák a jegyzet Maslow-táblázatából valók: alapfizetés, munkabiztonság, munkahelyi barátok, státusz és dicséret, teljesítménykihívást jelentő munka.",
+  "source": "3. ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-031",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "parositas",
+  "points": 4,
+  "question": "Párosítsa a tartalomelméleteket a jellemző fogalmukkal!",
+  "answer": [
+   [
+    "Maslow",
+    "hierarchiatörvény"
+   ],
+   [
+    "Alderfer",
+    "frusztráció–regresszió"
+   ],
+   [
+    "Herzberg",
+    "higiénés tényezők és motivátorok"
+   ],
+   [
+    "McClelland",
+    "teljesítmény-, hatalom- és társulási motívum"
+   ]
+  ],
+  "explanation": "Mindegyik tartalomelmélethez egy kulcsfogalom tartozik.",
+  "source": "3. ZH jegyzet 1.4 · 1.5 · 1.6 · 1.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-6-032",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "parositas",
+  "points": 6,
+  "question": "Párosítsa a leírásokat a megfelelő fogalommal!",
+  "answer": [
+   [
+    "valamilyen hiány, illetve egy elérni kívánt helyzet, amely cselekvésre indíthat",
+    "szükséglet"
+   ],
+   [
+    "a cselekvésre irányuló belső indíttatás",
+    "késztetés"
+   ],
+   [
+    "a belső indíttatást célirányos cselekvéssé rendezi, és kijelöli, merre, mennyire erősen és meddig tart a viselkedés",
+    "motiváció"
+   ],
+   [
+    "azt vizsgálja, mi motiválja az embert",
+    "tartalomelmélet"
+   ],
+   [
+    "azt vizsgálja, milyen folyamat során alakul ki a motiváció",
+    "folyamatelmélet"
+   ],
+   [
+    "a motiváció bizonyos feltételek mellett működik jól",
+    "szituációfüggő motiváció"
+   ]
+  ],
+  "explanation": "A motivált magatartás lánca: szükséglet → késztetés → motiváció → célirányos viselkedés. Az elméletcsoportok a kérdésük szerint különülnek el.",
+  "source": "3. ZH jegyzet 1.1 · 1.2",
+  "official": false,
+  "difficulty": 3
+ }
+]

@@ -107,21 +107,41 @@ export function isCorrect(q, response) {
   return response === q.answer;
 }
 
-// Points a response earns in a mock ZH. Többszörös választás: points shared by the statements (the ZH scores
-// each statement); kifejtős: share of the ticked points, rounded down to half points; else all or nothing.
-export function score(q, response) {
+// Kifejtős: the weight of each model-answer point, read from its "(N p)" when they add up to the question's points,
+// otherwise equal.
+export function essayWeights(q) {
+  const w = q.answer.map((a) => +(a.match(/\((\d+(?:[.,]\d+)?) p\)/)?.[1] ?? NaN));
+  return w.every((x) => x > 0) && Math.abs(w.reduce((a, b) => a + b, 0) - q.points) < 1e-9 ? w : q.answer.map(() => q.points / q.answer.length);
+}
+
+// Points a response earns in a mock ZH, rounded down to half points where it is partial.
+// Többszörös választás: points shared by the statements, or with `mock.multiScoring === 'deduct'` (the real ZH):
+// a ticked true statement earns its share of the points, a ticked false one and a missed true one each lose one
+// share, never below 0, so a perfect answer is worth all the points. Párosítás: per right pair. Kifejtős: the
+// ticked points' weights. Else all or nothing.
+export function score(q, response, mock) {
   const points = q.points ?? 1;
   if (response == null) return 0;
-  const part = (good, all) => Math.floor((points * good) / all * 2) / 2;
-  if (q.type === 'tobbszoros') return part(q.statements.filter((st, k) => response[k] === st.answer).length, q.statements.length);
-  if (q.type === 'kifejtos') return part(response.got?.length ?? 0, q.answer.length);
+  const half = (x) => Math.floor(x * 2 + 1e-9) / 2;
+  if (q.type === 'tobbszoros') {
+    const good = q.statements.filter((st, k) => response[k] === st.answer).length;
+    if (mock?.multiScoring !== 'deduct') return half((points * good) / q.statements.length);
+    const trues = q.statements.filter((st) => st.answer).length;
+    const net = q.statements.reduce((s, st, k) => s + (st.answer ? (response[k] ? 1 : -1) : response[k] ? -1 : 0), 0);
+    return Math.max(0, half((points * net) / trues));
+  }
+  if (q.type === 'parositas') return half((points * q.answer.filter(([l, r]) => response[l] === r).length) / q.answer.length);
+  if (q.type === 'kifejtos') {
+    const w = essayWeights(q);
+    return half((response.got ?? []).reduce((s, k) => s + (w[k] ?? 0), 0));
+  }
   return isCorrect(q, response) ? points : 0;
 }
 
 export function correctText(q) {
   if (isTrueFalse(q)) return q.answer ? 'Igaz' : 'Hamis';
   if (q.type === 'rovid-valasz') return q.answer[0];
-  if (q.type === 'parositas') return q.answer.map(([l, r]) => `${l}: ${r}`).join('\n');
+  if (q.type === 'parositas') return q.answer.map(([l, r]) => `${l}: ${r}`).join('\n') + (q.extra ? `\nNincs hozzájuk pár: ${q.extra.join(', ')}` : '');
   if (q.type === 'szamolas') return q.fields.map((f) => `${f.label} ${f.answer}`).join('\n');
   if (q.type === 'tobbszoros') return q.statements.map((st) => `${st.answer ? 'Igaz' : 'Hamis'}: ${st.text}`).join('\n');
   if (q.type === 'relacio') return `${q.answer}) ${RELACIO[q.answer]}`;
@@ -201,8 +221,12 @@ export const MOCK_MIX = { 'igaz-hamis': 13, feleletvalasztos: 4, 'rovid-valasz':
 // ZH-level: the real practice-ZH questions and the hard ones written to match them.
 export const zhLevel = (q) => q.official || q.difficulty === 3;
 
+// A `mix` entry is a count, or { n, chapters, boost, pairs, points }: draw only from these chapters, weight a chapter
+// by `boost[chapter]` (default 1), only matching items with this many pairs, and give the n questions these points in total.
+export const mixCount = (mix) => Object.values(mix).reduce((a, v) => a + (v.n ?? v), 0);
+
 // Mock ZH: the real ZH's type mix, each type spread over the chapters in proportion to the pool;
-// ZH-level questions only, unless a type has too few of them.
+// ZH-level questions only, unless a type has too few of them. `mock.ordered` keeps the exam's parts in order.
 export function drawMock(questions, mock) {
   const mix = mock?.mix ?? MOCK_MIX;
   // Calculation ZH (Matematika): a fixed number of tasks from every task type.
@@ -211,16 +235,21 @@ export function drawMock(questions, mock) {
     return Object.keys(byChapter).sort((a, b) => a - b).flatMap((c) => shuffle(byChapter[c]).slice(0, mock.perChapter));
   }
   const picked = [];
-  for (const [type, quota] of Object.entries(mix)) {
-    const all = questions.filter((q) => q.type === type);
+  for (const [type, spec] of Object.entries(mix)) {
+    const { n: quota, chapters, pairs, boost = {}, points } = typeof spec === 'number' ? { n: spec } : spec;
+    const all = questions.filter((q) => q.type === type && (!chapters || chapters.includes(q.chapter)) && (!pairs || q.answer.length === pairs));
     const hard = all.filter(zhLevel);
     const pool = hard.length >= quota ? hard : all;
-    const byChapter = Object.groupBy ? Object.groupBy(pool, (q) => q.chapter) : groupBy(pool);
-    const weights = Object.fromEntries(Object.entries(byChapter).map(([c, qs]) => [c, qs.length]));
-    const share = apportion(weights, Math.min(quota, pool.length));
-    for (const [c, n] of Object.entries(share)) picked.push(...shuffle(byChapter[c]).slice(0, n));
+    const want = Math.min(quota, pool.length);
+    const byChapter = groupBy(pool);
+    const weights = Object.fromEntries(Object.entries(byChapter).map(([c, qs]) => [c, qs.length * (boost[c] ?? 1)]));
+    const share = apportion(weights, want);
+    const got = Object.entries(share).flatMap(([c, n]) => shuffle(byChapter[c]).slice(0, n));
+    // A chapter with fewer questions than its share: fill up from the rest of the pool.
+    got.push(...shuffle(pool.filter((q) => !got.includes(q))).slice(0, want - got.length));
+    picked.push(...shuffle(got).map((q) => (points ? { ...q, points: points / quota } : q)));
   }
-  return shuffle(picked);
+  return mock?.ordered ? picked : shuffle(picked);
 }
 
 function groupBy(list) {

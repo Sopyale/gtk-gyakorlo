@@ -1,0 +1,376 @@
+[
+ {
+  "id": "mn-10-001",
+  "chapter": 10,
+  "section": "10.1",
+  "type": "igaz-hamis",
+  "question": "Egy koncertteremben ülő nézők csoportot alkotnak, mert egy térben tartózkodnak, és ugyanazt a műsort nézik.",
+  "answer": false,
+  "explanation": "A csoport definíciója szerint kommunikáció és interakció kell egy feladat elvégzése során. Egymásra hatás nélkül csak személyek együttese van.",
+  "source": "3. ZH jegyzet 5.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-002",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "igaz-hamis",
+  "question": "A társas lógás azt jelenti, hogy a csoport méretének növekedésével az egy főre jutó átlagos termelékenység csökken, mert a csoport erőfeszítése kisebb az egyéni hozzájárulások összegénél.",
+  "answer": true,
+  "explanation": "A jegyzet szerint ez a nagyobb csoportok jellemző hátránya (a szervezeti hátrányok között).",
+  "source": "3. ZH jegyzet 5.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-10-003",
+  "chapter": 10,
+  "section": "10.2",
+  "type": "igaz-hamis",
+  "question": "A bizonytalan felelősség a csoportmunka egyéni szempontú hátránya.",
+  "answer": false,
+  "explanation": "A bizonytalan felelősség szervezeti szempontú hátrány (a társas lógással, a potyautas-effektussal együtt). Az egyéni hátrányok: feszültség, meg nem térülő személyes befektetés, elutasítás, ellentétek.",
+  "source": "3. ZH jegyzet 5.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-10-004",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "igaz-hamis",
+  "question": "A nagyobb csoportokban elfogadottabb az autoriter vezetés, és alacsonyabb a munkával való elégedettség.",
+  "answer": true,
+  "explanation": "Nagyobb csoportokban valószínűbbek a formalizált szabályok is, az egyének hozzájárulása némileg csökken.",
+  "source": "3. ZH jegyzet 5.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-005",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "igaz-hamis",
+  "question": "Az informális csoport spontán módon alakul, tagsága változó és nyitott.",
+  "answer": true,
+  "explanation": "A formális csoport ezzel szemben állandó és zárt, rögzített működési elvekkel és formális vezetővel.",
+  "source": "3. ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-006",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "igaz-hamis",
+  "question": "A csoporton belüli egészségtelen verseny csökkenti a kohéziót.",
+  "answer": true,
+  "explanation": "A külső versenyhelyzet viszont növeli az összetartást; a csoportösztönzők erősítik, az egyéni ösztönzők gyengítik a kohéziót.",
+  "source": "3. ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-007",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "igaz-hamis",
+  "question": "Az izolált, elkülönülő csoportok általában kevésbé összetartóak.",
+  "answer": false,
+  "explanation": "Az elkülönítés erősíti a kohéziót: az izolált csoportok nagyobb összetartást mutatnak, egyedinek és különlegesnek érzik magukat.",
+  "source": "3. ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-008",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "igaz-hamis",
+  "question": "A csoportnormák kizárólag írott szabályok lehetnek.",
+  "answer": false,
+  "explanation": "A normák a működésre vonatkozó írott és íratlan szabályok, informális követelmények.",
+  "source": "3. ZH jegyzet 5.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-10-009",
+  "chapter": 10,
+  "section": "10.7",
+  "type": "igaz-hamis",
+  "question": "Belbin szerint a csapat akkor teljesít jól, ha minél heterogénebb, és minél több szerep jelenik meg benne.",
+  "answer": true,
+  "explanation": "Nem az számít, hogy csupa szakértő és magas képességű ember van a csapatban.",
+  "source": "3. ZH jegyzet 5.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-010",
+  "chapter": 10,
+  "section": "10.8",
+  "type": "igaz-hamis",
+  "question": "A csoportfejlődés teljesítés szakaszában alakulnak ki először a csoportnormák.",
+  "answer": false,
+  "explanation": "A normák a normázás szakaszában alakulnak ki; a teljesítés szakaszában már internalizáció és rugalmas csoportszerepek jellemzik a csoportot.",
+  "source": "3. ZH jegyzet 5.8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-011",
+  "chapter": 10,
+  "section": "10.1",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Mi különbözteti meg a csapatot (team) az egyszerű csoporttól az oktató kiemelése szerint?",
+  "options": [
+   "egyértelmű közös cél, és ennek eléréséhez a tagok kölcsönösen függenek egymástól",
+   "spontán alakul, tagsága változó és nyitott",
+   "tagjai csak egy térben tartózkodnak",
+   "állandó, zárt, formális vezetővel rendelkezik"
+  ],
+  "answer": "egyértelmű közös cél, és ennek eléréséhez a tagok kölcsönösen függenek egymástól",
+  "explanation": "A csapatnál a közös cél és a kölcsönös függés a lényeg; a team meghatározott időn belül viszonylag szűk körű célokat valósít meg.",
+  "source": "3. ZH jegyzet 5.1 · 5.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-012",
+  "chapter": 10,
+  "section": "10.2",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik a csoporttagság egyéni szempontú előnye?",
+  "options": [
+   "a támogatottság és a biztonság",
+   "a több tudás a szervezetben",
+   "a jobb döntések",
+   "a gyorsabb információáramlás"
+  ],
+  "answer": "a támogatottság és a biztonság",
+  "explanation": "A többi válasz szervezeti szempontú előny.",
+  "source": "3. ZH jegyzet 5.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-013",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Problémamegoldási feladatra a jegyzet szerint melyik csoportméret ajánlott?",
+  "options": [
+   "5–7 fő",
+   "2 fő",
+   "9–11 fő",
+   "40 fő felett"
+  ],
+  "answer": "5–7 fő",
+  "explanation": "A diák szerint 5–7 fős csoportok alkalmasak problémamegoldásra.",
+  "source": "3. ZH jegyzet 5.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-014",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy kórház orvosigazgatója, ápolási igazgatója és gazdasági vezetője hetente egyeztetik a részlegek munkáját. Melyik teamtípus ez?",
+  "options": [
+   "vezetői csapat",
+   "problémamegoldó csapat",
+   "virtuális csapat",
+   "minőségi kör"
+  ],
+  "answer": "vezetői csapat",
+  "explanation": "A vezetői csapat különböző funkciók vezetőiből áll, és a többi csapat munkáját koordinálja.",
+  "source": "3. ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-10-015",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy gyártósor dolgozói és művezetői havonta összeülnek, hogy megvitassák a minőségi problémákat. Melyik teamtípus ez?",
+  "options": [
+   "minőségi kör",
+   "vezetői csapat",
+   "munkacsoport",
+   "problémamegoldó csapat"
+  ],
+  "answer": "minőségi kör",
+  "explanation": "A minőségi kör dolgozókból és vezetőkből áll, és időnként találkozik a problémák megvitatására.",
+  "source": "3. ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-016",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik tényező erősíti a csoport kohézióját?",
+  "options": [
+   "külső fenyegetés",
+   "egyéni ösztönzők",
+   "a csoport méretének növekedése",
+   "a csoporton belüli egészségtelen verseny"
+  ],
+  "answer": "külső fenyegetés",
+  "explanation": "A közös külső fenyegetés megvilágítja a kölcsönös függést. A többi tényező gyengíti a kohéziót.",
+  "source": "3. ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-017",
+  "chapter": 10,
+  "section": "10.8",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Egy projektcsapatban két hete viták folynak a prioritásokról és arról, ki legyen a vezető; klikkek alakulnak. Melyik fejlődési szakaszban jár a csoport?",
+  "options": [
+   "ütközés",
+   "alakulás",
+   "normázás",
+   "teljesítés"
+  ],
+  "answer": "ütközés",
+  "explanation": "A konfliktusok, a harc a vezető szerepért és a klikkesedés az ütközés (storming) jellemzői.",
+  "source": "3. ZH jegyzet 5.8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-018",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "points": 1,
+  "question": "Melyik csoporttípus jellemzője, hogy spontán módon alakul, változó és nyitott?",
+  "options": [
+   "informális csoport",
+   "formális csoport",
+   "feladatcsoport (team)",
+   "munkacsoport"
+  ],
+  "answer": "informális csoport",
+  "explanation": "Az informális csoport egyéni szükségletek, vonzalmak és érdeklődés alapján szerveződik.",
+  "source": "3. ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mn-10-019",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "tobbszoros",
+  "points": 5,
+  "question": "Jelölje meg az IGAZ állításokat a csoportokról! (Több is igaz lehet.)",
+  "statements": [
+   {
+    "text": "A formális csoport a szervezet munkamegosztása alapján jön létre, állandó és zárt.",
+    "answer": true
+   },
+   {
+    "text": "Az informális csoport rögzített működési elvek és formális vezető mentén szerveződik.",
+    "answer": false
+   },
+   {
+    "text": "A közös (csoportos) ösztönzés erősíti, az egyéni ösztönzés gyengíti az összetartást.",
+    "answer": true
+   },
+   {
+    "text": "A normák az ütközés után, a normázás szakaszában alakulnak ki.",
+    "answer": true
+   },
+   {
+    "text": "A fizikai közelség önmagában elegendő a csoport működéséhez.",
+    "answer": false
+   }
+  ],
+  "explanation": "A fizikai közelség nem elég: közös értékrend, érdekek, gondolkodásmód és normák is kellenek.",
+  "source": "3. ZH jegyzet 5.4 · 5.5 · 5.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mn-10-020",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "parositas",
+  "points": 5,
+  "question": "Párosítsa a leírásokat a teamtípusokkal!",
+  "answer": [
+   [
+    "Egy konkrét probléma megoldására jön létre, azután feloszlik",
+    "problémamegoldó csapat"
+   ],
+   [
+    "Különböző funkciók vezetőiből áll, a többi csapat munkáját hangolja össze",
+    "vezetői csapat"
+   ],
+   [
+    "A szervezet napi munkájáért felel, felhatalmazással önvezető is lehet",
+    "munkacsoport"
+   ],
+   [
+    "Tagjai virtuális térben kapcsolódnak, a vezetői szerep váltakozhat",
+    "virtuális csapat"
+   ],
+   [
+    "Dolgozókból és vezetőkből áll, időnként összeülnek a problémák megvitatására",
+    "minőségi kör"
+   ]
+  ],
+  "explanation": "Az öt teamtípus a 7. szeminárium 8. diáján szerepel.",
+  "source": "3. ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mn-10-021",
+  "chapter": 10,
+  "section": "10.8",
+  "type": "parositas",
+  "points": 5,
+  "question": "Párosítsa a csoportfejlődési szakaszokat a jellemzésükkel!",
+  "answer": [
+   [
+    "Alakulás",
+    "a tagok tapogatóznak, tesztelik az alapszabályokat"
+   ],
+   [
+    "Ütközés",
+    "harc a vezető szerepért, klikkesedés"
+   ],
+   [
+    "Normázás",
+    "megerősödik a kohézió, kialakulnak a normák"
+   ],
+   [
+    "Teljesítés",
+    "internalizáció, rugalmas csoportszerepek"
+   ],
+   [
+    "Szétválás",
+    "a feladat lezárul, értékelés, szomorúság a szétválás miatt"
+   ]
+  ],
+  "explanation": "A sorrend: alakulás → ütközés → normázás → teljesítés → szétválás; új feladatnál újra alakulás.",
+  "source": "3. ZH jegyzet 5.8",
+  "official": false,
+  "difficulty": 2
+ }
+]

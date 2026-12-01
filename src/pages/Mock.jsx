@@ -4,11 +4,13 @@ import Focus from '../components/Focus.jsx';
 import QuestionCard, { Steps, Why } from '../components/QuestionCard.jsx';
 import Ring from '../components/Ring.jsx';
 import { scopeQuestions } from '../lib/data.js';
-import { correctText, drawMock, MOCK_MIX, record, score, TYPES } from '../lib/quiz.js';
+import { correctText, drawMock, MOCK_MIX, mixCount, record, score, TYPES } from '../lib/quiz.js';
 import { href } from '../lib/route.js';
 
 const MINUTES = 20;
 const maxPoints = (qs) => qs.reduce((s, q) => s + (q.points ?? 1), 0);
+// Points like 3,5 or 0,63 (igaz–hamis can be worth a fraction).
+const fmt = (n) => (Math.round(n * 100) / 100).toLocaleString('hu-HU');
 const show = (q, r) => {
   if (r === undefined) return 'nincs válasz';
   if (typeof r === 'boolean') return r ? 'Igaz' : 'Hamis';
@@ -63,7 +65,10 @@ export default function Mock({ subject }) {
           {mock?.perChapter
             ? <p>{mock.minutes} perc, feladattípusonként {mock.perChapter} feladat, összesen {maxPoints(drawMock(scopeQuestions(subject), mock))} pont. Részpont nincs: egy feladat csak akkor ér pontot, ha minden mezője jó. Visszajelzést csak a végén kapsz.</p>
             : mock?.mix
-            ? <p>{mock.minutes ?? MINUTES} perc, {Object.values(mock.mix).reduce((a, b) => a + b, 0)} ZH-szintű kérdés: {Object.entries(mock.mix).map(([t, n]) => `${n} ${TYPES[t].toLowerCase()}`).join(', ')}. A többszörös választás állításonként, a kifejtős a kipipált pontok arányában ér pontot. Visszajelzést csak a végén kapsz.</p>
+            ? <p>{mock.minutes ?? MINUTES} perc, {mixCount(mock.mix)} ZH-szintű kérdés: {Object.entries(mock.mix).map(([t, v]) => `${v.n ?? v} ${TYPES[t].toLowerCase()}`).join(', ')}{mock.points ? `, összesen ${mock.points} pont` : ''}.
+              {mock.multiScoring === 'deduct'
+                ? ' A többszörös választásnál a rossz jelölés és a kihagyott igaz állítás is levon a pontból (0 alá nem mehet), a párosítás páronként, a kifejtős a kipipált pontok súlya szerint ér pontot.'
+                : ' A többszörös választás állításonként, a kifejtős a kipipált pontok arányában ér pontot.'} Visszajelzést csak a végén kapsz.</p>
             : <p>{MINUTES} perc, {Object.values(MOCK_MIX).reduce((a, b) => a + b, 0)} ZH-szintű kérdés: {MOCK_MIX['igaz-hamis']} igaz–hamis, {MOCK_MIX.feleletvalasztos} feleletválasztós, {MOCK_MIX['rovid-valasz']} rövid válasz és {MOCK_MIX.abra} ábrás, mert a ZH-n sok lesz az ábrás kérdés. A kérdések a fejezetek arányában jönnek. Visszajelzést csak a végén kapsz.</p>}
           <button className="btn pri" onClick={() => { setQs(drawMock(scopeQuestions(subject), mock)); setAnswers([]); setI(0); setLeft(LIMIT); setPhase('run'); }}>Indítás</button>
         </div>
@@ -93,7 +98,7 @@ export default function Mock({ subject }) {
   }
 
   // Points per question (calculation: all or nothing; többszörös and kifejtős: partial, see score()).
-  const ok = qs.reduce((s, q, k) => s + score(q, answers[k]?.r), 0);
+  const ok = qs.reduce((s, q, k) => s + score(q, answers[k]?.r, mock), 0);
   const max = maxPoints(qs);
   const chapters = subject.chapters.map((c) => {
     const idx = qs.map((q, k) => [q, k]).filter(([q]) => q.chapter === c.n);
@@ -103,11 +108,11 @@ export default function Mock({ subject }) {
   return (
     <div className="wrap page narrow">{back}
       <div className="result share-card">
-        <Ring value={max ? ok / max : 0} size={132} label={`Eredmény: ${ok} / ${max}`} />
+        <Ring value={max ? ok / max : 0} size={132} label={`Eredmény: ${fmt(ok)} / ${fmt(max)}`} />
         <div><small>{subject.title} · ZH-szimuláció · {new Date().toLocaleDateString('hu-HU')}</small>
-          <h1>{ok} / {max} pont</h1><p className="lede">{left ? 'Beadtad a ZH-t.' : 'Lejárt az idő.'}</p>
+          <h1>{fmt(ok)} / {fmt(max)} pont</h1><p className="lede">{left ? 'Beadtad a ZH-t.' : 'Lejárt az idő.'}</p>
           <div className="cta"><button className="btn pri" onClick={() => setPhase('intro')}>Új ZH-szimuláció</button>
-            <Share text={[`${subject.title}, ZH-szimuláció: ${ok} / ${max} pont (${max ? Math.round((ok / max) * 100) : 0}%)`,
+            <Share text={[`${subject.title}, ZH-szimuláció: ${fmt(ok)} / ${fmt(max)} pont (${max ? Math.round((ok / max) * 100) : 0}%)`,
               ...chapters.map((c) => `${c.n}. ${c.short}: ${c.ok} / ${c.all}`), location.href.split('#')[0]].join('\n')} /></div></div>
       </div>
       <h2 className="sub">{mock?.perChapter ? 'Feladattípusonként' : 'Fejezetenként'}</h2>
@@ -123,7 +128,7 @@ export default function Mock({ subject }) {
           return (
             <li key={q.id} className={a?.ok ? 'right' : 'wrong'}>
               <b>{a?.ok ? <CheckCircle2 size={18} aria-label="Helyes" /> : <XCircle size={18} aria-label="Hibás" />}{q.question}</b>
-              <p>Válaszod: <span className="pre">{show(q, a?.r)}</span></p>
+              <p>Válaszod: <span className="pre">{show(q, a?.r)}</span> <small>({fmt(score(q, a?.r, mock))} / {fmt(q.points ?? 1)} pont)</small></p>
               {!a?.ok && <p>Helyes válasz: <span className="pre">{correctText(q)}</span></p>}
               {q.steps && <Steps q={q} />}
               {q.why && <Why q={q} picked={a?.r} />}

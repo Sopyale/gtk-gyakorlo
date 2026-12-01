@@ -3,6 +3,23 @@
 Newest first. Every shipped change gets an entry and a version (see [docs/RULES.md](../docs/RULES.md)).
 Each version is tagged `vX.Y.Z` in git and published as a GitHub release.
 
+## 2.4.0 – 2026-12-01
+
+Menedzsment 3. ZH (owner approved the upload and the three features, 2026-12-01).
+
+- **Question bank:** 198 own questions (chapters 6–12, ids `mn-6-…` to `mn-12-…`): 82 igaz-hamis, 76 feleletvalasztos,
+  15 tobbszoros, 19 parositas, 6 kifejtos (Deal–Kennedy cases), plus 58 glossary terms. Similarity check against the
+  prep deck, the 2. ZH originals and the Moodle items: no hit in the new section. One question text was reworded so
+  `check-data` sees no duplicate (`mn-7-030`).
+- **Matching with extra answers:** optional `extra` on `parositas`; the unpaired answers are mixed among the options.
+  The README rule "no matching questions" is replaced (matching is allowed where the ZH has it).
+- **Mock scoring:** `multiScoring: "deduct"` for többszörös (wrong tick or missed true statement loses one share,
+  floor 0); matching scores per pair; kifejtős uses the "(N p)" weights; igaz-hamis gets its share of the part's points.
+  The result card and the review show fractional points and points per question.
+- **Mock draw:** `mix` entries can filter by chapter, weight chapters, require a pair count and share points;
+  `ordered` keeps the exam's parts in order; a short chapter is topped up from the rest. 3. ZH mock: 25 min, 33 p.
+- `check-data` validates `extra` and draws every active mock 30 times (count and total points).
+
 ## 2.3.1 – 2026-11-01
 
 - Matematika 2. ZH mock (owner's request): draws one task from each ZH-type chapter 24–30 (last year's real ZH,
