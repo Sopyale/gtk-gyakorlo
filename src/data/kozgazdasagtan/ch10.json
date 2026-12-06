@@ -1,0 +1,169 @@
+[
+  {
+    "id": "kg2-10-001",
+    "chapter": 10,
+    "section": "10.2",
+    "type": "igaz-hamis",
+    "question": "Egy adóval terhelt piac ábráján az adóbevételt háromszög, a holtteher-veszteséget téglalap alakú terület mutatja.",
+    "answer": false,
+    "explanation": "Fordítva: az adóbevétel a PD és PS közötti téglalap (az új mennyiségig), a holtteher-veszteség a Q₁ és Q₀ közötti háromszög.",
+    "source": "Jegyzet 4.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-002",
+    "chapter": 10,
+    "section": "10.2",
+    "type": "igaz-hamis",
+    "question": "Az adóbevétel kiszámításához az adót az adó előtti egyensúlyi mennyiséggel kell megszorozni.",
+    "answer": false,
+    "explanation": "Az adó utáni (kisebb) mennyiséggel kell szorozni: adóbevétel = T · Q₁, mert csak az adó utáni ügyletek után fizetnek adót.",
+    "source": "Jegyzet 4.2, 4.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-003",
+    "chapter": 10,
+    "section": "10.3",
+    "type": "igaz-hamis",
+    "question": "Ugyanakkora adó holtteher-vesztesége annál nagyobb, minél rugalmasabb a kereslet (vagy a kínálat).",
+    "answer": true,
+    "explanation": "Rugalmas görbénél az adó miatt a mennyiség sokat csökken, ezért nagy a holtteher-háromszög.",
+    "source": "Jegyzet 4.3 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-004",
+    "chapter": 10,
+    "section": "10.4",
+    "type": "igaz-hamis",
+    "question": "Ha a kormány megduplázza az adót, a holtteher-veszteség több mint kétszeresére nő.",
+    "answer": true,
+    "explanation": "A holtteher-háromszög alapja (az adó) és magassága (a mennyiségcsökkenés) is nő, ezért a területe gyorsabban nő, mint az adó (a hotelpéldában 2× adó → 4× holtteher).",
+    "source": "Jegyzet 4.4, 4.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-005",
+    "chapter": 10,
+    "section": "10.4",
+    "type": "igaz-hamis",
+    "question": "Ha az adót megduplázzák, az adóbevétel pontosan a duplájára nő.",
+    "answer": false,
+    "explanation": "A piac zsugorodik, ezért a bevétel kevesebb mint kétszeresére nő (a hotelpéldában 1,78×); nagyobb adónál akár csökken is.",
+    "source": "Jegyzet 4.4, 4.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-006",
+    "chapter": 10,
+    "section": "10.4",
+    "type": "igaz-hamis",
+    "question": "A Laffer-görbe szerint elég nagy adó mellett az adó további emelése csökkentheti az adóbevételt.",
+    "answer": true,
+    "explanation": "A Laffer-görbe fordított U alakú: az adóbevétel előbb nő, aztán a zsugorodó piac miatt csökken.",
+    "source": "Jegyzet 4.4 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-007",
+    "chapter": 10,
+    "section": "10.2",
+    "type": "feleletvalasztos",
+    "question": "A kormány 40 egységnyi adót vet ki a vevőkre. Az adóbevétel kiszámításához az adót…",
+    "options": [
+      "az adó utáni egyensúlyi mennyiséggel kell szorozni",
+      "az adó előtti egyensúlyi mennyiséggel kell szorozni",
+      "a mennyiségcsökkenéssel kell szorozni",
+      "a két mennyiség átlagával kell szorozni"
+    ],
+    "answer": "az adó utáni egyensúlyi mennyiséggel kell szorozni",
+    "why": {
+      "az adó előtti egyensúlyi mennyiséggel kell szorozni": "Az adó előtti mennyiség nagyobb: az a régi egyensúly.",
+      "a mennyiségcsökkenéssel kell szorozni": "Ez a holtteher-háromszög egyik oldala (és osztani kell 2-vel).",
+      "a két mennyiség átlagával kell szorozni": "Ilyen módszer a bevételnél nincs."
+    },
+    "explanation": "Adóbevétel = T · Q₁ = (PD − PS) · Q₁, ahol Q₁ az adó utáni mennyiség.",
+    "source": "Jegyzet 4.2, 4.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-008",
+    "chapter": 10,
+    "section": "10.2",
+    "type": "abra",
+    "question": "Az ábra egy adóval terhelt piacot mutat. F és H az adó utáni fogyasztói és termelői többlet, G a PD és PS közötti téglalap, K a Q₁ és Q₀ közötti háromszög. Mely betűk adják együtt az adó előtti teljes többletet?",
+    "options": [
+      "F + G + H + K",
+      "F + H",
+      "F + G + H",
+      "G + K"
+    ],
+    "answer": "F + G + H + K",
+    "figure": "kg2-tax-wedge",
+    "why": {
+      "F + H": "Ennyi a teljes többlet az adó után.",
+      "F + G + H": "Az adóbevételt is hozzáadtad, de a holtteher (K) is a régi többlet része.",
+      "G + K": "Ez csak az az összeg, amit a vevők és eladók az adó miatt elveszítenek."
+    },
+    "explanation": "A régi teljes többlet = új fogyasztói + új termelői + adóbevétel + holtteher-veszteség (F + H + G + K).",
+    "source": "Jegyzet 4.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-009",
+    "chapter": 10,
+    "section": "10.2",
+    "type": "abra",
+    "question": "A piacon a vevőkre adót vetettek ki (az ábrán D₁ → D₂). Melyik összefüggés igaz a két ár és az adó között?",
+    "options": [
+      "PD − PS = az adó, és PS < P₀ < PD",
+      "PD − P₀ = az adó",
+      "P₀ − PS = az adó",
+      "PS − PD = az adó, és PD < P₀ < PS"
+    ],
+    "answer": "PD − PS = az adó, és PS < P₀ < PD",
+    "figure": "kg2-tax-wedge",
+    "why": {
+      "PD − P₀ = az adó": "Ez csak a vevők terhének egy része.",
+      "P₀ − PS = az adó": "Ez csak az eladók terhének része.",
+      "PS − PD = az adó, és PD < P₀ < PS": "A vevők ára nagyobb az eladókénál."
+    },
+    "explanation": "Az adó = a vevők ára − az eladók ára (PD − PS); a régi egyensúlyi ár e kettő között van.",
+    "source": "Jegyzet 2.5, 4.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-10-010",
+    "chapter": 10,
+    "section": "10.4",
+    "type": "abra",
+    "question": "A két panelen az adó mértéke van a vízszintes tengelyen. Melyik panel mutatja a Laffer-görbét?",
+    "options": [
+      "a jobb oldali (függőleges tengely: adóbevétel)",
+      "a bal oldali (függőleges tengely: adóbevétel)",
+      "a bal oldali (függőleges tengely: holtteher-veszteség)",
+      "a jobb oldali (függőleges tengely: holtteher-veszteség)"
+    ],
+    "answer": "a jobb oldali (függőleges tengely: adóbevétel)",
+    "figure": "kg2-laffer-pair",
+    "why": {
+      "a bal oldali (függőleges tengely: adóbevétel)": "A bal panel tengelye holtteher-veszteség.",
+      "a bal oldali (függőleges tengely: holtteher-veszteség)": "A holtteher az adóval végig emelkedik, nem Laffer-görbe.",
+      "a jobb oldali (függőleges tengely: holtteher-veszteség)": "A jobb panel tengelye az adóbevétel."
+    },
+    "explanation": "A Laffer-görbe az adóbevétel és az adó mértéke kapcsolatát mutatja: fordított U. A holtteher az adóval egyre meredekebben emelkedik.",
+    "source": "Jegyzet 4.4\n\n## 5. ZH típus: számolás (2 feladat, 12 pont) · saját feladat",
+    "official": false,
+    "difficulty": 2
+  }
+]

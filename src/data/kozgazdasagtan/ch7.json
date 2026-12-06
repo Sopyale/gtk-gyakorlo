@@ -1,0 +1,227 @@
+[
+  {
+    "id": "kg2-7-001",
+    "chapter": 7,
+    "section": "7.1",
+    "type": "igaz-hamis",
+    "question": "Egy étterem áremelésekor 8%-os áremelés mellett 12%-kal kevesebb vendég jön. Az étterem vezetője a rugalmasságot 8 / 12 ≈ 0,67-nek számolja, ezért a keresletet rugalmatlannak tartja.",
+    "answer": false,
+    "explanation": "A hányados fordítva van felírva. Az árrugalmasság = a mennyiség %-os változása / az ár %-os változása = 12 / 8 = 1,5, tehát a kereslet rugalmas.",
+    "source": "Jegyzet 1.1, 1.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-002",
+    "chapter": 7,
+    "section": "7.1",
+    "type": "igaz-hamis",
+    "question": "Ha egy termék ára 5%-kal nő, és emiatt a keresett mennyiség 15%-kal csökken, akkor a kereslet árrugalmassága 3, azaz a kereslet rugalmas.",
+    "answer": true,
+    "explanation": "15% / 5% = 3 > 1: a mennyiség jobban változott, mint az ár, ezért rugalmas a kereslet.",
+    "source": "Jegyzet 1.1, 1.2 · saját feladat",
+    "official": false,
+    "difficulty": 2
+  },
+  {
+    "id": "kg2-7-003",
+    "chapter": 7,
+    "section": "7.6",
+    "type": "igaz-hamis",
+    "question": "Egyenes keresleti görbén a meredekség mindenhol ugyanaz, ezért a kereslet árrugalmassága is a görbe minden pontján ugyanaz.",
+    "answer": false,
+    "explanation": "A meredekség állandó, a rugalmasság viszont pontról pontra más: fent rugalmas, középen egységnyi, lent rugalmatlan.",
+    "source": "Jegyzet 1.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-004",
+    "chapter": 7,
+    "section": "7.6",
+    "type": "igaz-hamis",
+    "question": "Egy egyenes keresleti görbe legmagasabb árakhoz tartozó szakaszán a kereslet rugalmas, a legalacsonyabb árakhoz tartozó szakaszán rugalmatlan.",
+    "answer": true,
+    "explanation": "Fent kevés darab és magas ár van: a mennyiségváltozás %-ban nagy, az árváltozás kicsi, ezért e > 1. Lent fordítva, ezért e < 1.",
+    "source": "Jegyzet 1.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-005",
+    "chapter": 7,
+    "section": "7.2",
+    "type": "igaz-hamis",
+    "question": "A felezőponti módszerrel kapott rugalmasság attól függ, hogy a két pont közül melyikből indulunk.",
+    "answer": false,
+    "explanation": "A felezőponti módszer a két érték átlagához viszonyít, ezért A → B és B → A irányban is ugyanazt adja. Az egyszerű %-os képlet függ az iránytól.",
+    "source": "Jegyzet 1.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-006",
+    "chapter": 7,
+    "section": "7.5",
+    "type": "igaz-hamis",
+    "question": "Egy patika rugalmatlan keresletű gyógyszer árát emeli: a teljes bevétele ennek hatására csökken.",
+    "answer": false,
+    "explanation": "Rugalmatlan keresletnél az ár és a teljes bevétel azonos irányba mozog: áremelés → a bevétel nő (a mennyiségcsökkenés kisebb arányú az áremelésnél).",
+    "source": "Jegyzet 1.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-007",
+    "chapter": 7,
+    "section": "7.5",
+    "type": "igaz-hamis",
+    "question": "Ha egy egységnyi rugalmasságú keresletű termék árát emelik, a termelő teljes bevétele változatlan marad.",
+    "answer": true,
+    "explanation": "Egységnyi rugalmasságnál az áremelésből származó nyereség és az elmaradt eladások vesztesége egyenlő nagyságú, ezért TR nem változik.",
+    "source": "Jegyzet 1.5 · saját feladat",
+    "official": false,
+    "difficulty": 2
+  },
+  {
+    "id": "kg2-7-008",
+    "chapter": 7,
+    "section": "7.8",
+    "type": "igaz-hamis",
+    "question": "Ha egy másik termék áremelkedésekor a mi termékünk keresett mennyisége csökken, akkor a keresztár-rugalmasság negatív, és a két termék egymás kiegészítője.",
+    "answer": true,
+    "explanation": "A keresztár-rugalmasság előjele dönt: helyettesítőknél pozitív, kiegészítőknél negatív. Itt az ár és a mennyiség ellentétes irányba mozog, tehát negatív.",
+    "source": "Jegyzet 1.8 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-009",
+    "chapter": 7,
+    "section": "7.7",
+    "type": "igaz-hamis",
+    "question": "A jövedelemrugalmasságnál az eredmény előjele dönti el, hogy normál vagy inferior jószágról van-e szó; nem az érték nagysága.",
+    "answer": true,
+    "explanation": "Normál jószágnál pozitív, inferiornál negatív a jövedelemrugalmasság (az árrugalmasságnál viszont a nagyság számít, az 1-hez viszonyítva).",
+    "source": "Jegyzet 1.7 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-010",
+    "chapter": 7,
+    "section": "7.3",
+    "type": "igaz-hamis",
+    "question": "Egy fél liter ásványvíz ára a fogyasztó jövedelméhez képest elenyésző tétel, ezért az ásványvíz keresletére inkább nagyobb árrugalmasságot várunk.",
+    "answer": false,
+    "explanation": "Ha az ár kicsi a jövedelemhez képest, kevésbé figyelünk rá, ezért a kereslet kevésbé rugalmas. Minél nagyobb a tétel a jövedelemhez képest, annál rugalmasabb.",
+    "source": "Jegyzet 1.3 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-011",
+    "chapter": 7,
+    "section": "7.9",
+    "type": "igaz-hamis",
+    "question": "Egy függőleges kínálati görbe tökéletesen rugalmas kínálatot jelent.",
+    "answer": false,
+    "explanation": "A függőleges kínálati görbe: a kínált mennyiség nem változik az árral, ezért tökéletesen rugalmatlan (0). A vízszintes görbe a tökéletesen rugalmas (végtelen).",
+    "source": "Jegyzet 1.9 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-012",
+    "chapter": 7,
+    "section": "7.3",
+    "type": "feleletvalasztos",
+    "question": "Melyik termék keresletének várjuk a legkisebb árrugalmasságát?",
+    "options": [
+      "az a gyógyszer, amelyet a beteg életben maradásához semmi más szer nem helyettesíthet",
+      "egy nyári wellness-hétvége",
+      "egy bizonyos márkájú citromos joghurt",
+      "egy luxusóra"
+    ],
+    "answer": "az a gyógyszer, amelyet a beteg életben maradásához semmi más szer nem helyettesíthet",
+    "why": {
+      "egy nyári wellness-hétvége": "Luxuscikk: ha szűkös a pénz, ezt tesszük le először, ezért rugalmas.",
+      "egy bizonyos márkájú citromos joghurt": "Szűk piac, sok helyettesítő: könnyű átváltani, ezért rugalmas.",
+      "egy luxusóra": "Luxus, halasztható vásárlás: rugalmas."
+    },
+    "explanation": "A létszükségleti, nehezen helyettesíthető termék kereslete a legkevésbé rugalmas (a tökéletesen rugalmatlan eset példája a létfontosságú gyógyszer).",
+    "source": "Jegyzet 1.3, 1.4 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-013",
+    "chapter": 7,
+    "section": "7.5",
+    "type": "feleletvalasztos",
+    "question": "Egy kerékpárbolt tapasztalata szerint a kerékpárok kereslete rugalmas. A bolt csökkenti az árakat. Mi történik a teljes bevételével?",
+    "options": [
+      "nő",
+      "csökken",
+      "nem változik",
+      "a változás iránya nem függ a rugalmasságtól"
+    ],
+    "answer": "nő",
+    "why": {
+      "csökken": "Rugalmatlan keresletnél csökkenne; rugalmasnál az ár és a bevétel ellentétes irányba mozog.",
+      "nem változik": "Ez az egységnyi rugalmasság esete.",
+      "a változás iránya nem függ a rugalmasságtól": "Éppen a rugalmasság dönti el, melyik hatás a nagyobb."
+    },
+    "explanation": "Rugalmas keresletnél az árcsökkenés miatti mennyiségnövekedés nagyobb arányú, mint az árcsökkenés: TR = P · Q nő.",
+    "source": "Jegyzet 1.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-014",
+    "chapter": 7,
+    "section": "7.8",
+    "type": "feleletvalasztos",
+    "question": "A tea ára 24%-kal emelkedik, és emiatt a citrom keresett mennyisége 6%-kal csökken. Mit mondhatunk a citrom keresztár-rugalmasságáról a teára nézve?",
+    "options": [
+      "−0,25, a tea és a citrom kiegészítő termékek",
+      "+0,25, a két termék helyettesítő",
+      "−0,25, a két termék helyettesítő",
+      "−4, a két termék kiegészítő"
+    ],
+    "answer": "−0,25, a tea és a citrom kiegészítő termékek",
+    "why": {
+      "+0,25, a két termék helyettesítő": "Az előjel hibás: az ár és a mennyiség ellentétes irányba mozog, ezért negatív.",
+      "−0,25, a két termék helyettesítő": "A negatív előjel kiegészítőre utal; a helyettesítőknél pozitív.",
+      "−4, a két termék kiegészítő": "Fordítva osztottál (ár % / mennyiség %); a mennyiség %-át kell osztani az ár %-ával."
+    },
+    "explanation": "Keresztár-rugalmasság = a mennyiség %-os változása / a másik termék árának %-os változása = −6% / 24% = −0,25. Negatív: kiegészítő termékek.",
+    "source": "Jegyzet 1.8 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-7-015",
+    "chapter": 7,
+    "section": "7.5",
+    "type": "abra",
+    "question": "Az ábrán a keresleti görbén az ár P₁-ről P₂-re emelkedik. Az N sáv a magasabb árból származó nyereség, a V sáv az elmaradt eladások vesztesége, és a V sáv nagyobb az N sávnál. Mit jelent ez?",
+    "options": [
+      "A kereslet rugalmas, a teljes bevétel csökken.",
+      "A kereslet rugalmas, a teljes bevétel nő.",
+      "A kereslet rugalmatlan, a teljes bevétel csökken.",
+      "A kereslet egységnyi rugalmasságú, a teljes bevétel nem változik."
+    ],
+    "answer": "A kereslet rugalmas, a teljes bevétel csökken.",
+    "figure": "kg2-tr-bars",
+    "why": {
+      "A kereslet rugalmas, a teljes bevétel nő.": "Rugalmasnál az áremelés csökkenti a bevételt.",
+      "A kereslet rugalmatlan, a teljes bevétel csökken.": "Rugalmatlannál az N a nagyobb, és a bevétel nő.",
+      "A kereslet egységnyi rugalmasságú, a teljes bevétel nem változik.": "Egységnyinél a két sáv egyenlő nagyságú."
+    },
+    "explanation": "Ha a veszteség-sáv (V) nagyobb a nyereség-sávnál (N), az áremelés csökkenti a teljes bevételt: ez rugalmas keresletnél történik.",
+    "source": "Jegyzet 1.5\n\n## 2. Árszabályozás és adóteher · saját feladat",
+    "official": false,
+    "difficulty": 3
+  }
+]

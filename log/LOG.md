@@ -3,6 +3,18 @@
 Newest first. Every shipped change gets an entry and a version (see [docs/RULES.md](../docs/RULES.md)).
 Each version is tagged `vX.Y.Z` in git and published as a GitHub release.
 
+## 2.4.1 – 2026-12-06
+
+Közgazdaságtan 2. ZH (practice set for the ZH of 2026-12-07; the similarity check of the source file found 0 open hits).
+
+- **Question bank:** 58 own questions in chapters 7–11 (ids `kg2-7-…` to `kg2-11-…`; the note's chapters 1–5, shifted by
+  six so they do not collide with the hidden 1. ZH chapters 1–6, so the `section` field reads 7.x–11.x, the `source`
+  text keeps the note's own numbers): 31 igaz-hamis, 7 feleletvalasztos, 8 abra, 12 szamolas (chapter 11, `zhType`,
+  6 p each); 14 glossary terms. Typed calculation answers: `round` fields also accept values within 0.001 of the exact one.
+- **Figures:** 7 new own SVGs (`src/figures/kg2.jsx`) plus area-fill classes in `styles.css`.
+- **Exam:** the 2. ZH card is active (chapters 11, 7–10; 1. ZH stays inactive and hidden); mock 20 min, 50 p: 24
+  igaz-hamis (18 p, derived: the lecturer did not state it), 5 feleletvalasztos (10 p), 5 abra (10 p), 2 szamolas (12 p).
+
 ## 2.4.0 – 2026-12-01
 
 Menedzsment 3. ZH (owner approved the upload and the three features, 2026-12-01).

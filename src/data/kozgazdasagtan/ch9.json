@@ -1,0 +1,145 @@
+[
+  {
+    "id": "kg2-9-001",
+    "chapter": 9,
+    "section": "9.2",
+    "type": "igaz-hamis",
+    "question": "A fogyasztói többlet egy vevőnél a fizetési hajlandóság és az eladó költsége közötti különbség.",
+    "answer": false,
+    "explanation": "A fogyasztói többlet = fizetési hajlandóság − a ténylegesen kifizetett ár. Az eladó költsége a termelői oldalhoz tartozik.",
+    "source": "Jegyzet 3.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-002",
+    "chapter": 9,
+    "section": "9.2",
+    "type": "igaz-hamis",
+    "question": "Ha egy vevő fizetési hajlandósága alacsonyabb a piaci árnál, akkor nem vásárol, és a fogyasztói többlete nulla (nem negatív).",
+    "answer": true,
+    "explanation": "A vevő csak akkor vesz, ha a termék többet ér neki az árnál; aki nem vásárol, annak a többlete 0.",
+    "source": "Jegyzet 3.2, 5. fejezet 7. recept · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-003",
+    "chapter": 9,
+    "section": "9.4",
+    "type": "igaz-hamis",
+    "question": "A termelői többlet az eladó által kapott ár és a vevő fizetési hajlandósága közötti különbség.",
+    "answer": false,
+    "explanation": "A termelői többlet = az eladó által kapott ár − a termelés költsége. A fizetési hajlandóság a vevői oldal fogalma.",
+    "source": "Jegyzet 3.4 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-004",
+    "chapter": 9,
+    "section": "9.5",
+    "type": "igaz-hamis",
+    "question": "Ha a termelt mennyiség akár egy egységgel való növelése, akár csökkentése csak csökkentené a teljes többletet, akkor a piaci mennyiség hatékony.",
+    "answer": true,
+    "explanation": "Hatékony a piac, ha a mennyiség változtatása nem növelné a teljes többletet; ha egyik irányban sem lehet javítani, a mennyiség hatékony.",
+    "source": "Jegyzet 3.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-005",
+    "chapter": 9,
+    "section": "9.6",
+    "type": "igaz-hamis",
+    "question": "A környezetszennyezés miatti külső költség olyan eset, amikor a piac önmagában nem hozza létre a hatékony kimenetet: ez piaci kudarc.",
+    "answer": true,
+    "explanation": "A piaci kudarc fajtái a diák szerint: piaci erő, externáliák és közjavak; a környezetszennyezés externália.",
+    "source": "Jegyzet 3.6 · saját feladat",
+    "official": false,
+    "difficulty": 2
+  },
+  {
+    "id": "kg2-9-006",
+    "chapter": 9,
+    "section": "9.2",
+    "type": "igaz-hamis",
+    "question": "Ha egy termék ára emelkedik, a fogyasztói többlet nő egy téglalappal és egy háromszöggel.",
+    "answer": false,
+    "explanation": "Áremelésnél a termelői többlet nő így (a régi eladók többet kapnak, és új eladók lépnek be). A fogyasztói többlet áremelésnél csökken, árcsökkenésnél nő.",
+    "source": "Jegyzet 3.2, 3.4 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-007",
+    "chapter": 9,
+    "section": "9.2",
+    "type": "feleletvalasztos",
+    "question": "Egy pékségben a kenyér ára 900 Ft. Dóra 1100 Ft-ot, Emil 800 Ft-ot, Fanni 950 Ft-ot hajlandó fizetni egy kenyérért. Mekkora a három ember együttes fogyasztói többlete ezen az áron?",
+    "options": [
+      "250 Ft",
+      "150 Ft",
+      "200 Ft",
+      "50 Ft"
+    ],
+    "answer": "250 Ft",
+    "why": {
+      "150 Ft": "Emil −100 Ft-ját is beleszámoltad; ő nem vásárol, többlete 0.",
+      "200 Ft": "Csak Dóra többletét számoltad, Fannit kihagytad.",
+      "50 Ft": "Csak Fanni többletét számoltad."
+    },
+    "explanation": "Dóra 1100 − 900 = 200, Emil nem vásárol (800 < 900, többlete 0), Fanni 950 − 900 = 50. Összesen 250 Ft.",
+    "source": "Jegyzet 3.2, 5. fejezet 7. recept · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-008",
+    "chapter": 9,
+    "section": "9.4",
+    "type": "abra",
+    "question": "Az ábrán a piaci egyensúlyi ár vonala látható. Mit jelent az Y terület?",
+    "options": [
+      "a termelői többlet: az eladók által kapott ár és költségeik különbsége",
+      "a fogyasztói többlet",
+      "a teljes többlet",
+      "az adózás holtteher-vesztesége"
+    ],
+    "answer": "a termelői többlet: az eladók által kapott ár és költségeik különbsége",
+    "figure": "kg2-surplus-areas",
+    "why": {
+      "a fogyasztói többlet": "Az a D alatt, az ár fölött lévő X háromszög.",
+      "a teljes többlet": "A teljes többlet az X és az Y együtt.",
+      "az adózás holtteher-vesztesége": "Adó nincs az ábrán."
+    },
+    "explanation": "Az ár vonala alatt és a kínálati görbe fölött lévő háromszög a termelői többlet (az X a fogyasztói).",
+    "source": "Jegyzet 3.4, 3.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-9-009",
+    "chapter": 9,
+    "section": "9.5",
+    "type": "abra",
+    "question": "Az ábrán Q₂ kisebb, Q₃ nagyobb az egyensúlyi Q₁-nél. Miért nem hatékony a Q₂ mennyiség?",
+    "options": [
+      "Mert a következő egységek értéke a vevőknek (D) nagyobb, mint az eladók költsége (S), így a teljes többlet még nőhetne.",
+      "Mert Q₂-nél a termelés költsége nagyobb, mint a vevők fizetési hajlandósága.",
+      "Mert Q₂-nél felesleg keletkezik.",
+      "Mert Q₂-nél a fogyasztói többlet nulla."
+    ],
+    "answer": "Mert a következő egységek értéke a vevőknek (D) nagyobb, mint az eladók költsége (S), így a teljes többlet még nőhetne.",
+    "figure": "kg2-efficiency",
+    "why": {
+      "Mert Q₂-nél a termelés költsége nagyobb, mint a vevők fizetési hajlandósága.": "Ez a Q₃ esete (a többletegységek költsége nagyobb az értéküknél).",
+      "Mert Q₂-nél felesleg keletkezik.": "Szabályozott ár nélkül nincs felesleg; a kérdés a teljes többletről szól.",
+      "Mert Q₂-nél a fogyasztói többlet nulla.": "A fogyasztói többlet nem nulla."
+    },
+    "explanation": "Q₂ < Q₁ esetén a D magasabban van, mint az S: a következő egység többet ér a vevőnek, mint amennyibe kerül, ezért többlet marad ki.",
+    "source": "Jegyzet 3.5\n\n## 4. Az adózás költségei · saját feladat",
+    "official": false,
+    "difficulty": 3
+  }
+]

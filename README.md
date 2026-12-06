@@ -2,10 +2,10 @@
 
 Practice question bank for first-semester ELTE GTK subjects. Currently it covers the 2. ZH of Matematika (115
 calculation tasks in 23 task types, a 60-minute mock ZH of 8 tasks), Menedzsment, Marketing, Számvitel and Közösség
-és egyén; the Közgazdaságtan 1. ZH is written and off the site (1.13.0), and further ZHs are added by the owner's
+és egyén; Közgazdaságtan has its 2. ZH (58 questions, chapters 7–11; the 1. ZH is written and off the site since 1.13.0), and further ZHs are added by the owner's
 daily automation as their material arrives. The site itself is in Hungarian.
 
-Live site: https://sopyale.github.io/gtk-gyakorlo/ · Current version: 2.4.0 ([change log](log/LOG.md))
+Live site: https://sopyale.github.io/gtk-gyakorlo/ · Current version: 2.4.1 ([change log](log/LOG.md))
 
 > For personal use only, not to be distributed. The site is based on ELTE's internal teaching materials; the copyright
 > of the original materials belongs to the lecturers and ELTE GTK. The notes, the textbook and the ZH materials

@@ -516,5 +516,103 @@
   "section": "6.8",
   "star": false,
   "concepts": [["piac","piaci"],["koordináció","összehangol"],["hatékonyság","allokáció","technológia"]]
+ },
+ {
+  "term": "árrugalmasság (kereslet)",
+  "definition": "a keresett mennyiség %-os változása / az ár %-os változása, abszolút értékben; > 1 rugalmas, < 1 rugalmatlan",
+  "section": "7.1",
+  "star": true,
+  "concepts": [["mennyiség %-os változása"],["ár %-os változása"],["abszolút érték"]]
+ },
+ {
+  "term": "felezőponti módszer",
+  "definition": "a változást a két érték átlagához viszonyítja, ezért mindkét irányban ugyanazt adja",
+  "section": "7.2",
+  "star": true,
+  "concepts": [["átlag"],["mindkét irányban"]]
+ },
+ {
+  "term": "jövedelemrugalmasság",
+  "definition": "a keresett mennyiség %-os változása / a jövedelem %-os változása; normál jószágnál pozitív, inferiornál negatív",
+  "section": "7.7",
+  "star": true,
+  "concepts": [["jövedelem"],["pozitív","előjel"],["negatív","inferior"]]
+ },
+ {
+  "term": "keresztár-rugalmasság",
+  "definition": "egy termék keresett mennyisége %-os változása / egy másik termék árának %-os változása; helyettesítőknél pozitív, kiegészítőknél negatív",
+  "section": "7.8",
+  "star": true,
+  "concepts": [["másik termék"],["pozitív","helyettesít"],["negatív","kiegészít"]]
+ },
+ {
+  "term": "árplafon",
+  "definition": "az ár törvényi maximuma; csak az egyensúlyi ár alatt hat, ekkor hiány keletkezik",
+  "section": "8.2",
+  "star": true,
+  "concepts": [["maximum"],["hiány"]]
+ },
+ {
+  "term": "árpadló",
+  "definition": "az ár törvényi minimuma; csak az egyensúlyi ár fölött hat, ekkor felesleg keletkezik",
+  "section": "8.3",
+  "star": true,
+  "concepts": [["minimum"],["felesleg"]]
+ },
+ {
+  "term": "adóteher-megoszlás",
+  "definition": "azt mutatja, hogyan oszlik meg az adó terhe a gazdaság szereplői között; a kisebb árrugalmasságú felet terheli jobban",
+  "section": "8.5",
+  "star": true,
+  "concepts": [["megoszlás","oszlik"],["kisebb árrugalmasság"]]
+ },
+ {
+  "term": "fizetési hajlandóság (rezervációs ár)",
+  "definition": "a maximális ár, amelyet egy vevő hajlandó kifizetni a termékért",
+  "section": "9.2",
+  "star": true,
+  "concepts": [["maximális ár"],["vevő"]]
+ },
+ {
+  "term": "fogyasztói többlet",
+  "definition": "a vevő fizetési hajlandóságának és a ténylegesen kifizetett árnak a különbsége",
+  "section": "9.2",
+  "star": true,
+  "concepts": [["fizetési hajlandóság"],["kifizetett ár"]]
+ },
+ {
+  "term": "termelői többlet",
+  "definition": "az eladó által kapott ár és a termelés költségének különbsége",
+  "section": "9.4",
+  "star": true,
+  "concepts": [["kapott ár"],["költség"]]
+ },
+ {
+  "term": "hatékonyság",
+  "definition": "az erőforrás-elosztás hatékony, ha maximalizálja a teljes többletet",
+  "section": "9.5",
+  "star": true,
+  "concepts": [["teljes többlet"],["maximális"]]
+ },
+ {
+  "term": "piaci kudarc",
+  "definition": "amikor a piac nem hoz létre hatékony kimenetet: piaci erő, externáliák, közjavak",
+  "section": "9.6",
+  "star": true,
+  "concepts": [["piaci erő"],["externália"],["közjavak"]]
+ },
+ {
+  "term": "holtteher-veszteség",
+  "definition": "az adó miatt elmaradó ügyletek miatti teljes-többlet-csökkenés",
+  "section": "10.2",
+  "star": true,
+  "concepts": [["teljes többlet"],["csökkenés"]]
+ },
+ {
+  "term": "Laffer-görbe",
+  "definition": "az adóbevétel és az adó mértéke kapcsolatát mutató fordított U alakú görbe",
+  "section": "10.4",
+  "star": true,
+  "concepts": [["adóbevétel"],["adó mértéke"]]
  }
 ]

@@ -194,6 +194,13 @@ Every change the owner asks for is added here as a new task before work starts, 
 - [x] 3. ZH mock: 25 min, 33 p: igaz-hamis 8 (5 p), feleletvalasztos 9 (9 p), tobbszoros 1 (5 p), parositas 1 (6 p,
       6-pair items), kifejtos 1 (8 p, Deal-Kennedy case)
 
+## 2.4.1 (Közgazdaságtan 2. ZH)
+
+- [ ] Upload the Közgazdaságtan 2. ZH bank (58 questions: 31 igaz-hamis, 7 feleletvalasztos, 8 abra, 12 szamolas;
+      note chapters 1-5 are site chapters 7-11, ids `kg2-7-…` to `kg2-11-…`; chapter 11 `zhType`), 7 new SVG figures,
+      14 glossary terms, mock 20 min / 50 p; the 2. ZH exam card goes live, the 1. ZH stays hidden. Waiting for the
+      owner's "mehet a push" (branch `claude/kozgazdasagtan-2zh`)
+
 ## Open
 
 - [ ] 2.5.0: ranks bronze to diamond, profile card, opt-in leaderboard under a nickname (new non-destructive SQL,

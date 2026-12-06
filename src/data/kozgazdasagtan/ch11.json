@@ -1,0 +1,352 @@
+[
+  {
+    "id": "kg2-11-001",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "Egy kisvárosi piacon a lekvár iránti keresletet a QD = 52 − 6P, a kínálatot a QS = 4P − 9 függvény írja le. Milyen áron alakul ki az egyensúly?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Egyensúlyi ár",
+        "answer": "6,1",
+        "accept": "dec",
+        "format": "tizedestört (mértékegység nélkül)"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 52 − 6P, QS = 4P − 9.",
+      "Módszer: egyensúlyban QD = QS (1. recept).",
+      "52 − 6P = 4P − 9 → 52 + 9 = 4P + 6P → 61 = 10P.",
+      "P* = 61 / 10 = 6,1.",
+      "Ellenőrzés: QD = 52 − 6 · 6,1 = 15,4; QS = 4 · 6,1 − 9 = 15,4.",
+      "Végeredmény: 6,1."
+    ],
+    "explanation": "Az egyensúlyi ár ott van, ahol a keresett és a kínált mennyiség egyenlő.",
+    "source": "Jegyzet 5.2 (1. recept), 4.5 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-002",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "Egy kerékpárkölcsönző piacán a napi kereslet QD = 90 − 4P, a napi kínálat QS = 2P − 12 (P a bérleti díj). Hány kerékpár cserél gazdát egyensúlyban?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Egyensúlyi mennyiség",
+        "answer": "22",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 90 − 4P, QS = 2P − 12.",
+      "Módszer: QD = QS → P*, majd visszahelyettesítés Q*-ért (1. recept). A kérdés a mennyiség, nem az ár!",
+      "90 − 4P = 2P − 12 → 102 = 6P → P* = 17.",
+      "Q* = 90 − 4 · 17 = 90 − 68 = 22.",
+      "Ellenőrzés a kínálattal: 2 · 17 − 12 = 22.",
+      "Végeredmény: 22."
+    ],
+    "explanation": "Az árat és a mennyiséget külön kérdezhetik: olvasd el a kérdés végét.",
+    "source": "Jegyzet 5.2 (1. recept) · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-003",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "Egy hétvégi vásáron a kézműves szappan keresletét QD = 48 − 2P, kínálatát QS = 3P − 12 írja le. Mekkora az egyensúlyi helyzetben a vevők összes többlete?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Fogyasztói többlet",
+        "answer": "144",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 48 − 2P, QS = 3P − 12.",
+      "Egyensúly: 48 − 2P = 3P − 12 → 60 = 5P → P* = 12; Q* = 48 − 24 = 24.",
+      "A keresleti görbe P-tengelymetszete: QD = 0 → 48 − 2P = 0 → Pmax = 24.",
+      "Módszer: FT = (Pmax − P*) · Q* / 2 (2. recept), a háromszög a D alatt, az ár fölött.",
+      "FT = (24 − 12) · 24 / 2 = 12 · 24 / 2 = 144.",
+      "Végeredmény: 144."
+    ],
+    "explanation": "Háromszög területe: alap · magasság / 2; ne felejtsd el az osztást 2-vel.",
+    "source": "Jegyzet 5.2 (2. recept), 3.5, 4.5 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-004",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "A méz piacán QD = 80 − 3P a kereslet és QS = 5P − 16 a kínálat. Mennyi a méhészek együttes többlete egyensúlyban?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Termelői többlet",
+        "answer": "193,6",
+        "accept": "dec",
+        "format": "tizedestört (nem kell kerekíteni, pontos érték)"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 80 − 3P, QS = 5P − 16.",
+      "Egyensúly: 80 − 3P = 5P − 16 → 96 = 8P → P* = 12; Q* = 80 − 36 = 44.",
+      "A kínálati görbe P-tengelymetszete: QS = 0 → 5P − 16 = 0 → Pmin = 3,2.",
+      "Módszer: TT = (P* − Pmin) · Q* / 2 (2. recept), a háromszög az S fölött, az ár alatt.",
+      "TT = (12 − 3,2) · 44 / 2 = 8,8 · 22 = 193,6.",
+      "Végeredmény: 193,6."
+    ],
+    "explanation": "A kínálatból a Pmin-t kell kivenni (QS = 0), nem a keresletből.",
+    "source": "Jegyzet 5.2 (2. recept), 3.4, 3.5 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-005",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "Egy gyümölcspiacon a kereslet QD = 36 − P, a kínálat QS = 2P − 12. Mekkora a vevők és az eladók együttes többlete az egyensúlyban?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Teljes többlet",
+        "answer": "300",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 36 − P, QS = 2P − 12.",
+      "Egyensúly: 36 − P = 2P − 12 → 48 = 3P → P* = 16; Q* = 36 − 16 = 20.",
+      "Tengelymetszetek: QD = 0 → Pmax = 36; QS = 0 → Pmin = 6.",
+      "FT = (36 − 16) · 20 / 2 = 200; TT = (16 − 6) · 20 / 2 = 100.",
+      "Módszer: teljes többlet = FT + TT (3.5).",
+      "Teljes többlet = 200 + 100 = 300.",
+      "Végeredmény: 300."
+    ],
+    "explanation": "A teljes többlet a két háromszög együtt; a kérdésből derül ki, hogy melyiket kérik.",
+    "source": "Jegyzet 3.5, 5.2 (2. recept) · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-006",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "A kávé piacán QD = 120 − 2P és QS = 4P − 60. Az állam 18 egységnyi fogyasztási adót ír elő, amelyet a vásárlóknak kell megfizetniük (a vevők fizetési hajlandósága így QD = 120 − 2(P + 18), ahol P az eladók ára). Mennyit fizetnek a vevők egy egységért az adó bevezetése után?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "A vevők ára",
+        "answer": "42",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 120 − 2P, QS = 4P − 60, T = 18, vevői adó: QD = 120 − 2(P + 18) = 84 − 2P.",
+      "Módszer: az új egyenlet P-je az eladók ára (PS), a vevők ára PD = PS + T (3. recept).",
+      "84 − 2P = 4P − 60 → 144 = 6P → PS = 24.",
+      "PD = PS + T = 24 + 18 = 42.",
+      "Ellenőrzés: Q₁ = 4 · 24 − 60 = 36 és QD = 120 − 2 · 42 = 36; az adó előtt P₀ = 30, Q₀ = 60: PS < P₀ < PD, Q₁ < Q₀.",
+      "Végeredmény: 42."
+    ],
+    "explanation": "A zárójelből kijövő P az eladók ára; a vevők ára az adóval több. A kérdés utolsó szavai mondják meg, melyiket kérik.",
+    "source": "Jegyzet 5.2 (3. recept), 2.5 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-007",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "A sör piacán QD = 200 − 4P és QS = 6P − 40. A vevők minden egységért 10 adót fizetnek az államnak, ezért a keresleti oldalon QD = 200 − 4(P + 10) érvényes (P az eladók ára). Mennyi pénzt szed be az állam?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Adóbevétel",
+        "answer": "800",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 200 − 4P, QS = 6P − 40, T = 10, új keresleti: QD = 200 − 4(P + 10) = 160 − 4P.",
+      "Új egyensúly: 160 − 4P = 6P − 40 → 200 = 10P → PS = 20; PD = 20 + 10 = 30.",
+      "Q₁ = 6 · 20 − 40 = 80 (ellenőrzés: 200 − 4 · 30 = 80).",
+      "Módszer: adóbevétel = T · Q₁ (az adó UTÁNI mennyiséggel!, 4. recept).",
+      "Adóbevétel = 10 · 80 = 800.",
+      "Végeredmény: 800."
+    ],
+    "explanation": "Az adóbevétel téglalap: szélessége az adó utáni mennyiség, magassága az adó.",
+    "source": "Jegyzet 5.2 (4. recept), 4.2, 4.5 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-008",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "A tea piacán a kereslet QD = 90 − P, a kínálat QS = 2P − 30. Bevezetnek egy 12 egységnyi adót, amelyet a vásárlók fizetnek (QD = 90 − (P + 12), P az eladók ára). Mennyivel kisebb ettől az együttes jólét (mekkora a holtteher-veszteség)?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Holtteher-veszteség",
+        "answer": "48",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 90 − P, QS = 2P − 30, T = 12.",
+      "Adó előtt: 90 − P = 2P − 30 → 120 = 3P → P₀ = 40; Q₀ = 50.",
+      "Adó után: QD = 90 − (P + 12) = 78 − P; 78 − P = 2P − 30 → 108 = 3P → PS = 36; Q₁ = 2 · 36 − 30 = 42.",
+      "Módszer: holtteher = T · (Q₀ − Q₁) / 2 (4. recept); a mennyiségcsökkenés 50 − 42 = 8.",
+      "Holtteher = 12 · 8 / 2 = 48.",
+      "Végeredmény: 48."
+    ],
+    "explanation": "A háromszög alapja az adó, magassága a mennyiségcsökkenés; ne felejtsd az osztást 2-vel.",
+    "source": "Jegyzet 5.2 (4. recept), 4.2, 4.5 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-009",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "A bor piacán QD = 140 − 3P és QS = 2P − 20. Az állam a termelőkre vet ki 15 egységnyi adót (a kínálat így QS = 2(P − 15) − 20, ahol P a vevők ára). Mekkora a holtteher-veszteség?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Holtteher-veszteség",
+        "answer": "135",
+        "accept": "int",
+        "format": "egész szám"
+      }
+    ],
+    "steps": [
+      "Adatok: QD = 140 − 3P, QS = 2P − 20, T = 15 az eladókra: QS = 2(P − 15) − 20 = 2P − 50.",
+      "Adó előtt: 140 − 3P = 2P − 20 → 160 = 5P → P₀ = 32; Q₀ = 140 − 96 = 44.",
+      "Adó után (10. recept): 2P − 50 = 140 − 3P → 190 = 5P → a kapott P = 38 a vevők ára (PD); PS = 38 − 15 = 23.",
+      "Q₁ = 140 − 3 · 38 = 26 (ellenőrzés: 2 · 23 − 20 = 26).",
+      "Módszer: holtteher = T · (Q₀ − Q₁) / 2; a mennyiségcsökkenés 44 − 26 = 18.",
+      "Holtteher = 15 · 18 / 2 = 135.",
+      "Végeredmény: 135."
+    ],
+    "explanation": "Eladói adónál a kínálati függvényben P helyére (P − T) kerül (saját levezetés), és a kapott ár a vevőké; az eredmény ugyanaz, mintha a vevőkre vetnék ki.",
+    "source": "Jegyzet 5.2 (3., 10. recept), 2.5, 4.2 · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-010",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "Egy könyvesbolt egyik kötetének ára 14$-ról 20$-ra megy fel, a havi eladás 520 darabról 400-ra esik. Mekkora az árrugalmasság, ha az ár- és a mennyiségváltozást is a két érték átlagához viszonyítjuk? (Két tizedesjegyre kerekítve, tizedesvesszővel.)",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Árrugalmasság",
+        "answer": "0,74",
+        "accept": "round",
+        "format": "tizedestört, 2 tizedesre kerekítve"
+      }
+    ],
+    "steps": [
+      "Adatok: P: 14 → 20, Q: 520 → 400.",
+      "Módszer: felezőponti módszer (5. recept): (ΔQ / átlag Q) osztva (ΔP / átlag P), abszolút értékben.",
+      "ΔQ = 120, átlag Q = (520 + 400) / 2 = 460 → 120 / 460 = 0,26087.",
+      "ΔP = 6, átlag P = (14 + 20) / 2 = 17 → 6 / 17 = 0,35294.",
+      "e = 0,26087 / 0,35294 = 17 / 23 = 0,73913 (közben ne kerekíts).",
+      "Végeredmény (2 tizedesre kerekítve): 0,74 (< 1: rugalmatlan)."
+    ],
+    "explanation": "A felezőponti módszer mindkét irányban ugyanazt adja; a kerekítést csak a végén végezd el.",
+    "source": "Jegyzet 1.2, 5.2 (5. recept) · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-011",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "A mozijegyek ára 48$-ról 36$-ra csökken, és emiatt a pattogatott kukorica eladott mennyisége 250 adagról 310-re nő. A két érték átlagához viszonyított (felezőponti) változásokkal mekkora a pattogatott kukorica keresztár-rugalmassága a mozijegy árára?",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Keresztár-rugalmasság",
+        "answer": "-0,75",
+        "accept": "dec",
+        "format": "tizedestört (előjellel!)"
+      }
+    ],
+    "steps": [
+      "Adatok: a mi termékünk Q: 250 → 310; a másik termék ára: 48 → 36.",
+      "Módszer: felezőponti keresztár-rugalmasság, előjellel, abszolút érték nélkül (6. recept).",
+      "ΔQ / átlag Q = 60 / 280 = 3/14 = 0,21429.",
+      "ΔP / átlag P = −12 / 42 = −2/7 = −0,28571.",
+      "Keresztár-rugalmasság = (3/14) / (−2/7) = −3/4 = −0,75.",
+      "Végeredmény: −0,75 (negatív: a két termék kiegészítő)."
+    ],
+    "explanation": "A keresztár-rugalmasságnál az előjel számít: ne vedd az abszolút értékét.",
+    "source": "Jegyzet 1.8, 5.2 (6. recept) · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-11-012",
+    "chapter": 11,
+    "section": "11.2",
+    "type": "szamolas",
+    "question": "Egy háztartás jövedelme 180 ezer Ft-ról 220 ezer Ft-ra nő, és a havonta vásárolt olcsó konzervek száma 50-ről 44-re esik. Mekkora a konzervek jövedelemrugalmassága, ha a változásokat a két érték átlagához viszonyítjuk? (Két tizedesjegyre kerekítve, tizedesvesszővel.)",
+    "points": 6,
+    "fields": [
+      {
+        "label": "Jövedelemrugalmasság",
+        "answer": "-0,64",
+        "accept": "round",
+        "format": "tizedestört, 2 tizedesre kerekítve (előjellel!)"
+      }
+    ],
+    "steps": [
+      "Adatok: jövedelem 180 → 220, Q: 50 → 44.",
+      "Módszer: felezőponti jövedelemrugalmasság előjellel (6. recept).",
+      "ΔQ / átlag Q = −6 / 47 = −0,12766.",
+      "ΔJ / átlag J = 40 / 200 = 0,2.",
+      "e = −0,12766 / 0,2 = −30/47 = −0,63830 (közben ne kerekíts).",
+      "Végeredmény (2 tizedesre kerekítve): −0,64 (negatív: inferior jószág)."
+    ],
+    "explanation": "A jövedelemrugalmasságnál az előjel dönt: pozitív normál, negatív inferior jószág.",
+    "source": "Jegyzet 1.7, 5.2 (6. recept) · saját feladat",
+    "official": false,
+    "zhType": true,
+    "difficulty": 3
+  }
+]

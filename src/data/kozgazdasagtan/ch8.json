@@ -1,0 +1,192 @@
+[
+  {
+    "id": "kg2-8-001",
+    "chapter": 8,
+    "section": "8.2",
+    "type": "igaz-hamis",
+    "question": "Egy koncertjegy árára előírt törvényi maximum, amely az egyensúlyi jegyár fölött van, nem változtat semmit: a piac az egyensúlyi áron és mennyiségen marad.",
+    "answer": true,
+    "explanation": "Az árplafon csak akkor hat, ha az egyensúlyi ár alatt van. Ha fölötte van, ténylegesen nem érvényesül.",
+    "source": "Jegyzet 2.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-002",
+    "chapter": 8,
+    "section": "8.2",
+    "type": "igaz-hamis",
+    "question": "Egy ténylegesen érvényesülő árplafonnál a kínált mennyiség nagyobb, mint a keresett, ezért felesleg keletkezik.",
+    "answer": false,
+    "explanation": "Érvényesülő plafonnál az ár P₀ alatt van, ezért QD > QS: hiány keletkezik (megoldás: adagolás). Felesleg az érvényesülő padlónál van.",
+    "source": "Jegyzet 2.2 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-003",
+    "chapter": 8,
+    "section": "8.3",
+    "type": "igaz-hamis",
+    "question": "Az egyensúlyi bér alatt megállapított minimálbér munkanélküliséget okoz a munkapiacon.",
+    "answer": false,
+    "explanation": "A minimálbér árpadló, és csak az egyensúlyi bér fölött hat. Ott a kínált munka nagyobb a keresettnél: munkaerő-felesleg, vagyis munkanélküliség.",
+    "source": "Jegyzet 2.3 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-004",
+    "chapter": 8,
+    "section": "8.5",
+    "type": "igaz-hamis",
+    "question": "Ha az adót az eladókra vetik ki, a kínálati görbe tolódik el, mégpedig az adó összegével felfelé.",
+    "answer": true,
+    "explanation": "Az eladók minden darab után adóznak, ezért csak magasabb áron hajlandók ugyanannyit kínálni: S₁ → S₂ felfelé. Vevői adónál a keresleti görbe tolódik lefelé.",
+    "source": "Jegyzet 2.5 · saját feladat",
+    "official": false,
+    "difficulty": 2
+  },
+  {
+    "id": "kg2-8-005",
+    "chapter": 8,
+    "section": "8.5",
+    "type": "igaz-hamis",
+    "question": "Akár az eladókra, akár a vevőkre vetik ki ugyanazt az adót, a piaci végeredmény (az adó utáni mennyiség és az árak) ugyanaz.",
+    "answer": true,
+    "explanation": "Mindkét esetben nő a vevők ára, csökken az eladók ára, PD = PS + adó, és ugyanaz a mennyiség adódik. Nem számít, kire vetik ki.",
+    "source": "Jegyzet 2.5 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-006",
+    "chapter": 8,
+    "section": "8.6",
+    "type": "igaz-hamis",
+    "question": "Egy termékre kivetett adó hatására a vevők által fizetett ár mindig pontosan az adó összegével emelkedik, bármilyen rugalmasak a görbék.",
+    "answer": false,
+    "explanation": "Általában kevesebbel nő az ár, mint az adó, mert a vevők és az eladók osztoznak a terheken. Pontosan az adóval csak a két szélső esetben nő (tökéletesen rugalmatlan kereslet vagy tökéletesen rugalmas kínálat).",
+    "source": "Jegyzet 2.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-007",
+    "chapter": 8,
+    "section": "8.6",
+    "type": "igaz-hamis",
+    "question": "Az adóterhet az a fél viseli nagyobb részben, amelyiknek a görbéje laposabb, vagyis rugalmasabb.",
+    "answer": false,
+    "explanation": "Fordítva igaz: a kisebb árrugalmasságú (meredekebb görbéjű) fél viseli jobban az adót, mert ő nehezebben tud kitérni.",
+    "source": "Jegyzet 2.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-008",
+    "chapter": 8,
+    "section": "8.6",
+    "type": "igaz-hamis",
+    "question": "Ha a kereslet tökéletesen árrugalmatlan, akkor a vevők által fizetett ár pontosan az adó összegével nő.",
+    "answer": true,
+    "explanation": "Függőleges keresleti görbénél a vevők ugyanannyit vesznek akárhány forintos az ár, ezért az egész adót ők fizetik meg.",
+    "source": "Jegyzet 2.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-009",
+    "chapter": 8,
+    "section": "8.3",
+    "type": "feleletvalasztos",
+    "question": "A kormány a tej felvásárlási árát az egyensúlyi ár fölött határozza meg. Mi következik ebből?",
+    "options": [
+      "Felesleg keletkezik: a kínált mennyiség nagyobb a keresettnél.",
+      "Hiány keletkezik: a keresett mennyiség nagyobb a kínáltnál.",
+      "Nincs hatása, a piac az egyensúlyi áron marad.",
+      "A tej ára az egyensúlyi ár alá csökken."
+    ],
+    "answer": "Felesleg keletkezik: a kínált mennyiség nagyobb a keresettnél.",
+    "why": {
+      "Hiány keletkezik: a keresett mennyiség nagyobb a kínáltnál.": "Ez az érvényesülő árplafon következménye.",
+      "Nincs hatása, a piac az egyensúlyi áron marad.": "Az árpadló pont akkor nem hat, ha az egyensúlyi ár alatt van.",
+      "A tej ára az egyensúlyi ár alá csökken.": "A törvényi minimum az árat az egyensúlyi ár fölött tartja."
+    },
+    "explanation": "Az egyensúlyi ár fölötti minimumár érvényesülő árpadló: QS > QD, felesleg (a termelőnek költség).",
+    "source": "Jegyzet 2.3 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-010",
+    "chapter": 8,
+    "section": "8.6",
+    "type": "feleletvalasztos",
+    "question": "Egy termék keresete rugalmatlan, a kínálata rugalmas. A kormány adót vet ki rá. Ki viseli jobban az adóterhet?",
+    "options": [
+      "a vevők",
+      "az eladók",
+      "mindkét fél egyformán",
+      "az, akire a kormány az adót kivetette"
+    ],
+    "answer": "a vevők",
+    "why": {
+      "az eladók": "A kisebb rugalmasságú fél viseli jobban; itt a kereslet a rugalmatlan.",
+      "mindkét fél egyformán": "Csak egyforma rugalmasság esetén lenne egyforma a teher.",
+      "az, akire a kormány az adót kivetette": "A teher megoszlása nem attól függ, kire vetik ki."
+    },
+    "explanation": "A kisebb árrugalmasságú fél nehezebben tud kitérni, ezért ő viseli jobban az adót: itt a vevők.",
+    "source": "Jegyzet 2.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-011",
+    "chapter": 8,
+    "section": "8.6",
+    "type": "abra",
+    "question": "Az ábra egy olyan piacot mutat, amelyben a vevőkre adót vetnek ki. Ki viseli az adóteher nagyobb részét?",
+    "options": [
+      "a vevők",
+      "az eladók",
+      "egyformán viselik",
+      "az ábráról nem olvasható le"
+    ],
+    "answer": "a vevők",
+    "figure": "kg2-burden",
+    "why": {
+      "az eladók": "Az eladók ára (P₀ → PS) alig csökken, a vevőké (P₀ → PD) sokat nő.",
+      "egyformán viselik": "A P₀–PD szakasz sokkal hosszabb, mint a P₀–PS.",
+      "az ábráról nem olvasható le": "Leolvasható: a két szakasz hosszából."
+    },
+    "explanation": "A meredek (rugalmatlan) keresleti görbénél a vevők ára sokat nő (P₀ → PD), az eladóké alig csökken (P₀ → PS). A kisebb rugalmasságú fél, a vevő viseli jobban.",
+    "source": "Jegyzet 2.6 · saját feladat",
+    "official": false,
+    "difficulty": 3
+  },
+  {
+    "id": "kg2-8-012",
+    "chapter": 8,
+    "section": "8.3",
+    "type": "abra",
+    "question": "Az ábrán a W vízszintes vonal egy törvényi minimumárat jelöl. Mi igaz?",
+    "options": [
+      "A minimumár ténylegesen nem érvényesül, a piac P₀-n és Q₀-n marad.",
+      "Felesleg keletkezik, mert a kínált mennyiség nagyobb a keresettnél.",
+      "Hiány keletkezik, mert a keresett mennyiség nagyobb a kínáltnál.",
+      "A piaci ár W-re csökken."
+    ],
+    "answer": "A minimumár ténylegesen nem érvényesül, a piac P₀-n és Q₀-n marad.",
+    "figure": "kg2-ceil-floor",
+    "why": {
+      "Felesleg keletkezik, mert a kínált mennyiség nagyobb a keresettnél.": "Felesleg csak akkor, ha az árpadló az egyensúlyi ár fölött van; W alatta van.",
+      "Hiány keletkezik, mert a keresett mennyiség nagyobb a kínáltnál.": "Hiány az érvényesülő plafonnál keletkezik.",
+      "A piaci ár W-re csökken.": "A minimumár az árat nem tudja lefelé nyomni."
+    },
+    "explanation": "Az árpadló csak az egyensúlyi ár fölött hat; W az egyensúlyi ár alatt van, ezért nincs hatása.",
+    "source": "Jegyzet 2.3\n\n## 3. Fogyasztók, termelők és a piacok hatékonysága · saját feladat",
+    "official": false,
+    "difficulty": 3
+  }
+]

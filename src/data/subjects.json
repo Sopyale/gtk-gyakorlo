@@ -6,6 +6,11 @@
     "sources": "Zsolnai Alíz jegyzete és Andor György tankönyve alapján",
     "chapters": [
       {
+        "n": 11,
+        "title": "ZH típus: számolás (2 feladat, 12 pont)",
+        "short": "Számolás"
+      },
+      {
         "n": 1,
         "title": "Közgazdaságtan, motiváció, homo oeconomicus",
         "short": "Homo oeconomicus"
@@ -34,6 +39,26 @@
         "n": 6,
         "title": "Termelői döntések, profitmaximálás",
         "short": "Termelés"
+      },
+      {
+        "n": 7,
+        "title": "A rugalmasság és alkalmazásai",
+        "short": "Rugalmasság"
+      },
+      {
+        "n": 8,
+        "title": "Árszabályozás és adóteher",
+        "short": "Árszabályozás"
+      },
+      {
+        "n": 9,
+        "title": "Fogyasztók, termelők és a piacok hatékonysága",
+        "short": "Hatékonyság"
+      },
+      {
+        "n": 10,
+        "title": "Az adózás költségei",
+        "short": "Adózás költségei"
       }
     ],
     "exams": [
@@ -54,9 +79,35 @@
       {
         "id": "zh2",
         "name": "2. ZH",
-        "active": false,
-        "chapters": [],
-        "date": "2026-12-07"
+        "active": true,
+        "chapters": [
+          11,
+          7,
+          8,
+          9,
+          10
+        ],
+        "date": "2026-12-07",
+        "mock": {
+          "minutes": 20,
+          "points": 50,
+          "ordered": true,
+          "mix": {
+            "igaz-hamis": {
+              "n": 24,
+              "points": 18
+            },
+            "feleletvalasztos": {
+              "n": 5,
+              "points": 10
+            },
+            "abra": {
+              "n": 5,
+              "points": 10
+            },
+            "szamolas": 2
+          }
+        }
       }
     ]
   },
