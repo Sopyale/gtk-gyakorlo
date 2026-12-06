@@ -196,7 +196,7 @@ Every change the owner asks for is added here as a new task before work starts, 
 
 ## 2.4.1 (Közgazdaságtan 2. ZH)
 
-- [ ] Upload the Közgazdaságtan 2. ZH bank (58 questions: 31 igaz-hamis, 7 feleletvalasztos, 8 abra, 12 szamolas;
+- [x] (live 2026-12-06) Upload the Közgazdaságtan 2. ZH bank (58 questions: 31 igaz-hamis, 7 feleletvalasztos, 8 abra, 12 szamolas;
       note chapters 1-5 are site chapters 7-11, ids `kg2-7-…` to `kg2-11-…`; chapter 11 `zhType`), 7 new SVG figures,
       14 glossary terms, mock 20 min / 50 p; the 2. ZH exam card goes live, the 1. ZH stays hidden. Waiting for the
       owner's "mehet a push" (branch `claude/kozgazdasagtan-2zh`)
