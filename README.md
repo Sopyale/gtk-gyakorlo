@@ -2,10 +2,10 @@
 
 Practice question bank for first-semester ELTE GTK subjects. Currently it covers the 2. ZH of Matematika (115
 calculation tasks in 23 task types, a 60-minute mock ZH of 8 tasks), Menedzsment, Marketing, Számvitel and Közösség
-és egyén; Közgazdaságtan has its 2. ZH (58 questions, chapters 7–11; the 1. ZH is written and off the site since 1.13.0), and further ZHs are added by the owner's
+és egyén; Marketing has its 3. ZH (173 questions, chapters 6–12, a 20-minute mock); Közgazdaságtan has its 2. ZH (58 questions, chapters 7–11; the 1. ZH is written and off the site since 1.13.0), and further ZHs are added by the owner's
 daily automation as their material arrives. The site itself is in Hungarian.
 
-Live site: https://sopyale.github.io/gtk-gyakorlo/ · Current version: 2.4.1 ([change log](log/LOG.md))
+Live site: https://sopyale.github.io/gtk-gyakorlo/ · Current version: 2.4.2 ([change log](log/LOG.md))
 
 > For personal use only, not to be distributed. The site is based on ELTE's internal teaching materials; the copyright
 > of the original materials belongs to the lecturers and ELTE GTK. The notes, the textbook and the ZH materials
@@ -86,7 +86,7 @@ Questions live in `src/data/<subject>/ch<N>.json`, one file per chapter. One que
 | Type (`type`) | `answer` | Extra fields |
 |---|---|---|
 | `igaz-hamis` | `true` / `false` | |
-| `feleletvalasztos` | text of the correct option | `options`: 4 options, including the correct one; optional `why`: `{ "wrong option text": "why it is wrong" }`, shown as "Miért rossz?" (also on `abra` with options) |
+| `feleletvalasztos` | text of the correct option | `options`: 4 (or 5) options, including the correct one; optional `why`: `{ "wrong option text": "why it is wrong" }`, shown as "Miért rossz?" (also on `abra` with options) |
 | `rovid-valasz` | list of accepted answers, the first is the model answer | `keywords`: an answer containing one counts as correct. Typed answers also match with Hungarian endings, any word order and one typo (not in a word's first 4 letters); in practice the student can mark "Más szavakkal, de ugyanezt írtam" |
 | `parositas` | `[["left", "right"], …]` pairs | optional `extra`: wrong "bekevert" answers shown among the right-hand options and paired with nothing (none equal to a right-hand item). Mock ZH: points per right pair |
 | `abra` | a true/false or multiple-choice answer | `figure`: figure id from `src/figures/index.js` |

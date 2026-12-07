@@ -1,0 +1,518 @@
+[
+ {
+  "id": "mk-8-001",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Melyik a termékcsalád (product line) helyes meghatározása?",
+  "options": [
+   "A vállalat azon termékeinek halmaza, amelyek műszaki-technológiai vagy marketingszempontból kapcsolódnak egymáshoz (hasonló funkció, azonos vevőcsoport, azonos csatornák, azonos árfekvés).",
+   "A vállalat kínálatában lévő összes termék és cikk összessége, amely több termékcsaládból áll.",
+   "A vállalat által kínált termékcsaládok száma.",
+   "Az egy termékhez kínált különböző változatok (méret, íz, kiszerelés) száma.",
+   "A termékcsaládon belüli cikkek száma."
+  ],
+  "answer": "A vállalat azon termékeinek halmaza, amelyek műszaki-technológiai vagy marketingszempontból kapcsolódnak egymáshoz (hasonló funkció, azonos vevőcsoport, azonos csatornák, azonos árfekvés).",
+  "explanation": "A második válasz a termékmix, a harmadik a termékmix szélessége, a negyedik a mélység, az utolsó a termékcsalád hossza.",
+  "source": "3ZH jegyzet 3.1 · 3.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-002",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Mit mutat meg a termékcsalád hossza?",
+  "options": [
+   "a termékcsaládba tartozó cikkek számát",
+   "a vállalat termékcsaládjainak számát",
+   "az egy cikkből kínált változatok számát",
+   "a termékcsaládok közötti kapcsolat szorosságát",
+   "a termékcsalád árfekvését"
+  ],
+  "answer": "a termékcsaládba tartozó cikkek számát",
+  "explanation": "A hossz az elemek (cikkek) száma egy termékcsaládban. A családok száma a szélesség, a változatok száma a mélység, a szorosság a konzisztencia.",
+  "source": "3ZH jegyzet 3.1 · 3.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-003",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "feleletvalasztos",
+  "question": "A Tiszta Ház Kft. háromféle terméket gyárt: tisztítószereket, mosószereket és szappanokat. A mosószer-családban 5 cikk van, a tisztítószerek között 4, a szappanok között 3. Mekkora a termékmix szélessége?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "12",
+   "15"
+  ],
+  "answer": "3",
+  "explanation": "A szélesség a termékcsaládok száma, itt három család. A cikkek száma (5, 4, 3) a családok hosszát, együtt 12 cikket ad.",
+  "source": "3ZH jegyzet 3.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-004",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "igaz-hamis",
+  "question": "A termékmix mélysége azt mutatja meg, hány különböző termékcsaládja van a vállalatnak.",
+  "answer": false,
+  "explanation": "Ez a szélesség. A mélység azt mutatja, hogy a vállalat az egyes termékekből hány különböző változatot (méretet, ízt, kiszerelést) kínál.",
+  "source": "3ZH jegyzet 3.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-005",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "igaz-hamis",
+  "question": "A termékmix konzisztenciája azt mutatja, mennyire kötődnek egymáshoz a különböző termékcsaládok a végső felhasználás, a gyártási feltételek vagy az értékesítési csatornák szempontjából.",
+  "answer": true,
+  "explanation": "A termékmix négy mérhető jellemzője: szélesség, hosszúság, mélység és konzisztencia; az utolsó a családok közötti szorosságot méri.",
+  "source": "3ZH jegyzet 3.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-006",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Egy kávépörkölő eddig közepes árfekvésű kávékat kínált. Most prémium árkategóriás, drágább kávéválasztékot is piacra dob, a korábbi árskálán kívül. Melyik termékcsalád-döntés ez?",
+  "options": [
+   "termékcsalád-bővítés felfelé",
+   "termékcsalád-feltöltés",
+   "termékcsalád-bővítés lefelé",
+   "a termékcsalád szűkítése (racionalizálás)",
+   "a termékmix szélesítése"
+  ],
+  "answer": "termékcsalád-bővítés felfelé",
+  "explanation": "A bővítés a meglévő termékskálán túlra lép: felfelé (drágább szint, nagyobb haszonkulcs), lefelé vagy mindkét irányba. A feltöltés a skálán belül ad új cikket.",
+  "source": "3ZH jegyzet 3.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-007",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Egy sörfőzde a meglévő árfekvésén belül, a már kínált sörök mellé egy újabb ízesítésű változatot vezet be. Melyik döntés ez?",
+  "options": [
+   "termékcsalád-feltöltés",
+   "termékcsalád-bővítés felfelé",
+   "termékcsalád-bővítés lefelé",
+   "a termékcsalád szűkítése",
+   "új termékcsalád hozzáadása a termékmixhez"
+  ],
+  "answer": "termékcsalád-feltöltés",
+  "explanation": "A feltöltés a vállalat mindenkori termékskáláját egészíti ki további cikkekkel, a skálán belül. Ilyenkor a „termékkannibalizmus” elkerülésére még éppen észrevehető különbség kell a cikkek között.",
+  "source": "3ZH jegyzet 3.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-008",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "igaz-hamis",
+  "question": "Ha egy termékcsalád túl hosszúvá válik, a termékek egymás vevőit kannibalizálhatják, ezért egyes elemek elhagyásával a profit nőhet.",
+  "answer": true,
+  "explanation": "A túl rövid sort feltölteni érdemes (profitnövelés), a túl hosszúnál az elemek elhagyása (racionalizálás) segít.",
+  "source": "3ZH jegyzet 3.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-009",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "igaz-hamis",
+  "question": "A termékcsalád-bővítés azt jelenti, hogy a vállalat a meglévő termékskáláján belül ad hozzá új cikkeket.",
+  "answer": false,
+  "explanation": "Ez a feltöltés. A bővítés a meglévő skálán túlra lép: felfelé, lefelé vagy mindkét irányba.",
+  "source": "3ZH jegyzet 3.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-010",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik termékéletciklus-szakaszra jellemző a lassú forgalomnövekedés, a magas promóciós és elosztási költség, és az, hogy a termék még nem hoz nyereséget?",
+  "options": [
+   "bevezetés",
+   "növekedés",
+   "érettség",
+   "hanyatlás",
+   "termékelfogadás"
+  ],
+  "answer": "bevezetés",
+  "explanation": "A bevezetéskor a tetemes költségek miatt a profit alacsony vagy negatív, a forgalom lassan nő. A „termékelfogadás” nem PLC-szakasz, hanem a vevők innováció-elfogadási folyamata.",
+  "source": "3ZH jegyzet 3.3 · 3.5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-011",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "question": "Egy terméknél a forgalom növekedése lelassult, mert a potenciális vevők többsége már elfogadta, a profit pedig az élesedő verseny miatt csökkenni kezd. Melyik szakasz ez, és mit tesz ilyenkor a cég?",
+  "options": [
+   "érettség; új változatokat hoz, frissíti vagy újrapozicionálja a terméket",
+   "növekedés; bővíti a termékskálát és új csatornákat nyit",
+   "bevezetés; a vevőket tájékoztatja és ösztönzi a kipróbálásra",
+   "hanyatlás; betakarítja a márkát",
+   "érettség; azonnal kivonul a piacról"
+  ],
+  "answer": "érettség; új változatokat hoz, frissíti vagy újrapozicionálja a terméket",
+  "explanation": "Az érett szakaszban lassul a növekedés, éles a verseny; három stratégia: piacmódosítás, termékmódosítás, marketingprogram-módosítás. A kivonulás a hanyatlás lehetősége.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-012",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "igaz-hamis",
+  "question": "A bevezetési szakaszban a termék profitja mindig pozitív, csak alacsony.",
+  "answer": false,
+  "explanation": "A bevezetéskor a profit alacsony vagy negatív: a tetemes bevezetési költségek miatt a termék egyelőre nem hoz nyereséget. A PLC-táblázat a nyereséget „negatív”-nak mutatja.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-013",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "igaz-hamis",
+  "question": "A versenytársak a növekedési szakaszban jelennek meg egyre nagyobb számban.",
+  "answer": true,
+  "explanation": "A bevezetéskor kevés a versenytárs, a növekedésben egyre több, az érettségben a számuk stabilizálódik, majd csökkenni kezd, a hanyatlásban egyre kevesebb.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-014",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "question": "Egy tésztamárka az érett szakaszban kampányt indít azért, hogy a meglévő vevők gyakrabban főzzenek tésztát. Az érett szakasz három stratégiájából melyiket követi?",
+  "options": [
+   "piacmódosítás",
+   "termékmódosítás",
+   "marketingprogram-módosítás",
+   "betakarítás",
+   "termékcsalád-feltöltés"
+  ],
+  "answer": "piacmódosítás",
+  "explanation": "A piacmódosítás célja a forgalom növelése: a forgalom a használók száma szorozva az egy felhasználóra jutó felhasználások számával, így a gyakoribb használat is idetartozik.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-015",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik tartozik a hanyatló szakasz lehetséges stratégiái közé?",
+  "options": [
+   "a termék betakarítása: fokozatos költségcsökkentés a forgalom fenntartása mellett",
+   "az úttörő előny kiaknázása",
+   "a piacmódosítás: új szegmensek, új felhasználási módok",
+   "az elosztás bővítése új csatornákkal",
+   "minőségjavítás új termékjellemzőkkel"
+  ],
+  "answer": "a termék betakarítása: fokozatos költségcsökkentés a forgalom fenntartása mellett",
+  "explanation": "A hanyatlásban három lehetőség van: a termék fenntartása, betakarítás, felszámolás (kivonulás). A többi lehetőség a bevezetés, az érettség vagy a növekedés stratégiája.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-016",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "parositas",
+  "question": "Párosítsd a PLC-szakaszt a jellemző vevőcsoporttal!",
+  "answer": [
+   [
+    "bevezetés",
+    "újítók"
+   ],
+   [
+    "növekedés",
+    "korai alkalmazók"
+   ],
+   [
+    "érettség",
+    "átlagfogyasztók"
+   ],
+   [
+    "hanyatlás",
+    "késői alkalmazók"
+   ]
+  ],
+  "explanation": "A vevők az elfogadás idejének sorrendjében követik egymást a ciklus szakaszaival.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-017",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "parositas",
+  "question": "Párosítsd a PLC-szakaszt a marketingcéllal!",
+  "answer": [
+   [
+    "bevezetés",
+    "figyelemfelkeltés, kipróbálásra ösztönzés"
+   ],
+   [
+    "növekedés",
+    "a piacrészesedés maximalizálása"
+   ],
+   [
+    "érettség",
+    "a profit maximalizálása és a piacrészesedés megvédése"
+   ],
+   [
+    "hanyatlás",
+    "a kiadások csökkentése, a márka betakarítása"
+   ]
+  ],
+  "explanation": "A cél szakaszról szakaszra változik: előbb ismertség, aztán részesedés, aztán profit és védelem, végül a költségek lefaragása.",
+  "source": "3ZH jegyzet 3.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-018",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "Egy fogorvosi kezelésnél a szolgáltatás nyújtása és igénybevétele egyszerre zajlik, az orvos személye a szolgáltatás része. A szolgáltatások melyik jellemzőjét mutatja ez?",
+  "options": [
+   "elválaszthatatlanság",
+   "megfoghatatlanság",
+   "ingadozás",
+   "nem tárolható jelleg",
+   "szolgáltatásgarancia"
+  ],
+  "answer": "elválaszthatatlanság",
+  "explanation": "Az elválaszthatatlanság: a szolgáltatás előállítása és igénybevétele jellemzően egyszerre történik, a szolgáltató része a szolgáltatásnak.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-019",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "Egy panzió az éjszaka végéig eladatlanul maradt szobáit nem tudja későbbre eltenni, ezért a keresletingadozás veszteséget okoz. Melyik szolgáltatási jellemzőre példa ez?",
+  "options": [
+   "nem tárolható jelleg (illékonyság)",
+   "megfoghatatlanság",
+   "elválaszthatatlanság",
+   "ingadozás",
+   "termékkategória-bővítés"
+  ],
+  "answer": "nem tárolható jelleg (illékonyság)",
+  "explanation": "A szolgáltatás nem tárolható, ezért ingadozó keresletnél a kapacitás elvész, ha nem adják el időben. Válasz lehet az árdifferenciálás, a csúcsidőn kívüli kereslet fokozása, a foglalási rendszer.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-020",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "Ugyanaz a vendég egy étteremben két különböző napon egészen más színvonalú kiszolgálást kap, mert a szolgáltatás minősége a nyújtótól, az időponttól és a körülményektől is függ. Melyik jellemzőt illusztrálja az eset?",
+  "options": [
+   "ingadozás",
+   "megfoghatatlanság",
+   "elválaszthatatlanság",
+   "nem tárolható jelleg",
+   "termékhagyma"
+  ],
+  "answer": "ingadozás",
+  "explanation": "Az ingadozás (változékonyság): a minőség nagymértékben függ attól, ki nyújtja, mikor, hol és kinek. A vállalati válasz: munkatársak kiválasztása és betanítása, a folyamat standardizálása, a vevőelégedettség figyelése.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-021",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "igaz-hamis",
+  "question": "Mivel a szolgáltatás megfoghatatlan, a vevők minőséget bizonyító jeleket keresnek, például a helyet, a személyzetet, a berendezést, a kommunikációs eszközöket és az árat.",
+  "answer": true,
+  "explanation": "A megfoghatatlan szolgáltatást vásárlás előtt nem lehet látni vagy kipróbálni, ezért a vevők a környező jelekből következtetnek a minőségre.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-022",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "igaz-hamis",
+  "question": "A nem tárolható jelleg miatti keresletingadozásra a szolgáltató tipikus válasza a szolgáltatási folyamat standardizálása és a munkatársak betanítása.",
+  "answer": false,
+  "explanation": "A standardizálás és a betanítás az ingadozás elleni válasz. A nem tárolható jellegre keresletmenedzsment a válasz: árdifferenciálás, a csúcsidőn kívüli kereslet fokozása, foglalási rendszer, részmunkaidős alkalmazottak.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-023",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "parositas",
+  "question": "Párosítsd a szolgáltatások jellemzőjét a hozzá illő vállalati válasszal!",
+  "answer": [
+   [
+    "megfoghatatlanság",
+    "minőséget bizonyító jelek (hely, személyzet, berendezés, ár) kialakítása"
+   ],
+   [
+    "elválaszthatatlanság",
+    "a szolgáltató–ügyfél interakció tudatos kezelése, mert a szolgáltató része a szolgáltatásnak"
+   ],
+   [
+    "ingadozás",
+    "munkatársak kiválasztása és betanítása, a folyamat standardizálása"
+   ],
+   [
+    "nem tárolható jelleg",
+    "árdifferenciálás és foglalási rendszer a csúcsidőn kívüli kereslet fokozására"
+   ]
+  ],
+  "explanation": "Mindegyik jellemzőhöz saját probléma és saját válasz tartozik; a négy név és sorrend: megfoghatatlanság, elválaszthatatlanság, ingadozás, nem tárolható jelleg.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-024",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "parositas",
+  "question": "Párosítsd a szolgáltatások 7P-jének három többlet-elemét a tartalmával!",
+  "answer": [
+   [
+    "emberi tényező (People)",
+    "mindenki, aki szerepet játszik a szolgáltatásügylet létrejöttében"
+   ],
+   [
+    "tárgyi elemek (Physical evidence)",
+    "az a környezet, amelyben a szolgáltatást nyújtják"
+   ],
+   [
+    "folyamat (Process)",
+    "az eljárások, mechanizmusok és tevékenységfolyamatok"
+   ]
+  ],
+  "explanation": "A 7P a klasszikus 4P (termék, ár, értékesítési csatorna, promóció) és ez a három új P.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-8-025",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik sorrend adja helyesen az innováció elfogadásának folyamatát?",
+  "options": [
+   "megismerés, érdeklődés, értékelés, kipróbálás, elfogadás",
+   "érdeklődés, megismerés, kipróbálás, értékelés, elfogadás",
+   "megismerés, értékelés, érdeklődés, elfogadás, kipróbálás",
+   "kipróbálás, megismerés, érdeklődés, értékelés, elfogadás",
+   "megismerés, érdeklődés, kipróbálás, elfogadás, értékelés"
+  ],
+  "answer": "megismerés, érdeklődés, értékelés, kipróbálás, elfogadás",
+  "explanation": "A vevő a megismeréstől a végső elfogadásig öt gondolati lépésen megy át. Az újítók aránya 2,5%, a korai elfogadóké 13,5%, a korai és a késői többségé egyaránt 34%, a lemaradóké 16%.",
+  "source": "3ZH jegyzet 3.5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-8-026",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be a termékéletciklus (PLC) négy szakaszát: szakaszonként a forgalmat, a nyereséget, a versenytársakat és a marketingcélt, majd hozz egy saját példát egy szakaszra a hozzá illő marketingdöntésekkel.",
+  "answer": [
+   "Definíció: a PLC azt mutatja, hogyan alakul a termék forgalma és profitja az idő függvényében; négy szakasza van.",
+   "Bevezetés: lassú forgalomnövekedés, tetemes költségek, nincs vagy negatív nyereség, kevés versenytárs; cél: figyelemfelkeltés, kipróbálásra ösztönzés.",
+   "Növekedés: gyors piaci elfogadás, növekvő profit, egyre több versenytárs; cél: a piacrészesedés maximalizálása.",
+   "Érettség: a növekedés lelassul, a profit stabilizálódik vagy csökken, éles verseny; cél: profit maximalizálása és részesedés megvédése; stratégiák: piac-, termék-, marketingprogram-módosítás.",
+   "Hanyatlás: a forgalom és a profit csökken; cél: kiadások csökkentése, betakarítás; lehetőségek: fenntartás, betakarítás, felszámolás.",
+   "Példa (saját): egy új okoskarkötő bevezetésnél költségalapú árral, szelektív elosztással, figyelemfelkeltő promócióval indul; növekedésben alacsonyabb (behatoló) ár és intenzívebb elosztás jön.",
+   "Kapcsolódás: az érettség a leghosszabb szakasz a sikeres termékeknél; a mix szakaszonkénti változásai a 7.3 táblázatban vannak."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): négy szakasz 4 pont (szakaszonként 1), marketingcélok 2 pont, példa mixdöntésekkel 2 pont, szakkifejezések és szerkezet 2 pont.",
+  "source": "3ZH jegyzet 3.3 · 7.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-027",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be, mi jellemző a szolgáltatásokra: add meg a definíciót és a négy jellemzőt, mindegyikhez egy saját szolgáltatás-példával és azzal, mit tehet a vállalat a probléma kezelésére.",
+  "answer": [
+   "Definíció: a szolgáltatás egyik fél által a másiknak nyújtott tevékenység vagy teljesítmény, amely nem tárgyiasult és nem eredményez tulajdonjogot.",
+   "Megfoghatatlanság: vásárlás előtt nem látható, nem kóstolható; a vevő minőségjeleket keres (hely, személyzet, ár); példa: fogorvosi rendelő, a rendelő rendezettsége jelzi a minőséget.",
+   "Elválaszthatatlanság: a szolgáltatás nyújtása és igénybevétele jellemzően egy időben történik; a szolgáltató maga is a szolgáltatás része; példa: fogorvosi kezelés.",
+   "Ingadozás: a minőség függ attól, ki nyújtja, mikor, hol, kinek; válasz: munkatársak betanítása, folyamat standardizálása, vevőelégedettség figyelése.",
+   "Nem tárolható jelleg: a kapacitás elvész; példa: egy hotel üresen maradt szobái; válasz: árdifferenciálás, csúcsidőn kívüli kereslet fokozása, foglalási rendszer.",
+   "Kapcsolódás: a szolgáltatások marketingje a 4P-t három P-vel (emberek, tárgyi elemek, folyamat) bővíti: 7P."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): definíció 1 pont, négy jellemző 4 pont, példák 2 pont, vállalati válaszok 2 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 3.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-8-028",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be a termékmix négy mérhető jellemzőjét, és magyarázd el a különbséget a termékcsalád-feltöltés és a termékcsalád-bővítés között. Adj saját példát egy képzeletbeli élelmiszercéggel.",
+  "answer": [
+   "Termékmix: egy eladó kínálatában lévő termékek és cikkek összessége; termékcsaládokból áll.",
+   "Szélesség: a termékcsaládok száma; hosszúság: a cikkek száma; mélység: egy termékből kínált változatok száma; konzisztencia: a családok szorossága a végső felhasználás, gyártás, csatornák szempontjából.",
+   "Termékcsalád: hasonló funkciójú, ugyanazt a vevőcsoportot célzó, azonos csatornákon, azonos árfekvésben forgalmazott termékek halmaza; hossza a cikkek száma.",
+   "Feltöltés: új cikk a meglévő skálán belül; bővítés: a skálán túl lefelé, felfelé vagy mindkét irányba.",
+   "Példa (saját): egy tésztagyártó 3 családot kínál (tészta, szósz, liszt): szélesség 3; a tészta-családban 6 cikk: hossz 6; új ízű tészta ugyanabban az árban: feltöltés; prémium, drága tésztavonal: bővítés felfelé.",
+   "Kapcsolódás: túl hosszú családnál kannibalizáció, ilyenkor az elemek elhagyása növeli a profitot."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): négy dimenzió 4 pont, feltöltés–bővítés 3 pont, példa 2 pont, kapcsolódás 1 pont.",
+  "source": "3ZH jegyzet 3.1 · 3.2",
+  "official": false,
+  "difficulty": 3
+ }
+]

@@ -35,7 +35,7 @@ for (const s of subjects.filter((x) => x.active)) {
       if (![1, 2, 3].includes(q.difficulty)) err('difficulty must be 1, 2 or 3');
       if (q.type === 'igaz-hamis' && typeof q.answer !== 'boolean') err('igaz-hamis answer must be boolean');
       if (q.type === 'feleletvalasztos' || q.type === 'abra') {
-        if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 4) err('needs 2–4 options');
+        if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 5) err('needs 2–5 options');
         else if (q.options[0] !== q.answer) err('first option must be the answer');
         else if (new Set(q.options).size !== q.options.length) err('duplicate options');
       }

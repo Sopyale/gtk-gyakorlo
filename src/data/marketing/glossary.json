@@ -724,5 +724,1050 @@
     "niche"
    ]
   ]
+ },
+ {
+  "term": "termék",
+  "definition": "mindaz, amit a piacon felkínálnak, ami szükségletet elégít ki és csere tárgya lehet",
+  "section": "6.1",
+  "star": true,
+  "concepts": [
+   [
+    "felkínálnak"
+   ],
+   [
+    "szükségletet elégít ki"
+   ],
+   [
+    "csere tárgya"
+   ]
+  ]
+ },
+ {
+  "term": "szolgáltatás",
+  "definition": "egyik fél által a másiknak nyújtott tevékenység vagy teljesítmény, amely nem tárgyiasult és nem eredményez tulajdonjogot",
+  "section": "6.1",
+  "star": true,
+  "concepts": [
+   [
+    "tevékenység",
+    "teljesítmény"
+   ],
+   [
+    "nem tárgyiasult"
+   ],
+   [
+    "nem eredményez tulajdonjogot"
+   ]
+  ]
+ },
+ {
+  "term": "termékhagyma",
+  "definition": "a termék három szintje: alaphasznosság, tényleges termék, kiterjesztett termék",
+  "section": "6.2",
+  "star": true,
+  "concepts": [
+   [
+    "alaphasznosság",
+    "mag"
+   ],
+   [
+    "tényleges termék"
+   ],
+   [
+    "kiterjesztett termék"
+   ]
+  ]
+ },
+ {
+  "term": "kényelmi termék",
+  "definition": "gyakran, pillanatnyi megfontolás alapján, minimális erőbefektetéssel vásárolt termék (alap-, impulzus-, vészhelyzettermék)",
+  "section": "6.3",
+  "star": true,
+  "concepts": [
+   [
+    "gyakran"
+   ],
+   [
+    "minimális erőbefektetés"
+   ],
+   [
+    "alaptermék",
+    "impulzus",
+    "vészhelyzet"
+   ]
+  ]
+ },
+ {
+  "term": "bevásárlási javak",
+  "definition": "olyan termékek, amelyek között a vevő a megfelelőség, minőség, ár és stílus alapján válogat (homogén, heterogén)",
+  "section": "6.3",
+  "star": true,
+  "concepts": [
+   [
+    "válogat"
+   ],
+   [
+    "megfelelőség",
+    "minőség",
+    "ár",
+    "stílus"
+   ]
+  ]
+ },
+ {
+  "term": "speciális termék",
+  "definition": "egyedi jellemzőkkel vagy márkával bíró termék, amelyért a vevő rendkívüli erőfeszítést is tesz; nincs összehasonlítás",
+  "section": "6.3",
+  "star": true,
+  "concepts": [
+   [
+    "egyedi jellemző",
+    "márka"
+   ],
+   [
+    "rendkívüli erőfeszítés"
+   ],
+   [
+    "nincs összehasonlítás"
+   ]
+  ]
+ },
+ {
+  "term": "nem keresett termék",
+  "definition": "a fogyasztó nem tud róla, vagy magától nem gondol a megvételére; az innovációk is ide tartoznak",
+  "section": "6.3",
+  "star": true,
+  "concepts": [
+   [
+    "nem tud róla"
+   ],
+   [
+    "nem gondol a megvételére"
+   ]
+  ]
+ },
+ {
+  "term": "termelőeszközök",
+  "definition": "alapanyagok és alkatrészek, beruházási eszközök, segédanyagok és üzleti szolgáltatások",
+  "section": "6.3",
+  "star": false,
+  "concepts": [
+   [
+    "alapanyag",
+    "alkatrész"
+   ],
+   [
+    "beruházási eszköz"
+   ],
+   [
+    "segédanyag",
+    "üzleti szolgáltatás"
+   ]
+  ]
+ },
+ {
+  "term": "társadalmi marketing",
+  "definition": "marketingtevékenység a társadalom jóllétét szolgáló célok elérésére",
+  "section": "6.4",
+  "star": false,
+  "concepts": [
+   [
+    "társadalom"
+   ],
+   [
+    "jóllét",
+    "jólét"
+   ],
+   [
+    "célok"
+   ],
+   [
+    "marketing",
+    "marketingtevékenység"
+   ]
+  ]
+ },
+ {
+  "term": "csomagolás",
+  "definition": "a termék burkolóanyagának megtervezése és legyártása; 3 szint (elsődleges, másodlagos, szállítási), 4 funkció",
+  "section": "6.5",
+  "star": true,
+  "concepts": [
+   [
+    "burkolóanyag"
+   ],
+   [
+    "megtervezés",
+    "legyártás"
+   ],
+   [
+    "szint"
+   ],
+   [
+    "funkció"
+   ]
+  ]
+ },
+ {
+  "term": "címke",
+  "definition": "cédula vagy grafika a terméken; azonosít, osztályoz, leír, reklámoz",
+  "section": "6.5",
+  "star": false,
+  "concepts": [
+   [
+    "azonosít"
+   ],
+   [
+    "osztályoz"
+   ],
+   [
+    "leír"
+   ],
+   [
+    "reklámoz"
+   ]
+  ]
+ },
+ {
+  "term": "termékminőség",
+  "definition": "a szükségletek kielégítését és elégedettséget lehetővé tevő tulajdonságok; két dimenzió: teljesítmény és megfelelőség (hibamentesség) minősége",
+  "section": "6.5",
+  "star": true,
+  "concepts": [
+   [
+    "kielégítés"
+   ],
+   [
+    "teljesítmény"
+   ],
+   [
+    "megfelelőség",
+    "hibamentesség"
+   ]
+  ]
+ },
+ {
+  "term": "márka",
+  "definition": "név, kifejezés, jel, szimbólum, dizájn vagy ezek kombinációja, amely azonosítja és megkülönbözteti az eladó termékét a versenytársakétól (AMA)",
+  "section": "7.1",
+  "star": true,
+  "concepts": [
+   [
+    "név",
+    "jel",
+    "szimbólum",
+    "dizájn"
+   ],
+   [
+    "azonosít"
+   ],
+   [
+    "megkülönböztet"
+   ]
+  ]
+ },
+ {
+  "term": "márkaelemek",
+  "definition": "márkanév, logó, szimbólum, karakter, szlogen, csomagolás, URL (7); kiválasztási kritériumok (6): emlékezetes, ésszerű, rokonszenves, átvihető, adaptálható, védhető",
+  "section": "7.2",
+  "star": true,
+  "concepts": [
+   [
+    "márkanév",
+    "logó",
+    "szimbólum"
+   ],
+   [
+    "karakter",
+    "szlogen"
+   ],
+   [
+    "csomagolás",
+    "URL"
+   ],
+   [
+    "hat kritérium"
+   ]
+  ]
+ },
+ {
+  "term": "márkaérték (brand equity)",
+  "definition": "a márkanév miatti hozzáadott érték, amely a vásárlók gondolataiban, érzéseiben, cselekedeteiben fejeződik ki",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "hozzáadott érték"
+   ],
+   [
+    "gondolatok",
+    "érzések",
+    "cselekedetek"
+   ]
+  ]
+ },
+ {
+  "term": "márkaértékelés (brand valuation)",
+  "definition": "a márka teljes pénzügyi értékének becslése",
+  "section": "7.3",
+  "star": false,
+  "concepts": [
+   [
+    "pénzügyi érték"
+   ],
+   [
+    "becslés"
+   ]
+  ]
+ },
+ {
+  "term": "BAV-modell",
+  "definition": "Young és Rubicam: különbözőség + relevancia = márkaerősség (jövő); elismertség + ismertség = márkatekintély (jelen)",
+  "section": "7.3",
+  "star": true,
+  "concepts": [
+   [
+    "különbözőség",
+    "relevancia"
+   ],
+   [
+    "elismertség",
+    "ismertség"
+   ],
+   [
+    "márkaerősség",
+    "márkatekintély"
+   ]
+  ]
+ },
+ {
+  "term": "CBBE",
+  "definition": "vevőalapú márkaérték: a márkaismeret különbségi hatása a fogyasztói reagálásban; márkaismeret = márkaismertség + márkaimázs",
+  "section": "7.4",
+  "star": true,
+  "concepts": [
+   [
+    "különbségi hatás"
+   ],
+   [
+    "márkaismeret"
+   ],
+   [
+    "márkaismertség",
+    "márkaimázs"
+   ]
+  ]
+ },
+ {
+  "term": "márkaismertség",
+  "definition": "a vásárló képessége a márka azonosítására; dimenziói: felidézés (recall) és felismerés (recognition)",
+  "section": "7.4",
+  "star": true,
+  "concepts": [
+   [
+    "felidézés"
+   ],
+   [
+    "felismerés"
+   ],
+   [
+    "azonosítás képessége"
+   ]
+  ]
+ },
+ {
+  "term": "márkaimázs",
+  "definition": "a márkáról kialakult elképzelések és benyomások (asszociációk) összessége",
+  "section": "7.4",
+  "star": false,
+  "concepts": [
+   [
+    "elképzelések",
+    "benyomások"
+   ],
+   [
+    "asszociációk"
+   ]
+  ]
+ },
+ {
+  "term": "márkaszemélyiség",
+  "definition": "a márkához társított emberi tulajdonságok; Aaker 5 dimenziója: őszinteség, izgalmasság, kompetencia, kifinomultság, durvaság",
+  "section": "7.4",
+  "star": false,
+  "concepts": [
+   [
+    "emberi tulajdonságok"
+   ],
+   [
+    "Aaker"
+   ],
+   [
+    "dimenzió"
+   ]
+  ]
+ },
+ {
+  "term": "márka-meghatározás",
+  "definition": "gyártói, kereskedelmi, licenc- vagy közös márka",
+  "section": "7.5",
+  "star": false,
+  "concepts": [
+   [
+    "gyártói"
+   ],
+   [
+    "kereskedelmi"
+   ],
+   [
+    "licenc"
+   ],
+   [
+    "közös"
+   ]
+  ]
+ },
+ {
+  "term": "márkafejlesztési mátrix",
+  "definition": "márkanév (meglévő/új) × termékkategória (meglévő/új): termékcsalád-bővítés, termékkategória-bővítés, multimárka, új márka",
+  "section": "7.5",
+  "star": true,
+  "concepts": [
+   [
+    "márkanév"
+   ],
+   [
+    "termékkategória"
+   ],
+   [
+    "termékcsalád-bővítés",
+    "termékkategória-bővítés"
+   ],
+   [
+    "multimárka",
+    "új márka"
+   ]
+  ]
+ },
+ {
+  "term": "márkakiterjesztés",
+  "definition": "új termék bevezetése meglévő márkával (anyamárka); a mátrix felső sora",
+  "section": "7.5",
+  "star": true,
+  "concepts": [
+   [
+    "meglévő márka"
+   ],
+   [
+    "anyamárka"
+   ],
+   [
+    "új termék"
+   ]
+  ]
+ },
+ {
+  "term": "termékcsalád",
+  "definition": "a vállalat műszaki-technológiai vagy marketingszempontból kapcsolódó termékeinek halmaza: hasonló funkció, azonos vevőcsoport, azonos csatornák, azonos árfekvés",
+  "section": "8.1",
+  "star": true,
+  "concepts": [
+   [
+    "kapcsolódó termékek"
+   ],
+   [
+    "funkció",
+    "vevőcsoport"
+   ],
+   [
+    "csatorna",
+    "árfekvés"
+   ]
+  ]
+ },
+ {
+  "term": "termékcsalád-feltöltés ↔ bővítés",
+  "definition": "feltöltés: új cikk a meglévő skálán belül; bővítés: a skálán túl lefelé, felfelé vagy mindkét irányba",
+  "section": "8.1",
+  "star": true,
+  "concepts": [
+   [
+    "skálán belül"
+   ],
+   [
+    "skálán túl"
+   ],
+   [
+    "lefelé",
+    "felfelé"
+   ]
+  ]
+ },
+ {
+  "term": "termékmix",
+  "definition": "egy eladó kínálatában lévő termékek és cikkek összessége; szélesség, hosszúság, mélység, konzisztencia",
+  "section": "8.2",
+  "star": true,
+  "concepts": [
+   [
+    "termékek",
+    "cikkek"
+   ],
+   [
+    "szélesség",
+    "hosszúság"
+   ],
+   [
+    "mélység",
+    "konzisztencia"
+   ]
+  ]
+ },
+ {
+  "term": "termékéletciklus (PLC)",
+  "definition": "a termék forgalmának és profitjának alakulása négy szakaszban: bevezetés, növekedés, érettség, hanyatlás",
+  "section": "8.3",
+  "star": true,
+  "concepts": [
+   [
+    "bevezetés"
+   ],
+   [
+    "növekedés"
+   ],
+   [
+    "érettség"
+   ],
+   [
+    "hanyatlás"
+   ]
+  ]
+ },
+ {
+  "term": "szolgáltatások 4 jellemzője",
+  "definition": "megfoghatatlanság, elválaszthatatlanság, ingadozás, nem tárolható jelleg",
+  "section": "8.4",
+  "star": true,
+  "concepts": [
+   [
+    "megfoghatatlanság"
+   ],
+   [
+    "elválaszthatatlanság"
+   ],
+   [
+    "ingadozás"
+   ],
+   [
+    "nem tárolható"
+   ]
+  ]
+ },
+ {
+  "term": "7P",
+  "definition": "a 4P + emberi tényező, tárgyi elemek, folyamat (szolgáltatásmarketing)",
+  "section": "8.4",
+  "star": false,
+  "concepts": [
+   [
+    "emberi tényező"
+   ],
+   [
+    "tárgyi elemek"
+   ],
+   [
+    "folyamat"
+   ]
+  ]
+ },
+ {
+  "term": "rezervációs árak",
+  "definition": "alsó: a termék költségei; felső: a vevő észlelt értéke; köztük alakul a tényleges ár",
+  "section": "9.1",
+  "star": true,
+  "concepts": [
+   [
+    "alsó: költség"
+   ],
+   [
+    "felső: észlelt érték"
+   ]
+  ]
+ },
+ {
+  "term": "három alap-árstratégia",
+  "definition": "költségalapú, észlelt érték szerinti, versenyalapú",
+  "section": "9.2",
+  "star": true,
+  "concepts": [
+   [
+    "költségalapú"
+   ],
+   [
+    "észlelt érték"
+   ],
+   [
+    "versenyalapú"
+   ]
+  ]
+ },
+ {
+  "term": "haszonkulcselvű árazás",
+  "definition": "a költségekre standard árrést tesznek",
+  "section": "9.2",
+  "star": false,
+  "concepts": [
+   [
+    "költség"
+   ],
+   [
+    "standard árrés"
+   ]
+  ]
+ },
+ {
+  "term": "EDLP",
+  "definition": "tartósan alacsony ár, ritka akciókkal (értékelvű árazás)",
+  "section": "9.2",
+  "star": false,
+  "concepts": [
+   [
+    "tartósan alacsony"
+   ],
+   [
+    "ritka akció"
+   ]
+  ]
+ },
+ {
+  "term": "„magas-alacsony” árazás",
+  "definition": "magasabb árak, gyakori ideiglenes akciókkal az EDLP szintje alá",
+  "section": "9.2",
+  "star": false,
+  "concepts": [
+   [
+    "magasabb ár"
+   ],
+   [
+    "gyakori akció"
+   ]
+  ]
+ },
+ {
+  "term": "értéknövelt árképzés",
+  "definition": "hozzáadott szolgáltatások miatt magasabb ár",
+  "section": "9.2",
+  "star": false,
+  "concepts": [
+   [
+    "hozzáadott szolgáltatás"
+   ],
+   [
+    "magasabb ár"
+   ]
+  ]
+ },
+ {
+  "term": "lefölöző árazás",
+  "definition": "az ár magasról indul, idővel fokozatosan csökken",
+  "section": "9.4",
+  "star": true,
+  "concepts": [
+   [
+    "magas induló ár"
+   ],
+   [
+    "fokozatosan csökken"
+   ]
+  ]
+ },
+ {
+  "term": "behatoló árképzés",
+  "definition": "alacsony ár új termékre, hogy sok vevőt vonzzanak és nagy piaci részesedést érjenek el",
+  "section": "9.4",
+  "star": true,
+  "concepts": [
+   [
+    "alacsony ár"
+   ],
+   [
+    "nagy piaci részesedés"
+   ]
+  ]
+ },
+ {
+  "term": "termékmix árazása",
+  "definition": "termékcsalád-, kiegészítők, segédtermékek, melléktermékek árazása, csomagárazás",
+  "section": "9.5",
+  "star": true,
+  "concepts": [
+   [
+    "termékcsalád"
+   ],
+   [
+    "kiegészítő"
+   ],
+   [
+    "segédtermék"
+   ],
+   [
+    "melléktermék"
+   ],
+   [
+    "csomag"
+   ]
+  ]
+ },
+ {
+  "term": "áradaptáció",
+  "definition": "az árak igazítása a változó vevői igényekhez és körülményekhez: árengedmény, differenciált, pszichológiai, promóciós, földrajzi árképzés",
+  "section": "9.6",
+  "star": true,
+  "concepts": [
+   [
+    "árengedmény"
+   ],
+   [
+    "differenciált"
+   ],
+   [
+    "pszichológiai"
+   ],
+   [
+    "promóciós"
+   ],
+   [
+    "földrajzi"
+   ]
+  ]
+ },
+ {
+  "term": "árrugalmasság",
+  "definition": "a kereslet %-os változása / az ár %-os változása",
+  "section": "9.3",
+  "star": false,
+  "concepts": [
+   [
+    "kereslet változása"
+   ],
+   [
+    "ár változása"
+   ]
+  ]
+ },
+ {
+  "term": "marketingcsatorna",
+  "definition": "független szervezetek csoportja, amelyek részt vesznek abban a folyamatban, hogy a termék használatra vagy fogyasztásra rendelkezésre álljon",
+  "section": "10.2",
+  "star": true,
+  "concepts": [
+   [
+    "független szervezetek"
+   ],
+   [
+    "rendelkezésre áll"
+   ]
+  ]
+ },
+ {
+  "term": "csatornaszint",
+  "definition": "a közvetítői szintek száma; zérószintű = közvetlen (direkt) csatorna",
+  "section": "10.3",
+  "star": true,
+  "concepts": [
+   [
+    "közvetítői szintek száma"
+   ],
+   [
+    "zérószintű",
+    "közvetlen"
+   ]
+  ]
+ },
+ {
+  "term": "csatornakonfliktus",
+  "definition": "horizontális (azonos szint), vertikális (különböző szintek), csatornaközi (több csatorna egy piacon)",
+  "section": "10.4",
+  "star": true,
+  "concepts": [
+   [
+    "horizontális"
+   ],
+   [
+    "vertikális"
+   ],
+   [
+    "csatornaközi"
+   ]
+  ]
+ },
+ {
+  "term": "VMS",
+  "definition": "vertikális marketingrendszer: egységes rendszerben működő csatorna; vállalati, szerződéses, irányított",
+  "section": "10.5",
+  "star": true,
+  "concepts": [
+   [
+    "egységes rendszer"
+   ],
+   [
+    "vállalati"
+   ],
+   [
+    "szerződéses"
+   ],
+   [
+    "irányított"
+   ]
+  ]
+ },
+ {
+  "term": "horizontális és hibrid rendszer",
+  "definition": "horizontális: két független vállalat összefog; hibrid: egy cég több csatornán éri el a szegmenseit",
+  "section": "10.5",
+  "star": false,
+  "concepts": [
+   [
+    "független"
+   ],
+   [
+    "összefog"
+   ],
+   [
+    "több csatorna"
+   ]
+  ]
+ },
+ {
+  "term": "intenzív / szelektív / exkluzív elosztás",
+  "definition": "ahány üzlet csak lehet / néhány kész, szakosodott közvetítő / erősen korlátozott, gyakran kizárólagos közvetítő",
+  "section": "10.6",
+  "star": true,
+  "concepts": [
+   [
+    "üzlet"
+   ],
+   [
+    "szakosodott"
+   ],
+   [
+    "kizárólagos"
+   ]
+  ]
+ },
+ {
+  "term": "hatékony kommunikáció lépései",
+  "definition": "célközönség → célok → megtervezés → csatornák → költségvetés → mix → mérés",
+  "section": "11.2",
+  "star": true,
+  "concepts": [
+   [
+    "célközönség"
+   ],
+   [
+    "célok"
+   ],
+   [
+    "csatornák"
+   ],
+   [
+    "költségvetés"
+   ],
+   [
+    "mix"
+   ],
+   [
+    "mérés"
+   ]
+  ]
+ },
+ {
+  "term": "hatáshierarchia-modell",
+  "definition": "ismertség → tudás → tetszés → preferencia → meggyőzés → vásárlás (6 lépés)",
+  "section": "11.3",
+  "star": true,
+  "concepts": [
+   [
+    "ismertség"
+   ],
+   [
+    "tudás"
+   ],
+   [
+    "tetszés"
+   ],
+   [
+    "preferencia"
+   ],
+   [
+    "meggyőzés"
+   ],
+   [
+    "vásárlás"
+   ]
+  ]
+ },
+ {
+  "term": "AIDA",
+  "definition": "Attention, Interest, Desire, Action (4 lépés)",
+  "section": "11.3",
+  "star": true,
+  "concepts": [
+   [
+    "Attention",
+    "figyelem"
+   ],
+   [
+    "Interest",
+    "érdeklődés"
+   ],
+   [
+    "Desire",
+    "vágy"
+   ],
+   [
+    "Action",
+    "cselekvés"
+   ]
+  ]
+ },
+ {
+  "term": "vonzerők",
+  "definition": "racionális (tények), emocionális (érzések, motívumok), morális (erkölcsi alapelvek, közösségi érdek)",
+  "section": "11.4",
+  "star": true,
+  "concepts": [
+   [
+    "racionális"
+   ],
+   [
+    "emocionális"
+   ],
+   [
+    "morális"
+   ]
+  ]
+ },
+ {
+  "term": "költségvetési módszerek",
+  "definition": "megengedhető költés, forgalomarányos, versenyparitásos, cél-feladat",
+  "section": "11.6",
+  "star": true,
+  "concepts": [
+   [
+    "megengedhető"
+   ],
+   [
+    "forgalomarányos"
+   ],
+   [
+    "versenyparitásos"
+   ],
+   [
+    "cél-feladat"
+   ]
+  ]
+ },
+ {
+  "term": "marketingkommunikációs mix",
+  "definition": "reklám, értékesítésösztönzés, személyes értékesítés, PR, direkt marketing",
+  "section": "11.7",
+  "star": true,
+  "concepts": [
+   [
+    "reklám"
+   ],
+   [
+    "értékesítésösztönzés"
+   ],
+   [
+    "személyes értékesítés"
+   ],
+   [
+    "PR"
+   ],
+   [
+    "direkt marketing"
+   ]
+  ]
+ },
+ {
+  "term": "push ↔ pull",
+  "definition": "push: a közvetítőt sarkallja a termék forgalmazására; pull: a fogyasztót veszi rá, hogy keresse a terméket",
+  "section": "11.7",
+  "star": true,
+  "concepts": [
+   [
+    "közvetítő"
+   ],
+   [
+    "fogyasztó"
+   ],
+   [
+    "push",
+    "toló"
+   ],
+   [
+    "pull",
+    "húzó"
+   ]
+  ]
+ },
+ {
+  "term": "IMC",
+  "definition": "integrált marketingkommunikáció: a márkával való minden érintkezés releváns és időben konzisztens",
+  "section": "11.8",
+  "star": true,
+  "concepts": [
+   [
+    "releváns"
+   ],
+   [
+    "időben konzisztens"
+   ],
+   [
+    "minden érintkezés"
+   ]
+  ]
+ },
+ {
+  "term": "termék típusa × mix",
+  "definition": "kényelmi: intenzív, alacsony ár, tömegkommunikáció · bevásárlási: szelektív, reklám + személyes eladás · speciális: exkluzív, magas ár, célzott · nem keresett: agresszív reklám és személyes eladás",
+  "section": "12.2",
+  "star": true,
+  "concepts": [
+   [
+    "intenzív"
+   ],
+   [
+    "szelektív"
+   ],
+   [
+    "exkluzív"
+   ],
+   [
+    "agresszív reklám"
+   ]
+  ]
+ },
+ {
+  "term": "PLC × mix",
+  "definition": "ár: költségalapú → behatoló → versenytárshoz igazodó → árcsökkentés; elosztás: szelektív → intenzív → még intenzívebb → szelektív",
+  "section": "12.3",
+  "star": true,
+  "concepts": [
+   [
+    "költségalapú"
+   ],
+   [
+    "behatoló"
+   ],
+   [
+    "versenytárshoz igazodó"
+   ],
+   [
+    "árcsökkentés"
+   ]
+  ]
  }
 ]

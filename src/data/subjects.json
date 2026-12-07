@@ -296,9 +296,44 @@
         "n": 5,
         "title": "Versenytárs-elemzés és versenystratégiák",
         "short": "Versenytárs-elemzés"
+      },
+      {
+        "n": 6,
+        "title": "Termék I.: termék, termékkategóriák, termékdifferenciálás",
+        "short": "Termék I."
+      },
+      {
+        "n": 7,
+        "title": "Márkázás",
+        "short": "Márkázás"
+      },
+      {
+        "n": 8,
+        "title": "Termék II.: termékcsalád, termékmix, termékéletciklus, szolgáltatások",
+        "short": "Termék II."
+      },
+      {
+        "n": 9,
+        "title": "Ár",
+        "short": "Ár"
+      },
+      {
+        "n": 10,
+        "title": "Értékesítési hely (marketingcsatornák)",
+        "short": "Értékesítési hely"
+      },
+      {
+        "n": 11,
+        "title": "Promóció (marketingkommunikáció)",
+        "short": "Promóció"
+      },
+      {
+        "n": 12,
+        "title": "A marketingmix integráltan: termékkategória × mix, termékéletciklus × mix",
+        "short": "Integrált mix"
       }
     ],
-    "sources": "A 2. ZH jegyzete alapján",
+    "sources": "A 2. és 3. ZH jegyzete alapján",
     "exams": [
       {
         "id": "zh2",
@@ -327,9 +362,30 @@
       {
         "id": "zh3",
         "name": "3. ZH",
-        "active": false,
+        "active": true,
         "date": "2026-12-09",
-        "chapters": []
+        "chapters": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sources": "A 3. ZH jegyzete és felkészítője alapján",
+        "mock": {
+          "minutes": 20,
+          "mix": {
+            "igaz-hamis": {
+              "n": 8,
+              "points": 5
+            },
+            "feleletvalasztos": 5,
+            "parositas": 2,
+            "kifejtos": 2
+          }
+        }
       }
     ]
   },

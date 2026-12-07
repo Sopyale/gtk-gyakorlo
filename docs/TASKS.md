@@ -201,6 +201,12 @@ Every change the owner asks for is added here as a new task before work starts, 
       14 glossary terms, mock 20 min / 50 p; the 2. ZH exam card goes live, the 1. ZH stays hidden. Waiting for the
       owner's "mehet a push" (branch `claude/kozgazdasagtan-2zh`)
 
+## 2.4.2 (Marketing 3. ZH)
+
+- [x] (live 2026-12-08) Upload the Marketing 3. ZH bank (173 questions in chapters 6–12: 63 igaz-hamis, 71 feleletvalasztos with 5
+      options, 20 parositas, 19 kifejtos; `mk-10-002` `derivedKey`), 57 glossary terms, the 3. ZH exam card live with a 20 min /
+      17 question mock; `check-data` allows 5 options. Owner approved ("mehet", 2026-12-07)
+
 ## Open
 
 - [ ] 2.5.0: ranks bronze to diamond, profile card, opt-in leaderboard under a nickname (new non-destructive SQL,

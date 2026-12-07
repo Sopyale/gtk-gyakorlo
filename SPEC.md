@@ -183,7 +183,7 @@ Question object:
 | `section` | `"3.4"` |
 | `question` | Hungarian text |
 | `answer` | igaz-hamis / abra-as-TF: `true`/`false`; feleletvalasztos / abra-as-choice: the correct option text (also first in `options`); rovid-valasz: array of accepted answers (first = model answer); parositas: array of `[left, right]` pairs (3–6; optional `extra`: unpaired "bekevert" right-hand answers) |
-| `options` | feleletvalasztos and abra-as-choice: exactly 4 strings, correct first, shuffled at runtime |
+| `options` | feleletvalasztos and abra-as-choice: 4 or 5 strings (the Marketing 3. ZH uses 5), correct first, shuffled at runtime |
 | `why` | optional, with `options`: `{ "wrong option text": "one sentence on its trap" }` ("Miért rossz?") |
 | `solutions` | optional, szamolas: `[{ title, steps }]` other solution methods; `steps` stays the easiest one |
 | `figure` | abra only: id of an SVG figure component |

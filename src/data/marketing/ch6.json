@@ -1,0 +1,324 @@
+[
+ {
+  "id": "mk-6-001",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "igaz-hamis",
+  "question": "A marketingben nemcsak fizikai áru lehet termék: az élmény, az esemény, a személy, a földrajzi hely és az ötlet is annak számít.",
+  "answer": true,
+  "explanation": "A termék mindaz, amit a piacon felkínálnak, ami szükségletet elégít ki és csere tárgya lehet; a lista fizikai terméket, szolgáltatást, élményt, eseményt, személyt, helyet, vagyontárgyat, szervezetet, információt és ötletet is tartalmaz.",
+  "source": "3ZH jegyzet 1.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-6-002",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "igaz-hamis",
+  "question": "A szolgáltatás olyan tevékenység vagy teljesítmény, amelynek végén a vevő tulajdonjogot szerez az eredményként létrejövő tárgy fölött.",
+  "answer": false,
+  "explanation": "A szolgáltatás alapjában véve nem tárgyiasult, és nem eredményez tulajdonjogot semmi fölött. Éppen ez különbözteti meg a tárgyiasult terméktől.",
+  "source": "3ZH jegyzet 1.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-003",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Egy hűtőgép-gyártó a készülékhez ötéves jótállást és ingyenes beüzemelést biztosít. A termékhagyma melyik szintjéhez tartozik ez a két elem?",
+  "options": [
+   "a kiterjesztett termékhez",
+   "a tényleges termékhez",
+   "az alaphasznossághoz (maghoz)",
+   "a termékcsaládhoz",
+   "a márkakiterjesztéshez"
+  ],
+  "answer": "a kiterjesztett termékhez",
+  "explanation": "A kiterjesztett termék a vásárlás körüli körítés: szállítás és hitel, szolgáltatások, terméktámogatás, garancia. A tényleges termék szintje a márkanév, jellemzők, minőség, design és csomagolás.",
+  "source": "3ZH jegyzet 1.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-004",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "igaz-hamis",
+  "question": "A termékhagymában a csomagolás és a design a kiterjesztett termék elemei, a tényleges termék szintje pedig a szállítás és a garancia.",
+  "answer": false,
+  "explanation": "Fordítva: a csomagolás és a design (a márkanévvel, a jellemzőkkel és a minőséggel együtt) a tényleges termék része, a szállítás és a garancia a kiterjesztett terméké.",
+  "source": "3ZH jegyzet 1.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-6-005",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik állítás jellemzi a speciális termékeket?",
+  "options": [
+   "A vevők egy csoportja rendkívüli erőfeszítést is hajlandó tenni a megszerzésükért, és nem hasonlítgat más termékekkel.",
+   "A vevők a megfelelőség, a minőség, az ár és a stílus alapján válogatnak közöttük.",
+   "Gyakran, pillanatnyi megfontolás alapján, minimális erőbefektetéssel vásárolják őket.",
+   "A fogyasztó nem tud a létezésükről, vagy magától nem gondol a megvételükre.",
+   "A késztermék részévé válnak, a gyártás után már nem külön termékként jelennek meg."
+  ],
+  "answer": "A vevők egy csoportja rendkívüli erőfeszítést is hajlandó tenni a megszerzésükért, és nem hasonlítgat más termékekkel.",
+  "explanation": "A második válasz a bevásárlási javakat, a harmadik a kényelmi termékeket, a negyedik a nem keresett termékeket, az utolsó a termelőeszközök közül az alapanyagokat és alkatrészeket.",
+  "source": "3ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-6-006",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "igaz-hamis",
+  "question": "Bevásárlási javaknál éppen az alternatívák összehasonlítása a lényeg, a speciális termékeknél viszont a vevő nem válogat: a konkrét terméket vagy márkát akarja megszerezni.",
+  "answer": true,
+  "explanation": "Mindkét kategóriában lehet nagy az erőfeszítés, de a bevásárlási javaknál az energia a válogatásra megy, a speciális termékeknél a már kiválasztott termék megszerzésére.",
+  "source": "3ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-007",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Egy házaló ügynök tűzoltókészüléket kínál a lakóknak. Egyikük sem kereste a terméket, és magától nem is gondolt volna a megvételére. Melyik termékkategóriába tartozik a készülék ebben a helyzetben?",
+  "options": [
+   "nem keresett termék",
+   "kényelmi termék",
+   "bevásárlási javak",
+   "speciális termék",
+   "beruházási eszköz"
+  ],
+  "answer": "nem keresett termék",
+  "explanation": "Nem keresett az a termék, amelyről a fogyasztó nem tud, vagy magától nem is gondol a megvételére. Ilyenkor a cégnek kell eszébe juttatnia a vevőnek.",
+  "source": "3ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-008",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Egy vásárló a pénztárnál, előzetes terv és keresgélés nélkül, egy zacskó pattogatott kukoricát tesz a kosarába. A kényelmi termékek melyik fajtája ez?",
+  "options": [
+   "impulzuscikk",
+   "háztartási alaptermék (staple)",
+   "vészhelyzettermék",
+   "homogén bevásárlási cikk",
+   "speciális termék"
+  ],
+  "answer": "impulzuscikk",
+  "explanation": "Az impulzuscikkek beszerzésére tervezés vagy keresés nélkül kerül sor. A háztartási alaptermékeket rendszeresen szerzik be, a vészhelyzettermékeket a szükséglet hirtelen felmerülésekor vásárolják.",
+  "source": "3ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-009",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Egy gyár hosszú élettartamú présgépet vásárol a termeléséhez. A termelőeszközök melyik csoportjába tartozik a présgép?",
+  "options": [
+   "beruházási eszközök",
+   "alapanyagok és alkatrészek",
+   "segédanyagok és üzleti szolgáltatások",
+   "bevásárlási javak",
+   "kényelmi termékek"
+  ],
+  "answer": "beruházási eszközök",
+  "explanation": "A beruházási eszközök a késztermék előállítását és kezelését lehetővé tevő tartós termékek (berendezések, segédeszközök). Az alapanyagok teljes egészében beépülnek a termékbe, a segédanyagok rövid élettartamúak.",
+  "source": "3ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-010",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "igaz-hamis",
+  "question": "A személymarketing célja, hogy bizonyos emberek (például politikusok, sportolók, színészek) iránt kialakítsa, fenntartsa vagy megváltoztassa a célzott fogyasztók attitűdjét, és kiépítse az illető hírnevét.",
+  "answer": true,
+  "explanation": "A vállalati, a személy- és a desztinációmarketing szerkezetileg azonos; a személymarketingnél a reputáció, a hírnév kiépítése a cél. A társadalmi marketing a társadalom jóllétét szolgálja.",
+  "source": "3ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-6-011",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "igaz-hamis",
+  "question": "A társadalmi marketing célja egy szervezet imázsának kialakítása és fenntartása a célzott fogyasztók körében.",
+  "answer": false,
+  "explanation": "Ez a vállalati marketing. A társadalmi marketing társadalmilag fontos, a társadalom jóllétét szolgáló célok elérésére használja a marketingtevékenységeket.",
+  "source": "3ZH jegyzet 1.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-012",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik a címke egyik funkciója?",
+  "options": [
+   "osztályozhatja a terméket (például első- vagy másodosztály)",
+   "megvédi a terméket a sérüléstől",
+   "segíti a termék szállítását, tárolását és használatát",
+   "felismerhetővé teszi a terméket a polcon",
+   "vásárlásra ösztönzi a vevőt a burkolóanyag kialakításával"
+  ],
+  "answer": "osztályozhatja a terméket (például első- vagy másodosztály)",
+  "explanation": "A címke azonosít, osztályoz, leír és reklámoz. A többi lehetőség a csomagolás négy funkciójának (szállítás-tárolás-használat, védelem, felismerhetővé tétel, vásárlásra ösztönzés) valamelyike.",
+  "source": "3ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-6-013",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "igaz-hamis",
+  "question": "A csomagolás feladatai közé tartozik, hogy a terméket a polcon felismerhetővé tegye, és vásárlásra késztessen.",
+  "answer": true,
+  "explanation": "A csomagolás négy funkciója: szállítás, tárolás és használat segítése; a termék védelme; felismerhetővé tétel; vásárlásra ösztönzés.",
+  "source": "3ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-6-014",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "igaz-hamis",
+  "question": "A termékminőség „megfelelőség minősége” dimenziója azt jelenti, hogy a termék jól ellátja a funkcióit.",
+  "answer": false,
+  "explanation": "Ez a teljesítmény minősége. A megfelelőség minősége a hibamentességet jelenti: azt, hogy a termék egyedei egyformán megfelelnek az előírásnak.",
+  "source": "3ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-6-015",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "igaz-hamis",
+  "question": "A tiszta, tárgyiasult termék (például a tej) és a tiszta szolgáltatás (például az internetszolgáltatás) között vegyes esetek is vannak, ilyen az autó vagy a mobiltelefon.",
+  "answer": true,
+  "explanation": "A termék–szolgáltatás kontinuum azt mutatja, hogy a termékek és szolgáltatások a cégek tevékenységében nem mindig különülnek el.",
+  "source": "3ZH jegyzet 1.1 · 3.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-6-016",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "parositas",
+  "question": "Párosítsd az egyedi termékkel kapcsolatos döntést a hozzá tartozó tétellel!",
+  "answer": [
+   [
+    "termékjellemzők",
+    "dizájn"
+   ],
+   [
+    "csomagolás",
+    "másodlagos csomagolás"
+   ],
+   [
+    "címkézés és logók",
+    "a termék leírása a címkén (gyártó, összetevők)"
+   ],
+   [
+    "terméktámogatás",
+    "jótállás"
+   ]
+  ],
+  "explanation": "Az öt döntés: termékjellemzők (minőség, tulajdonságok, forma, dizájn), márkázás, csomagolás, címkézés és logók, terméktámogatás (szolgáltatások, jótállás).",
+  "source": "3ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-6-017",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "parositas",
+  "question": "Párosítsd a fogyasztási cikk kategóriáját a vásárlási magatartással!",
+  "answer": [
+   [
+    "kényelmi termék",
+    "gyakori vásárlás, minimális összehasonlítási energia"
+   ],
+   [
+    "bevásárlási javak",
+    "válogatás a megfelelőség, minőség, ár és stílus alapján"
+   ],
+   [
+    "speciális termék",
+    "ritka vásárlás, nagy erőfeszítés, összehasonlítás nélkül"
+   ],
+   [
+    "nem keresett termék",
+    "a fogyasztó magától nem is gondol a megvételére"
+   ]
+  ],
+  "explanation": "A kategóriákat a vásárlásba fektetett erőfeszítés és a vásárlás gyakorisága különbözteti meg; ne az „élelmiszer” vagy a „műszaki cikk” szempontjából gondolkodj.",
+  "source": "3ZH jegyzet 1.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-6-018",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Jellemezd röviden a fogyasztási cikkek négy kategóriáját (a vásárlás gyakorisága és az összehasonlításra fordított energia szerint), mindegyikhez adj egy saját példát, majd mondd meg, milyen elosztás és milyen ár illik az egyikhez.",
+  "answer": [
+   "Definíció: a fogyasztási cikkeket a végfelhasználók vásárolják személyes fogyasztásra; a kategóriákat a vásárlási magatartás különbözteti meg.",
+   "Kényelmi: gyakori vásárlás, minimális erőfeszítés (alaptermék, impulzuscikk, vészhelyzettermék).",
+   "Bevásárlási: kevésbé gyakori, nagyobb összehasonlítási energia; megfelelőség, minőség, ár, stílus szerint válogatnak.",
+   "Speciális: ritka vásárlás, nagy erőfeszítés, de nincs összehasonlítás; egyedi jellemző vagy márka.",
+   "Nem keresett: ritka, az összehasonlításra fordított energia változó; a vevő nem tud róla vagy nem gondol rá.",
+   "Példák (saját): kényelmi: zacskós rágcsálnivaló; bevásárlási: hűtőszekrény; speciális: kézműves hegedű; nem keresett: tűzoltókészülék háztartásnak.",
+   "Kapcsolódás: kényelmi → intenzív elosztás, alacsony ár; speciális → exkluzív elosztás, magas ár; példa a miért-re: a rágcsálnivalót azért kell mindenhol árulni, mert a vevő nem keresgél."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): négy kategória jellemzése 4 pont, példák 2 pont, mixkapcsolat 3 pont, szakkifejezések és szerkezet 1 pont.",
+  "source": "3ZH jegyzet 1.3 · 7.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-6-019",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Hasonlítsd össze a csomagolást és a címkét: mi a meghatározásuk, mi a funkcióik, és mi a leggyakoribb keveredés közöttük?",
+  "answer": [
+   "Csomagolás: mindazon tevékenységek összessége, amelyek során a termék burkolóanyagát megtervezik és legyártják.",
+   "Három szintje: elsődleges, másodlagos, szállítási csomagolás.",
+   "Négy funkciója: szállítás, tárolás, használat segítése; védelem; felismerhetővé tétel; vásárlásra ösztönzés.",
+   "Címke: egyszerű cédula vagy a csomagolás részét képező grafika; négy funkciója: azonosít, osztályoz, leír (gyártó, hely, összetevők), reklámoz.",
+   "Keveredés: a csomagolás „felismerhetővé tétel” és a címke „azonosítás” funkciója hasonlít; mindkettőt a saját listájában kell tanulni.",
+   "Példa (saját): egy sajt a műanyag fólia és a kartondoboz (csomagolás, védelem); a rajta lévő lejárati dátum és összetevők (címke, leírás).",
+   "Kapcsolódás: mindkettő az egyedi termékkel kapcsolatos döntések része, a tényleges termék szintjén."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): csomagolás 3 pont, címke 3 pont, keveredés 2 pont, példa és kapcsolódás 2 pont.",
+  "source": "3ZH jegyzet 1.5",
+  "official": false,
+  "difficulty": 3
+ }
+]

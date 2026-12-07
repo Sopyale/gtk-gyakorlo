@@ -1,0 +1,441 @@
+[
+ {
+  "id": "mk-10-001",
+  "chapter": 10,
+  "section": "10.2",
+  "type": "igaz-hamis",
+  "question": "A marketingcsatornák (disztribúciós csatornák) független szervezetek csoportját alkotják, amelyek részt vesznek abban a folyamatban, amelynek eredményeként a termék vagy szolgáltatás használatra vagy fogyasztásra rendelkezésre áll.",
+  "answer": true,
+  "explanation": "A csatorna feladata, hogy az árut a termelőktől eljuttassa a fogyasztókig; a tagok önálló vállalatok.",
+  "source": "3ZH jegyzet 5.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-002",
+  "chapter": 10,
+  "section": "10.2",
+  "type": "feleletvalasztos",
+  "question": "Három gyártó és hat vevő mindegyike közvetlenül kapcsolatba lépne egymással. Hány kapcsolattal kevesebb kell, ha beiktatnak egyetlen közvetítőt?",
+  "options": [
+   "9-cel kevesebb (18 helyett 9)",
+   "3-mal kevesebb (18 helyett 15)",
+   "6-tal kevesebb (18 helyett 12)",
+   "12-vel kevesebb (18 helyett 6)",
+   "18-cal kevesebb (18 helyett 0)"
+  ],
+  "answer": "9-cel kevesebb (18 helyett 9)",
+  "explanation": "Közvetlenül 3 × 6 = 18 kapcsolat kell; közvetítővel 3 + 6 = 9. A jegyzet 3 × 3 = 9 és 3 + 3 = 6 példája ugyanerre a logikára épül: a közvetítő csökkenti a tranzakciók számát.",
+  "source": "3ZH jegyzet 5.2 (derivedKey: az ábra 3 × 3 esetét általánosítja)",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-003",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "feleletvalasztos",
+  "question": "Hány szintű csatorna az, amelyben a gyártó nagykereskedőn és kiskereskedőn keresztül jut el a fogyasztóhoz?",
+  "options": [
+   "kétszintű",
+   "zérószintű",
+   "egyszintű",
+   "háromszintű",
+   "közvetlen (direkt)"
+  ],
+  "answer": "kétszintű",
+  "explanation": "A közvetítői szintek száma adja a csatorna hosszát: zérószintű a direkt csatorna, egyszintű egy közvetítővel (például kiskereskedő), kétszintű két közvetítővel (nagy- és kiskereskedő).",
+  "source": "3ZH jegyzet 5.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-004",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "igaz-hamis",
+  "question": "Zérószintű csatornában a gyártó közvetlenül a végső fogyasztónak (vagy üzleti vevőnek) értékesít, köztes szint nincs.",
+  "answer": true,
+  "explanation": "A közvetlen (direkt) marketingcsatorna egyik elnevezése a zérószintű csatorna; az indirekt csatornában egy vagy több közvetítői szint van.",
+  "source": "3ZH jegyzet 5.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-005",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "question": "Egy gyártó a meglévő kereskedői hálózata mellett új, teljesen különálló csatornát nyit (saját webshopot) ugyanarra a piacra, és a két csatorna ugyanazokat a vevőket célozza, ezért egymással versenyeznek. Melyik konfliktustípus ez?",
+  "options": [
+   "csatornaközi konfliktus",
+   "horizontális csatornakonfliktus",
+   "vertikális csatornakonfliktus",
+   "hibrid marketingrendszer",
+   "irányított VMS"
+  ],
+  "answer": "csatornaközi konfliktus",
+  "explanation": "Csatornaközi konfliktus: a gyártó két vagy több csatornát hoz létre, amelyek ugyanazon a piacon értékesítenek. A hibrid rendszer maga a többcsatornás működés, nem a konfliktus.",
+  "source": "3ZH jegyzet 5.4 · 5.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-006",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "question": "Egy franchise-lánc két, egymás melletti városrészben működő partnere azon vitatkozik, hogy a másik silány kiszolgálása rontja a közös márka arculatát. Melyik konfliktustípus ez?",
+  "options": [
+   "horizontális csatornakonfliktus",
+   "vertikális csatornakonfliktus",
+   "csatornaközi konfliktus",
+   "horizontális marketingrendszer",
+   "vállalati VMS"
+  ],
+  "answer": "horizontális csatornakonfliktus",
+  "explanation": "Mindkét fél a csatorna azonos szintjén van (franchise-vevők), ezért horizontális. A „horizontális marketingrendszer” viszont együttműködés két független cég között, nem konfliktus.",
+  "source": "3ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-007",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "parositas",
+  "question": "Párosítsd a csatornakonfliktus típusát azzal, hogy hol alakul ki!",
+  "answer": [
+   [
+    "horizontális csatornakonfliktus",
+    "a csatorna azonos szintjén lévő tagok között"
+   ],
+   [
+    "vertikális csatornakonfliktus",
+    "ugyanazon csatornán belül a különböző szintek között"
+   ],
+   [
+    "csatornaközi konfliktus",
+    "a gyártó által létrehozott, ugyanazon a piacon értékesítő csatornák között"
+   ]
+  ],
+  "explanation": "A kulcs: azonos szint (horizontális), különböző szint (vertikális), különböző csatornák (csatornaközi).",
+  "source": "3ZH jegyzet 5.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-008",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "igaz-hamis",
+  "question": "A hagyományos marketingcsatornában minden tag a saját profitját maximalizálja, még ha ez a rendszer egészének jövedelmezőségét csökkenti is, ezért gyakoribb a konfliktus.",
+  "answer": true,
+  "explanation": "A vertikális marketingrendszerben egy domináns tag összehangolja a szinteket, ezért ott kevesebb a konfliktus.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-009",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "feleletvalasztos",
+  "question": "Egy pékségüzem saját tulajdonú üzletekben értékesíti a termékeit, így a gyártástól az eladásig egyetlen tulajdonos irányít. Melyik vertikális marketingrendszer ez?",
+  "options": [
+   "vállalati VMS",
+   "szerződéses VMS",
+   "irányított VMS",
+   "horizontális marketingrendszer",
+   "hibrid marketingrendszer"
+  ],
+  "answer": "vállalati VMS",
+  "explanation": "Vállalati VMS: a termelés és elosztás egymást követő szakaszait egyetlen tulajdonos irányítása köti össze.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-010",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "feleletvalasztos",
+  "question": "Egy hatalmas kiskereskedelmi lánc formális szerződés vagy tulajdonosi kapcsolat nélkül, pusztán méretével és alkupozíciójával koordinálja a beszállítóit. Melyik VMS-típus ez?",
+  "options": [
+   "irányított VMS",
+   "vállalati VMS",
+   "szerződéses VMS",
+   "horizontális marketingrendszer",
+   "hagyományos marketingcsatorna"
+  ],
+  "answer": "irányított VMS",
+  "explanation": "Irányított VMS-ben az egyik tag mérete és üzleti hatalma révén koordinálja a termelés és elosztás szakaszait.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-011",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "feleletvalasztos",
+  "question": "A franchise-szervezetek melyik vertikális marketingrendszer típusába tartoznak?",
+  "options": [
+   "szerződéses VMS",
+   "vállalati VMS",
+   "irányított VMS",
+   "horizontális marketingrendszer",
+   "hibrid marketingrendszer"
+  ],
+  "answer": "szerződéses VMS",
+  "explanation": "A szerződéses VMS önálló cégekből áll, amelyek szerződéssel integrálják programjaikat; tipikus példája a franchise.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-012",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "igaz-hamis",
+  "question": "Horizontális marketingrendszerben két vagy több, egymással kapcsolatban nem álló vállalat egyesíti erőforrásait vagy programjait egy kínálkozó marketinglehetőség kiaknázására.",
+  "answer": true,
+  "explanation": "Ez a partnerség két független cég között; nem azonos a horizontális csatornakonfliktussal, amely az azonos szintű tagok vitája.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-013",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "igaz-hamis",
+  "question": "A hibrid (többcsatornás) rendszerben a vállalat két vagy több marketingcsatornán keresztül éri el a vevőszegmenseit.",
+  "answer": true,
+  "explanation": "Minden csatorna más szegmenst vagy egy vevő más szükségleti állapotát célozza; az online csatornák elterjedése felerősítette.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-014",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "feleletvalasztos",
+  "question": "Egy üdítőgyártó azt akarja, hogy a terméke a lehető legtöbb üzletben, benzinkúton és automatában kapható legyen. Melyik elosztási stratégiát választotta?",
+  "options": [
+   "intenzív elosztás",
+   "szelektív elosztás",
+   "exkluzív elosztás",
+   "zérószintű (direkt) értékesítés",
+   "horizontális rendszer"
+  ],
+  "answer": "intenzív elosztás",
+  "explanation": "Intenzív elosztásnál a termék a lehető legtöbb üzletben elérhető: maximális lefedettség, a vevőnek minimális erőfeszítéssel. Tipikusan kényelmi termékeknél használják.",
+  "source": "3ZH jegyzet 5.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-015",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "feleletvalasztos",
+  "question": "Egy mosógépgyártó termékét csak néhány, háztartási gépekre szakosodott kereskedő árulja, de nem kizárólagos joggal. Melyik elosztási stratégia ez?",
+  "options": [
+   "szelektív elosztás",
+   "intenzív elosztás",
+   "exkluzív elosztás",
+   "vállalati VMS",
+   "csatornaközi konfliktus"
+  ],
+  "answer": "szelektív elosztás",
+  "explanation": "Szelektív elosztásnál egynél több, de kis számú, szakosodott közvetítő van. Jellemzően bevásárlási javaknál használják.",
+  "source": "3ZH jegyzet 5.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-016",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "feleletvalasztos",
+  "question": "Egy luxusóra-márka minden régióban egyetlen kereskedőnek ad kizárólagos forgalmazási jogot. Melyik elosztási stratégia ez?",
+  "options": [
+   "exkluzív elosztás",
+   "szelektív elosztás",
+   "intenzív elosztás",
+   "szerződéses VMS",
+   "horizontális marketingrendszer"
+  ],
+  "answer": "exkluzív elosztás",
+  "explanation": "Exkluzív elosztásnál a közvetítők száma erősen korlátozott, gyakran kizárólagos forgalmazási megállapodással; luxusmárkáknál és speciális termékeknél jellemző.",
+  "source": "3ZH jegyzet 5.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-017",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "igaz-hamis",
+  "question": "Exkluzív elosztásnál a gyártó több, a termék forgalmazására kész közvetítőt vesz igénybe, amely a szelektív és az intenzív elosztás között áll.",
+  "answer": false,
+  "explanation": "Ez a szelektív elosztás leírása. Az exkluzív elosztásnál a közvetítők száma erősen korlátozott, gyakran kizárólagos megállapodással.",
+  "source": "3ZH jegyzet 5.6 · 7.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-018",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "parositas",
+  "question": "Párosítsd az elosztási stratégiát a hozzá illő termékkategóriával!",
+  "answer": [
+   [
+    "intenzív elosztás",
+    "kényelmi termékek"
+   ],
+   [
+    "szelektív elosztás",
+    "bevásárlási javak"
+   ],
+   [
+    "exkluzív elosztás",
+    "speciális termékek (luxusmárkák)"
+   ]
+  ],
+  "explanation": "Minél ritkább és fontosabb a vásárlás, annál kevesebb üzletben árulják a terméket.",
+  "source": "3ZH jegyzet 5.6 · 7.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-10-019",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "igaz-hamis",
+  "question": "A csatorna hossza a közvetítői szintek száma, a csatorna szélessége pedig a közvetítők száma egy szinten.",
+  "answer": true,
+  "explanation": "A hosszat a szintek, a szélességet az egy szinten lévő közvetítők száma adja; a három elosztási stratégia a szélességről szól.",
+  "source": "3ZH jegyzet 5.3 · 5.6",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-020",
+  "chapter": 10,
+  "section": "10.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM a marketingcsatornák tipikus funkciói közé tartozik?",
+  "options": [
+   "termékfejlesztés a gyártó helyett",
+   "promóció",
+   "tárolás és mozgatás",
+   "finanszírozás",
+   "kockázatvállalás"
+  ],
+  "answer": "termékfejlesztés a gyártó helyett",
+  "explanation": "A nyolc csatornafunkció: információ, promóció, kapcsolattartás, tulajdonlással összefüggő feladatok, tárgyalás, tárolás és mozgatás, finanszírozás, kockázatvállalás.",
+  "source": "3ZH jegyzet 5.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-021",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik a csatornatervezés helyes lépéssorrendje?",
+  "options": [
+   "a vevők igényeinek elemzése → a célok meghatározása → a csatornaváltozatok meghatározása → a változatok értékelése",
+   "a célok meghatározása → a vevők igényeinek elemzése → a változatok értékelése → a változatok meghatározása",
+   "a csatornaváltozatok meghatározása → a célok meghatározása → a vevők igényeinek elemzése → a változatok értékelése",
+   "a vevők igényeinek elemzése → a változatok meghatározása → a célok meghatározása → a változatok értékelése",
+   "a változatok értékelése → a célok meghatározása → a vevők igényeinek elemzése → a változatok meghatározása"
+  ],
+  "answer": "a vevők igényeinek elemzése → a célok meghatározása → a csatornaváltozatok meghatározása → a változatok értékelése",
+  "explanation": "Előbb meg kell tudni, mit akarnak a vevők a csatornától, aztán célt kitűzni, majd változatokat keresni, végül értékelni őket (gazdaságosság, ellenőrzés, alkalmazkodás).",
+  "source": "3ZH jegyzet 5.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-022",
+  "chapter": 10,
+  "section": "10.1",
+  "type": "igaz-hamis",
+  "question": "Az ellátási lánc „gyártás és értékesítés” szemléletű, lineáris; a keresleti lánc „érzékel és reagál”, és a célpiac igényeinek feltárásával kezdődik.",
+  "answer": true,
+  "explanation": "A két szemlélet iránya különbözik: az ellátási lánc a gyártótól a végfelhasználó felé, a keresleti lánc a célpiac igényétől indul. Az értékháló a partnerségek rendszere.",
+  "source": "3ZH jegyzet 5.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-10-023",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "igaz-hamis",
+  "question": "A horizontális csatornakonfliktus és a horizontális marketingrendszer ugyanazt a jelenséget nevezi meg.",
+  "answer": false,
+  "explanation": "A horizontális marketingrendszer két független cég együttműködése egy lehetőség kiaknázására; a horizontális csatornakonfliktus a csatorna azonos szintjén lévő tagok vitája.",
+  "source": "3ZH jegyzet 5.4 · 5.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-024",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "igaz-hamis",
+  "question": "A vállalati VMS-ben a termelés és elosztás különböző szintjein működő önálló cégek szerződéssel integrálják a programjaikat.",
+  "answer": false,
+  "explanation": "Ez a szerződéses VMS leírása. A vállalati VMS-ben egyetlen tulajdonos irányítja az egymást követő szakaszokat.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-025",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Hasonlítsd össze a hagyományos marketingcsatornát és a vertikális marketingrendszert (VMS), mutasd be a VMS három típusát, és említs a horizontális és a hibrid rendszerről egy-egy mondatot.",
+  "answer": [
+   "Hagyományos csatorna: független termelő, nagykereskedő(k), kiskereskedő(k); mindegyik a saját profitját maximalizálja, ezért gyakori a csatornakonfliktus.",
+   "VMS: a szintek egységes rendszerben működnek együtt, egy domináns szereplővel, így kevesebb a konfliktus.",
+   "Vállalati VMS: egyetlen tulajdonos irányítja a termelés és elosztás szakaszait.",
+   "Szerződéses VMS: önálló cégek szerződéssel integrálódnak; tipikus példa a franchise.",
+   "Irányított VMS: az egyik tag mérete és üzleti hatalma révén koordinál.",
+   "Horizontális rendszer: két vagy több, egymással kapcsolatban nem álló vállalat egyesíti az erőforrásait; hibrid: egy cég több csatornán éri el a szegmenseit.",
+   "Példa (saját): egy bútorgyártó saját tulajdonú üzletlánca (vállalati VMS); egy gyorsétterem-hálózat franchise-partnerekkel (szerződéses VMS).",
+   "Kapcsolódás: a konfliktusok típusai (horizontális, vertikális, csatornaközi) a hagyományos rendszerben gyakoribbak."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): hagyományos–VMS különbség 3 pont, három VMS-típus 3 pont, horizontális és hibrid 1 pont, példák 2 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 5.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-10-026",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be a három elosztási stratégiát (intenzív, szelektív, exkluzív): mi a lényegük, milyen termékkategóriához illenek, és mit jelent a vevőnek? Hozz saját példát mindegyikre.",
+  "answer": [
+   "Az elosztási stratégia azt dönti el, hány közvetítőn keresztül érhető el a termék (a csatorna szélessége).",
+   "Intenzív: a lehető legtöbb üzlet, maximális lefedettség; kényelmi termékek; a vevőnek kevés erőfeszítéssel megtalálható; példa: csomagolt rágcsálnivaló.",
+   "Szelektív: egynél több, de kevés, szakosodott közvetítő; bevásárlási javak; szorosabb kapcsolat a partnerekkel; példa: mosógép háztartásigép-szakboltokban.",
+   "Exkluzív: erősen korlátozott számú közvetítő, gyakran kizárólagos megállapodással; speciális termékek, luxusmárkák; a gyártó erősen ellenőrzi a partnereit, az exkluzivitás maga is értéket képvisel a vevő szemében; példa: luxusóra kizárólagos márkakereskedésben.",
+   "Kapcsolódás: a PLC bevezető szakaszában a kényelmi termék is szelektív elosztású lehet; a 7.2 táblázat a kategóriákhoz kapcsolja a három stratégiát."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): három stratégia lényege 3 pont, kategóriakapcsolat 2 pont, vevői szempont 1 pont, példák 2 pont, kapcsolódás 1 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 5.6 · 7.2 · 7.3",
+  "official": false,
+  "difficulty": 3
+ }
+]

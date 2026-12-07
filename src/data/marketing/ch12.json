@@ -1,0 +1,376 @@
+[
+ {
+  "id": "mk-12-001",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "igaz-hamis",
+  "question": "A kényelmi termékekre gyakori vásárlás, minimális összehasonlítási energia, alacsony márkahűség, alacsony ár és intenzív elosztás jellemző.",
+  "answer": true,
+  "explanation": "A kényelmi termékeket gyakran, gondolkodás nélkül vásárolják, ezért a gyártó mindenhol elérhetővé teszi és tömegkommunikációval támogatja őket.",
+  "source": "3ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-12-002",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "igaz-hamis",
+  "question": "A speciális termékeknél a márkahűség alacsony, mert a vevők gyakran váltanak márkát.",
+  "answer": false,
+  "explanation": "A speciális termékeknél a márkahűség magas: a vevő a konkrét márkát akarja megszerezni, és nem hasonlítgat. Az alacsony márkahűség a kényelmi és a nem keresett termékekre jellemző.",
+  "source": "3ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-003",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik tulajdonságcsoport jellemzi a bevásárlási termékeket a termék típusa × marketingmix táblázat szerint?",
+  "options": [
+   "magasabb márkahűség, magasabb ár, szelektív elosztás, reklám és személyes eladás",
+   "alacsony márkahűség, alacsony ár, intenzív elosztás, tömegkommunikáció",
+   "magas márkahűség, magas ár, exkluzív elosztás, célzottabb marketingkommunikáció",
+   "alacsony márkahűség, változó ár, változó elosztás, agresszív reklám és személyes eladás",
+   "magasabb márkahűség, alacsony ár, intenzív elosztás, reklám és személyes eladás"
+  ],
+  "answer": "magasabb márkahűség, magasabb ár, szelektív elosztás, reklám és személyes eladás",
+  "explanation": "A második sor a kényelmi, a harmadik a speciális, a negyedik a nem keresett termékeké. Az utolsó csapdasor: a bevásárlási termék ára nem alacsony, elosztása nem intenzív.",
+  "source": "3ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-004",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "question": "Egy cég olyan terméket forgalmaz, amelyet a vevők magukról nem keresnek, ezért a vállalatnak kell eszükbe juttatnia. Melyik promóciós megközelítés illik hozzá a táblázat szerint?",
+  "options": [
+   "agresszív reklám és személyes eladás",
+   "tömegkommunikáció a gyártó részéről",
+   "reklám és személyes eladás a gyártó és a kereskedő részéről",
+   "célzottabb marketingkommunikáció",
+   "csak az árengedmények"
+  ],
+  "answer": "agresszív reklám és személyes eladás",
+  "explanation": "A nem keresett termék kilóg: a vevő nem keresi, ezért erős reklám és személyes eladás kell. A tömegkommunikáció a kényelmi, a célzottabb kommunikáció a speciális termékeké.",
+  "source": "3ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-005",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "question": "Egy kézműves műhely limitált szériában készít luxus karórákat, amelyeket csak néhány, kizárólagos joggal rendelkező márkakereskedő forgalmaz, magas áron, célzott kommunikációval. Melyik termékkategória ez?",
+  "options": [
+   "speciális termék",
+   "bevásárlási termék",
+   "kényelmi termék",
+   "nem keresett termék",
+   "beruházási eszköz"
+  ],
+  "answer": "speciális termék",
+  "explanation": "Ritka vásárlás, nagy erőfeszítés, magas márkahűség, magas ár, exkluzív elosztás, célzottabb kommunikáció: a speciális termékek táblázati profilja.",
+  "source": "3ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-12-006",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik PLC-szakaszra jellemző a piacbehatoló ár és az intenzív elosztás, miközben a marketingcél a piacrészesedés maximalizálása?",
+  "options": [
+   "növekedés",
+   "bevezetés",
+   "érettség",
+   "hanyatlás",
+   "mindegyik szakaszban ez jellemző"
+  ],
+  "answer": "növekedés",
+  "explanation": "A bevezetésnél költségalapú ár és szelektív elosztás van, az érettségnél versenytársakhoz igazodó ár és még intenzívebb elosztás, a hanyatlásnál árcsökkentés és ismét szelektív elosztás.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-12-007",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik szakaszban jellemző a versenytársakhoz igazodó ár, a márkák és termékmodellek diverzifikálása, valamint a márkakülönbségek és előnyök hangsúlyozása?",
+  "options": [
+   "érettség",
+   "bevezetés",
+   "növekedés",
+   "hanyatlás",
+   "ilyen szakasz nincs a modellben"
+  ],
+  "answer": "érettség",
+  "explanation": "Az érett szakaszban éles a verseny, a cél a profit maximalizálása és a részesedés megvédése; ezért diverzifikálnak és a különbségeket hangsúlyozzák.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-008",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "feleletvalasztos",
+  "question": "Egy régi termék forgalma és profitja csökken. A cég gyenge termékeket épít le, csökkenti az árat, a nem jövedelmező csatornákat fokozatosan megszünteti, a promóciót pedig a törzsvásárlók megtartásához szükséges minimumra mérsékli. Melyik PLC-szakasz mixe ez?",
+  "options": [
+   "hanyatlás",
+   "érettség",
+   "növekedés",
+   "bevezetés",
+   "a termék újrapozicionálása"
+  ],
+  "answer": "hanyatlás",
+  "explanation": "A hanyatlás marketingcélja a kiadások csökkentése és a márka betakarítása; az elosztás ismét szelektív lesz.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-12-009",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "igaz-hamis",
+  "question": "Egy új kényelmi termék bevezetésekor is azonnal intenzív elosztást érdemes választani, mert a kényelmi termékek mindenhol kaphatók.",
+  "answer": false,
+  "explanation": "A bevezetési szakasz elosztása szelektív, még a kényelmi terméknél is; a promóciónak a kereskedőket is meg kell győznie, hogy egyáltalán árulják a terméket. Az intenzív elosztás a növekedési szakaszban jön.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-010",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "igaz-hamis",
+  "question": "A növekedési szakasz marketingcélja a piacrészesedés maximalizálása.",
+  "answer": true,
+  "explanation": "A bevezetésnél a figyelemfelkeltés és kipróbálás, a növekedésnél a részesedés, az érettségnél a profit maximalizálása és a részesedés védelme, a hanyatlásnál a kiadáscsökkentés a cél.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-12-011",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "igaz-hamis",
+  "question": "A hanyatló szakaszban az összehasonlító reklám a jellemző, az emlékeztető reklám pedig az érettségi szakaszban.",
+  "answer": false,
+  "explanation": "Fordítva: az összehasonlító reklám az érettségre jellemző (a márkakülönbségek hangsúlyozása), az emlékeztető reklám a hanyatlásra (törzsvásárlók megtartása).",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-012",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "igaz-hamis",
+  "question": "A bevezetési szakaszban a promóciónak nemcsak a korai kipróbálókat, hanem a kereskedőket is meg kell győznie, hogy egyáltalán árulják a terméket.",
+  "answer": true,
+  "explanation": "A bevezetés promóciója a figyelemfelkeltésre és a kipróbálásra ösztönzésre irányul a korai kipróbálók és a kereskedők körében.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-12-013",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "feleletvalasztos",
+  "question": "Az AIDA melyik lépése jellemzi a bevezetési szakasz kommunikációs célját?",
+  "options": [
+   "Attention (figyelem felkeltése)",
+   "Interest (érdeklődés)",
+   "Desire (vágy, érzelmi kapcsolat)",
+   "Action (aktiválás)",
+   "a bevezetésnél nincs kommunikációs cél"
+  ],
+  "answer": "Attention (figyelem felkeltése)",
+  "explanation": "A bevezetés = Attention, a növekedés = Attention + Interest, az érettség = Desire (érzelmi kapcsolat).",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-014",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "parositas",
+  "question": "Párosítsd a PLC-szakaszt az árdöntéssel!",
+  "answer": [
+   [
+    "bevezetés",
+    "költségalapú ár"
+   ],
+   [
+    "növekedés",
+    "piacbehatoló ár"
+   ],
+   [
+    "érettség",
+    "versenytársakhoz igazodó ár"
+   ],
+   [
+    "hanyatlás",
+    "árcsökkentés"
+   ]
+  ],
+  "explanation": "Az ár íve: költségalapú → behatoló → versenytárshoz igazodó → árcsökkentés.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-12-015",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "parositas",
+  "question": "Párosítsd a PLC-szakaszt a termékdöntéssel!",
+  "answer": [
+   [
+    "bevezetés",
+    "az első termékváltozat piaci bevezetése"
+   ],
+   [
+    "növekedés",
+    "termékbővítés, szolgáltatások és jótállás biztosítása"
+   ],
+   [
+    "érettség",
+    "a márkák és termékmodellek diverzifikálása"
+   ],
+   [
+    "hanyatlás",
+    "a gyenge termékek leépítése"
+   ]
+  ],
+  "explanation": "A termékoldal a szakaszok marketingcéljait követi: kipróbáltatás, bővítés, részesedésvédelem, kivezetés.",
+  "source": "3ZH jegyzet 7.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-12-016",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "parositas",
+  "question": "Párosítsd a termékkategóriát a hozzá illő promócióval a táblázat szerint!",
+  "answer": [
+   [
+    "kényelmi termék",
+    "tömegkommunikáció a gyártó részéről"
+   ],
+   [
+    "bevásárlási termék",
+    "reklám és személyes eladás (gyártó és kereskedő)"
+   ],
+   [
+    "speciális termék",
+    "célzottabb marketingkommunikáció (gyártó és kereskedő)"
+   ],
+   [
+    "nem keresett termék",
+    "agresszív reklám és személyes eladás"
+   ]
+  ],
+  "explanation": "Minél ritkább és fontosabb a vásárlás, annál célzottabb és személyesebb a promóció; a nem keresett termék kivétel, mert a vevő nem keresi.",
+  "source": "3ZH jegyzet 7.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-017",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "kifejtos",
+  "points": 9,
+  "question": "Egy új, palackozott jeges tea gyártója meg akarja határozni a termék marketingmixét. Határozd meg, milyen típusú termék, mi jellemző rá, és hogyan érdemes alakítani az árazását, az elosztását és a kommunikációját.",
+  "answer": [
+   "Kategória: kényelmi termék (indoklás: gyakori vásárlás, minimális összehasonlítási energia, alacsony márkahűség).",
+   "Termék: az alaphasznosság a szomjoltás; a tényleges termék része a márkanév, a csomagolás és az ízvariánsok.",
+   "Ár: alacsony; haszonkulcselvű vagy értékelvű (tartósan alacsony ár, EDLP) árazás.",
+   "Hely: intenzív elosztás, minél több üzlet, automata és benzinkút; csatorna: gyártó → nagykereskedő → kiskereskedő → fogyasztó.",
+   "Promóció: tömegkommunikáció a gyártótól (elektronikus média, kültér, bolti POP felületek), reklám és értékesítésösztönzés.",
+   "Példa és miért illik: a vevő a boltban gyorsan, megfontolás nélkül dönt, ezért a láthatóság és az ár számít.",
+   "Kapcsolódás: a bevezetésnél azonban szelektív elosztás és költségalapú ár jön, csak a növekedésben válik intenzívvé."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): kategória indoklással 2 pont, ár 2 pont, hely 2 pont, promóció 2 pont, szakkifejezések és szerkezet 1 pont.",
+  "source": "3ZH jegyzet 1.3 · 7.2 · 8.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-018",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "kifejtos",
+  "points": 9,
+  "question": "Egy kézműves műhely limitált szériás, luxus akusztikus gitárokat készít. Határozd meg, milyen típusú termék, mi jellemző rá, és hogyan érdemes alakítani az árazását, az elosztását és a kommunikációját.",
+  "answer": [
+   "Kategória: speciális termék (ritka vásárlás, nagy erőfeszítés, a vevő a konkrét márkát akarja, nincs összehasonlítás).",
+   "Márkahűség: magas.",
+   "Ár: magas; értéknövelt árképzés (hozzáadott szolgáltatások, egyedi gyártás).",
+   "Hely: exkluzív elosztás, erősen korlátozott számú, gyakran kizárólagos közvetítővel; gyártó → kiskereskedő → fogyasztó.",
+   "Promóció: célzottabb marketingkommunikáció: nyomtatott média reklám, PR, személyes értékesítés.",
+   "Miért illik: a vevő extra utánajárást is vállal, az exkluzivitás maga is értéket jelent a számára.",
+   "Kapcsolódás: a márka és a hitelesség (PR) különösen fontos."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): kategória indoklással 2 pont, ár 2 pont, hely 2 pont, promóció 2 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 1.3 · 7.2 · 8.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-019",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Egy mosógép (bevásárlási termék) a növekedési szakaszban jár. Mondd meg, hogyan alakítanád a terméket, az árat, az elosztást és a promóciót, és mondd ki azt is, ahol a termékkategória és a szakasz más-más megoldást sugall.",
+  "answer": [
+   "A szakasz jellemzői: gyorsan növekvő forgalom, átlagos költségek, növekvő nyereség, korai alkalmazók, egyre több versenytárs; cél: piacrészesedés maximalizálása.",
+   "Termék: termékbővítés, szolgáltatások és jótállás biztosítása.",
+   "Ár: piacbehatoló ár (alacsony ár a gyors részesedésért).",
+   "Hely: a PLC szerint intenzív elosztás; a bevásárlási kategória szerint szelektív elosztás; az eltérést ki kell mondani (a szakasz a csatornák bővítését kívánja, a kategória a válogatós vásárláshoz illő szakosodott kereskedőket).",
+   "Promóció: a tömegpiac megszólítása, az ismertség és az érdeklődés építése (Attention + Interest); a kategória miatt reklám és személyes eladás (bemutatók).",
+   "Kapcsolódás: ha a termék nem keresett vagy speciális volna, más kategóriaprofil módosítaná a döntéseket."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): szakaszjellemzők 2 pont, termék 1 pont, ár 1 pont, hely és az eltérés kimondása 3 pont, promóció 2 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 7.2 · 7.3 · 8.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-12-020",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Egy ismert, nagy forgalmú, de elavuló kényelmi termék (például egy régi típusú tésztamárka egyik terméke) hanyatló szakaszba érkezett. Mutasd be a szakasz jellemzőit, és hogyan alakítanád a terméket, az árat, az elosztást és a promóciót; mondd ki, ahol a kategória és a szakasz eltér.",
+  "answer": [
+   "A szakasz jellemzői: csökkenő forgalom, alacsony fajlagos költség, csökkenő nyereség, késői alkalmazók, egyre kevesebb versenytárs; cél: a kiadások csökkentése, a márka betakarítása.",
+   "Termék: a gyenge termékek leépítése, a termék fenntartása vagy betakarítása.",
+   "Ár: árcsökkentés; promóciós árképzés (ideiglenes leárazás).",
+   "Hely: a PLC szerint szelektív elosztás, a nem jövedelmező csatornák fokozatos megszüntetésével; a kényelmi kategória szerint intenzív lenne; az eltérés oka a költségcsökkentés.",
+   "Promóció: a ragaszkodó törzsvásárlók megtartásához szükséges minimumra csökkentve; emlékeztető reklám.",
+   "Kapcsolódás: a kényelmi termék alacsony ára és tömegkommunikációja itt visszafogott, mert a cél a profit védelme és a kivezetés."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): szakaszjellemzők 2 pont, termék 1 pont, ár 1 pont, hely és eltérés 3 pont, promóció 2 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 3.3 · 7.2 · 7.3 · 8.3",
+  "official": false,
+  "difficulty": 3
+ }
+]

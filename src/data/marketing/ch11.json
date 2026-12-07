@@ -1,0 +1,475 @@
+[
+ {
+  "id": "mk-11-001",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "igaz-hamis",
+  "question": "A hatékony marketingkommunikáció kidolgozásának első lépése a célközönség meghatározása.",
+  "answer": true,
+  "explanation": "A hét lépés: célközönség → kommunikációs célok → a kommunikáció megtervezése → csatornák kiválasztása → költségvetés → a kommunikációs mix összetétele → az eredmények mérése.",
+  "source": "3ZH jegyzet 6.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-11-002",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik lépés követi közvetlenül a csatornák kiválasztását a hatékony kommunikáció kidolgozásában?",
+  "options": [
+   "a költségvetés meghatározása",
+   "a kommunikációs célok meghatározása",
+   "döntés a kommunikációs mix összetételéről",
+   "az eredmények mérése",
+   "a célközönség meghatározása"
+  ],
+  "answer": "a költségvetés meghatározása",
+  "explanation": "A sorrend: célközönség, célok, a kommunikáció megtervezése, csatornák, költségvetés, kommunikációs mix, mérés.",
+  "source": "3ZH jegyzet 6.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-11-003",
+  "chapter": 11,
+  "section": "11.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik a hatáshierarchia-modell helyes sorrendje?",
+  "options": [
+   "ismertség → tudás → tetszés → preferencia → meggyőzés → vásárlás",
+   "tudás → ismertség → tetszés → preferencia → meggyőzés → vásárlás",
+   "ismertség → tetszés → tudás → meggyőzés → preferencia → vásárlás",
+   "ismertség → tudás → preferencia → tetszés → meggyőzés → vásárlás",
+   "ismertség → tudás → tetszés → meggyőzés → preferencia → vásárlás"
+  ],
+  "answer": "ismertség → tudás → tetszés → preferencia → meggyőzés → vásárlás",
+  "explanation": "A vevő előbb tud a termékről, aztán ismeri, kedveli, előnyben részesíti, megbizonyosodik, végül vásárol. A hatáshierarchia 6 lépés, az AIDA 4.",
+  "source": "3ZH jegyzet 6.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-004",
+  "chapter": 11,
+  "section": "11.3",
+  "type": "igaz-hamis",
+  "question": "A hatáshierarchia-modell négy, az AIDA-modell hat lépésből áll.",
+  "answer": false,
+  "explanation": "Fordítva: a hatáshierarchia hat lépés (ismertség, tudás, tetszés, preferencia, meggyőzés, vásárlás), az AIDA négy (Attention, Interest, Desire, Action).",
+  "source": "3ZH jegyzet 6.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-005",
+  "chapter": 11,
+  "section": "11.3",
+  "type": "parositas",
+  "question": "Párosítsd az AIDA-modell lépését a jelentésével!",
+  "answer": [
+   [
+    "Attention",
+    "figyelem felkeltése, az ismertség növelése"
+   ],
+   [
+    "Interest",
+    "érdeklődés felkeltése a termék iránt"
+   ],
+   [
+    "Desire",
+    "vágy, érzelmi kapcsolat kialakítása"
+   ],
+   [
+    "Action",
+    "aktiválás, interakció a termékkel"
+   ]
+  ],
+  "explanation": "Az AIDA alapgondolata, hogy a reklám fő célja a birtoklási vágy gerjesztése, aminek eredményeként a vásárlás megtörténik.",
+  "source": "3ZH jegyzet 6.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-11-006",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "igaz-hamis",
+  "question": "Az a reklám, amely az árvíz sújtotta térség gyermekeinek megsegítésére hív fel, és a közösségi felelősségre, a lelkiismeretre hat, morális vonzerőt alkalmaz.",
+  "answer": true,
+  "explanation": "A morális vonzerő az erkölcsi alapelvekre, a közösségi érdekre és a lelkiismeretre hat.",
+  "source": "3ZH jegyzet 6.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-007",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "igaz-hamis",
+  "question": "A racionális vonzerő a leendő vásárlók érzéseire és motívumaira építve pozicionálja a terméket.",
+  "answer": false,
+  "explanation": "Ez az emocionális vonzerő. A racionális vonzerő praktikus, hasznos termékjellemzőket, tényeket és információkat ad át, az emberi gondolkodás logikáját kihasználva.",
+  "source": "3ZH jegyzet 6.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-008",
+  "chapter": 11,
+  "section": "11.6",
+  "type": "parositas",
+  "question": "Párosítsd a kommunikációs költségvetés módszerét a leírásával!",
+  "answer": [
+   [
+    "megengedhető költés módszere",
+    "annyit költ a cég, amennyit megengedhet magának"
+   ],
+   [
+    "forgalomarányos módszer",
+    "az aktuális vagy becsült forgalom meghatározott százaléka"
+   ],
+   [
+    "versenyparitásos módszer",
+    "a versenytársakkal azonos arányban költenek"
+   ],
+   [
+    "cél-feladat módszer",
+    "célok felmérése, a feladatok meghatározása, majd költségük felbecslése"
+   ]
+  ],
+  "explanation": "Az első három a rendelkezésre álló vagy a külső viszonyítási pontból indul; a cél-feladat módszer a kívánt hatásból számolja vissza a szükséges összeget.",
+  "source": "3ZH jegyzet 6.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-009",
+  "chapter": 11,
+  "section": "11.6",
+  "type": "feleletvalasztos",
+  "question": "Egy kisvállalkozás idei reklámkeretét úgy állapítja meg, hogy a tavalyi forgalom 4%-át fordítja kommunikációra. Melyik költségvetési módszert használja?",
+  "options": [
+   "forgalomarányos módszer",
+   "megengedhető költés módszere",
+   "versenyparitásos módszer",
+   "cél-feladat módszer",
+   "hatáshierarchia-modell"
+  ],
+  "answer": "forgalomarányos módszer",
+  "explanation": "A forgalomarányos módszer az aktuális vagy becsült forgalom (vagy az eladási ár) meghatározott százalékát költi.",
+  "source": "3ZH jegyzet 6.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-010",
+  "chapter": 11,
+  "section": "11.6",
+  "type": "feleletvalasztos",
+  "question": "Egy cég először kitűzi, hogy a célközönség 60%-a ismerje a márkát, megnézi, milyen feladatok (hirdetések, események) kellenek ehhez, majd megbecsüli ezek költségét, és ennyit költ. Melyik módszer ez?",
+  "options": [
+   "cél-feladat módszer",
+   "megengedhető költés módszere",
+   "forgalomarányos módszer",
+   "versenyparitásos módszer",
+   "hatáshierarchia-modell"
+  ],
+  "answer": "cél-feladat módszer",
+  "explanation": "A cél-feladat módszer a kívánt hatásból indul: célok, feladatok, azok költsége. A többi módszer a rendelkezésre álló összegből, a forgalomból vagy a versenytársakból indul.",
+  "source": "3ZH jegyzet 6.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-011",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "parositas",
+  "question": "Párosítsd a marketingkommunikációs mix elemét a jellemzőjével!",
+  "answer": [
+   [
+    "reklám",
+    "nem személyes, fizetett, azonosítható közzétevővel"
+   ],
+   [
+    "értékesítésösztönzés",
+    "rövid távon ható ösztönző a kipróbálásra vagy vásárlásra"
+   ],
+   [
+    "személyes értékesítés",
+    "az eladó és a vevő közvetlen, interaktív kommunikációja"
+   ],
+   [
+    "PR (public relations)",
+    "a vállalati imázs építése és megóvása, a hitelesség"
+   ],
+   [
+    "direkt marketing",
+    "célzott, személyre szabott, interaktív közvetlen kommunikáció"
+   ]
+  ],
+  "explanation": "A kommunikációs mix öt eleme: reklám, értékesítésösztönzés, személyes értékesítés, PR és publicitás, direkt (és online) marketing.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-012",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "igaz-hamis",
+  "question": "A reklám személyes, interaktív kommunikáció az eladó és a vevő között.",
+  "answer": false,
+  "explanation": "A reklám nem személyes és fizetett, médiumokon keresztül ér el sok embert. Az eladó és a vevő közvetlen, interaktív kommunikációja a személyes értékesítés.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-013",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "igaz-hamis",
+  "question": "Az értékesítésösztönzés fő hatása hosszú távú: ezzel építhető a márka tartós imázsa.",
+  "answer": false,
+  "explanation": "Az értékesítésösztönzés rövid távon ható ösztönző (kedvezmény, kupon, termékminta), amely a kipróbálást és a vásárlást gyorsítja; az imázst a reklám és a PR építi.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-014",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "igaz-hamis",
+  "question": "A személyes értékesítés a vásárlási folyamat késői szakaszaiban (preferencia, meggyőződés, cselekvésre késztetés) különösen hatékony.",
+  "answer": true,
+  "explanation": "Az eladó és a vevő közvetlen, interaktív kommunikációja a döntés végső szakaszában segít leginkább.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-015",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "A gyártó látványos reklámkampányt indít, hogy a vásárlók maguk keressék a termékét a boltokban, és így a kereskedőt rendelésre késztessék. Melyik stratégia ez?",
+  "options": [
+   "pull (húzó) stratégia",
+   "push (toló) stratégia",
+   "exkluzív elosztás",
+   "integrált marketingkommunikáció",
+   "hibrid marketingrendszer"
+  ],
+  "answer": "pull (húzó) stratégia",
+  "explanation": "A pull stratégiánál a gyártó reklámmal és promócióval a fogyasztókat veszi rá, hogy keressék a terméket, és így kikényszerítsék a megrendelést.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-11-016",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "Egy gyártó az értékesítőivel és kereskedői bónuszrendszerrel sarkallja a boltokat, hogy többet rendeljenek a terméküből, és jobb helyen mutassák be. Melyik stratégia ez?",
+  "options": [
+   "push (toló) stratégia",
+   "pull (húzó) stratégia",
+   "intenzív elosztás",
+   "lefölöző árazás",
+   "közös márka (co-branding)"
+  ],
+  "answer": "push (toló) stratégia",
+  "explanation": "A push stratégia a közvetítőket sarkallja, hogy forgalmazzák és előmozdítsák a termék eladását: gyártó → kereskedő → vevő.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-017",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "igaz-hamis",
+  "question": "A push stratégia akkor indokolt, ha a márkahűség alacsony, a márkát csak az üzletben választják ki, és a termék impulzuscikk.",
+  "answer": true,
+  "explanation": "Pull-ra a magas márkahűség és érdekeltség, a márkák közötti különbségek érzékelése, és az üzlet felkeresése előtti márkaválasztás jellemző.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-018",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "igaz-hamis",
+  "question": "A pull stratégia akkor indokolt, ha a vevők a márkát csak az üzletben, a polc előtt választják ki, és nem érzékelik a márkák közötti különbségeket.",
+  "answer": false,
+  "explanation": "Ez a push helyzete. A pull akkor működik, ha a vevők már az üzlet felkeresése előtt kiválasztották a márkát, magas a hűség és az érdekeltség.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-019",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "question": "Melyik állítás írja le az integrált marketingkommunikáció (IMC) lényegét?",
+  "options": [
+   "Tervezési folyamat, amely biztosítja, hogy a vevő minden, a márkával való érintkezése releváns és időben konzisztens legyen.",
+   "A reklámköltségvetés meghatározása a forgalom meghatározott százalékában.",
+   "A hatáshierarchia lépéseinek sorba rendezése a vevő döntési folyamata szerint.",
+   "A gyártó értékesítésösztönzéssel sarkallja a közvetítőket a termék forgalmazására.",
+   "Az egyes médiumok külön-külön, egymástól függetlenül tervezett kampányai."
+  ],
+  "answer": "Tervezési folyamat, amely biztosítja, hogy a vevő minden, a márkával való érintkezése releváns és időben konzisztens legyen.",
+  "explanation": "Az IMC az összehangolásról szól: konzisztens, következetes márkaüzenet minden érintkezési ponton, hogy a cég szinergiát és maximális hatást érjen el.",
+  "source": "3ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-020",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "igaz-hamis",
+  "question": "Az IMC lényege, hogy a vállalat minden kommunikációs eszközét külön, egymástól függetlenül tervezi, hogy mindegyik más üzenetet közvetítsen.",
+  "answer": false,
+  "explanation": "Az IMC éppen az ellenkezője: az eszközök összehangolása, hogy a márkaüzenet minden csatornán konzisztens és következetes legyen.",
+  "source": "3ZH jegyzet 6.8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-021",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "parositas",
+  "question": "Párosítsd a reklám célját a leírásával!",
+  "answer": [
+   [
+    "tájékoztató reklám",
+    "márkatudatosság építése, új termék vagy új tulajdonság megismertetése"
+   ],
+   [
+    "meggyőző reklám",
+    "rokonszenv, preferencia, meggyőződés és vásárlás elérése"
+   ],
+   [
+    "összehasonlító reklám",
+    "a versenytársnál előnyösebb tulajdonságok kidomborítása"
+   ],
+   [
+    "emlékeztető reklám",
+    "ismételt vásárlás ösztönzése, az ügyfélkapcsolat fenntartása"
+   ],
+   [
+    "megerősítő reklám",
+    "a vevők megerősítése abban, hogy jól választottak"
+   ]
+  ],
+  "explanation": "A diasor öt reklámcélt különböztet meg; a tankönyv négyet (az összehasonlító a meggyőző egyik fajtája), de a ZH-n a dia öt célja az irányadó.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-022",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik az a kommunikációs csatorna, amely személytelen (tömeg-) kommunikációs csatorna?",
+  "options": [
+   "óriásplakát vagy city light",
+   "szájreklám (WOM)",
+   "telefonbeszélgetés a vevővel",
+   "chat az ügyfélszolgálattal",
+   "személyes találkozó az eladóval"
+  ],
+  "answer": "óriásplakát vagy city light",
+  "explanation": "Személytelen csatornák a média: nyomtatott, elektronikus, kültéri, online, vásárláshelyi felületek. A személyes csatornákban két vagy több ember közvetlenül kommunikál (személyesen, telefonon, chaten, sms-ben, szájreklám).",
+  "source": "3ZH jegyzet 6.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-11-023",
+  "chapter": 11,
+  "section": "11.1",
+  "type": "igaz-hamis",
+  "question": "A zaj a kommunikációs folyamatban a befogadó figyelméért versengő, a tervezett üzenet átadását torzító hatások (például sok más reklám) összessége.",
+  "answer": true,
+  "explanation": "A kommunikációs folyamat elemei: közlő, kódolás, üzenet, médium, dekódolás, befogadó, válasz, visszacsatolás és a zaj.",
+  "source": "3ZH jegyzet 6.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-11-024",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be a marketingkommunikációs mix öt elemét 1–2 mondatban elemenként (definíció kulcsszava, egy jellemző), mindegyikhez egy saját eszközzel vagy példával, majd mondd meg, mit jelent az integrált marketingkommunikáció.",
+  "answer": [
+   "Marketingkommunikációs mix: a promóciós eszközök speciális kombinációja az érték közvetítésére és az ügyfélkapcsolatok kialakítására; öt eleme van.",
+   "Reklám: nem személyes, fizetett, azonosítható közzétevővel, médiumokon; sok embert ér el az eléréshez képest relatíve alacsony áron; példa: óriásplakát.",
+   "Értékesítésösztönzés: rövid távon ható ösztönző a kipróbálásra és vásárlásra; példa: kupon, kóstoltatás.",
+   "Személyes értékesítés: az eladó és a vevő közvetlen, interaktív kommunikációja; a vásárlási folyamat késői szakaszában leghatékonyabb; példa: termékbemutató, vásár.",
+   "PR és publicitás: az imázs építése és megóvása programokkal, eseményekkel, hírekkel; fő jellemzője a hitelesség; példa: szponzorált esemény, sajtóanyag.",
+   "Direkt (és online) marketing: közvetlen, személyre szabott, interaktív, aktuális kommunikáció; példa: személyre szabott e-mail.",
+   "IMC: tervezési folyamat, amely biztosítja, hogy a vevő minden, a márkával való érintkezése releváns és időben konzisztens legyen; szinergia, maximális hatás.",
+   "Példa (saját): egy hazai kávémárka ugyanazt az üzenetet közvetíti plakáton, közösségi médiában és a boltban."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): öt elem 5 pont (elemenként 1: kulcsszó + jellemző), példák 2 pont, IMC 2 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 6.7 · 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-025",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Egy képzeletbeli hazai kézműves sörfőzde új, alkoholmentes sört vezet be. Mutasd be a hatékony kommunikáció kidolgozásának hét lépését erre az esetre alkalmazva (lépésenként 1–2 mondat), és említs egy üzenetstratégiát is.",
+  "answer": [
+   "1. Célközönség: jelenlegi vagy potenciális vevő, döntéshozó vagy befolyásoló, például sportos, autóval közlekedő fiatal felnőttek.",
+   "2. Kommunikációs célok: a hatáshierarchia szerint előbb ismertség és tudás, utána tetszés, preferencia; AIDA: figyelem, érdeklődés, vágy, cselekvés.",
+   "3. A kommunikáció megtervezése: üzenetstratégia (mit): racionális (kevesebb kalória), emocionális (felszabadult társas élmény) vagy morális (felelős vezetés); kreatív stratégia (hogyan).",
+   "4. Csatornák: személyes (szájreklám) és személytelen (közösségi média, kültér, bolti felületek); az üzenet forrása legyen hiteles.",
+   "5. Költségvetés: például cél-feladat módszer: kitűzött ismertségi cél, feladatok, költségük.",
+   "6. A kommunikációs mix összetétele: reklám + értékesítésösztönzés (kóstoltatás), PR (esemény), direkt marketing.",
+   "7. Az eredmények mérése: az ismertség és a vásárlás kutatása a kampány előtt, alatt és után.",
+   "Kapcsolódás: IMC: minden csatornán ugyanaz az üzenet."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): hét lépés 7 pont, üzenetstratégia 1 pont, esethez kapcsolás 1 pont, szakkifejezések és szerkezet 1 pont.",
+  "source": "3ZH jegyzet 6.2 – 6.8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-11-026",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Hasonlítsd össze a push és a pull stratégiát: mit jelentenek, mikor érdemes az egyiket vagy a másikat használni, és mi a kapcsolatuk a kommunikációs mix elemeivel?",
+  "answer": [
+   "Push (toló): a gyártó értékesítőszemélyzettel, értékesítésösztönzéssel a közvetítőket sarkallja a termék forgalmazására; gyártó → kereskedő → vevő.",
+   "Pull (húzó): a gyártó reklámmal és promócióval a fogyasztókat veszi rá, hogy keressék a terméket a közvetítőknél, így kikényszerítik a rendelést.",
+   "Push, ha: alacsony a márkahűség, a márkát az üzletben választják, impulzuscikk, a vevő ismeri a termék előnyeit.",
+   "Pull, ha: magas a márkahűség és az érdekeltség, a vevők érzékelik a különbségeket, a márkát az üzlet felkeresése előtt kiválasztották.",
+   "Eszközök: push → személyes értékesítés, kereskedői ösztönzők; pull → reklám, PR, fogyasztói promóció.",
+   "Példa (saját): egy új üdítő bevezetése boltnak adott kedvezménnyel (push) és tévéreklámmal (pull).",
+   "Kapcsolódás: a nagyvállalatok gyakran mindkettőt használják; a push hatékonyabb, ha jól megtervezett pull is társul hozzá."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): két stratégia 3 pont, feltételek 3 pont, eszközök és példa 2 pont, kapcsolódás 1 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 6.7",
+  "official": false,
+  "difficulty": 3
+ }
+]

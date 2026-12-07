@@ -1,0 +1,479 @@
+[
+ {
+  "id": "mk-7-001",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "Az Amerikai Marketingszövetség meghatározása szerint a márka azonosítja az eladó termékét vagy szolgáltatását, és megkülönbözteti a versenytársakétól.",
+  "answer": true,
+  "explanation": "A márka név, kifejezés, jel, szimbólum, dizájn vagy ezek kombinációja; két fő feladata az azonosítás és a megkülönböztetés.",
+  "source": "3ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-7-002",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "A tankönyvi értelmezés szerint a márka kizárólag a termék fizikai jellemzőiben létezik, a fogyasztók elméjében nem.",
+  "answer": false,
+  "explanation": "A „márka több ennél” gondolat szerint a márka a vállalat és a vevő közötti kapcsolat kulcseleme, kifejezi a fogyasztók észleléseit és érzéseit, és a fogyasztók elméjében létezik.",
+  "source": "3ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-003",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Melyik tétel NEM a márkázás vállalati szerepei közé tartozik, hanem a fogyasztóié?",
+  "options": [
+   "az önkifejezés eszköze (státuszszimbólum)",
+   "azonosítási eszköz a termékek kezeléséhez és nyomon követéséhez",
+   "a márkahűség alapja",
+   "a versenytársak általi sebezhetőség csökkentése",
+   "márkalicenc-lehetőségek"
+  ],
+  "answer": "az önkifejezés eszköze (státuszszimbólum)",
+  "explanation": "A fogyasztónak a márka három dolgot ad: egyszerűbb döntést, kisebb kockázatot és önkifejezést. A vállalatnak négyet: azonosítást, márkahűséget, kisebb sebezhetőséget, licencelési lehetőséget.",
+  "source": "3ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-004",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "igaz-hamis",
+  "question": "Az „azonosítás” a márkázás fogyasztói szerepei között szerepel: a márka segít a vevőnek eldönteni, melyik terméket vegye le a polcról.",
+  "answer": false,
+  "explanation": "A vevő döntését a „leegyszerűsíti a döntést” szerep írja le. Az azonosítás a vállalati listában van, és a belső nyilvántartást, a készletek és a számviteli nyilvántartás szervezését jelenti.",
+  "source": "3ZH jegyzet 2.1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-005",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "question": "Hány márkaelemet és hány kiválasztási kritériumot különböztet meg a tananyag?",
+  "options": [
+   "7 márkaelemet és 6 kritériumot",
+   "6 márkaelemet és 7 kritériumot",
+   "7 márkaelemet és 7 kritériumot",
+   "5 márkaelemet és 6 kritériumot",
+   "7 márkaelemet és 5 kritériumot"
+  ],
+  "answer": "7 márkaelemet és 6 kritériumot",
+  "explanation": "Márkaelem: márkanév, logó, szimbólum, karakter, szlogen, csomagolás, URL. Kritérium: emlékezetes, ésszerű, rokonszenves, átvihető, adaptálható, védhető.",
+  "source": "3ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-7-006",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "question": "A márkaelem-választás melyik kritériuma kérdezi, hogy a márkaelemmel új termékeket lehet-e bevezetni ugyanabban vagy másik kategóriában, és növeli-e a márkaértéket a földrajzi határok és piaci szegmensek között?",
+  "options": [
+   "átvihető",
+   "adaptálható",
+   "védhető",
+   "ésszerű",
+   "emlékezetes"
+  ],
+  "answer": "átvihető",
+  "explanation": "Az „átvihető” kritérium a bővíthetőségre és a kategóriák, határok közötti használhatóságra kérdez. Az „adaptálható” az alkalmazkodóképességről és az aktualizálhatóságról szól, a „védhető” a jogi védelemről.",
+  "source": "3ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-007",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "question": "Egy cég azért módosítja a logóját, mert a régi sziluettet a versenytársak könnyen lemásolhatták, és jogilag nem sikerült megvédeni. A márkaelem-választás melyik kritériumának nem felelt meg a régi logó?",
+  "options": [
+   "védhető",
+   "rokonszenves",
+   "emlékezetes",
+   "ésszerű",
+   "átvihető"
+  ],
+  "answer": "védhető",
+  "explanation": "A „védhető” kritérium azt kérdezi, mennyire védhető jogilag, és védhető-e a versenytársakkal szemben.",
+  "source": "3ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-008",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "parositas",
+  "question": "Párosítsd a márkaelemet a leírásával!",
+  "answer": [
+   [
+    "karakter",
+    "speciális szimbólum, amely emberi vagy valóságos jellegzetességekkel bír"
+   ],
+   [
+    "szlogen",
+    "rövid kifejezés, amely leíró vagy meggyőző információt közöl a márkáról"
+   ],
+   [
+    "logó",
+    "szöveges, szimbolikus vagy kombinált jel, amely rejtett vagy másodlagos üzeneteket is hordozhat"
+   ],
+   [
+    "szimbólum",
+    "a Nike „swoosh” típusú, szavak nélküli jel"
+   ]
+  ],
+  "explanation": "A karakter a szimbólumok különleges fajtája (figura), a szlogen szöveges, a logó lehet szöveges, szimbólum vagy kettő együtt.",
+  "source": "3ZH jegyzet 2.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-7-009",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "igaz-hamis",
+  "question": "Ha egy elemző azt becsüli meg, hány milliárd forintot ér pénzben egy márka, akkor márkaértékelést (brand valuation) végez.",
+  "answer": true,
+  "explanation": "A márkaértékelés a márka teljes pénzügyi értékének becslése. A márkaérték (brand equity) viszont a márka miatti hozzáadott érték a vásárlók fejében és viselkedésében.",
+  "source": "3ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-010",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "igaz-hamis",
+  "question": "A márkaérték (brand equity) azt a pénzösszeget jelenti, amennyiért a márkát el lehet adni.",
+  "answer": false,
+  "explanation": "Ez a pénzügyi érték a márkaértékelés tárgya. A márkaérték a márkanév miatt létrejövő többlet: ugyanaz a termék a márkanév miatt más marketingeredménnyel jár, mintha márkanév nélkül forgalmaznák.",
+  "source": "3ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-011",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "question": "Egy BAV-felmérésben egy márka különbözősége és relevanciája magas, elismertsége és ismertsége viszont alacsony. Mit mutat ez?",
+  "options": [
+   "magas márkaerősség (jövőbeli növekedési potenciál), alacsony márkatekintély (jelenlegi helyzet)",
+   "alacsony márkaerősség, magas márkatekintély",
+   "magas márkaerősség és magas márkatekintély",
+   "magas márkaérték (equity), alacsony márkaértékelés (valuation)",
+   "magas márkaismertség (felismerés), alacsony márkaimázs"
+  ],
+  "answer": "magas márkaerősség (jövőbeli növekedési potenciál), alacsony márkatekintély (jelenlegi helyzet)",
+  "explanation": "Különbözőség + relevancia = márkaerősség (jövő). Elismertség + ismertség = márkatekintély (jelen). A kombináció a „piaci rés / fel nem ismert potenciál” negyed.",
+  "source": "3ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-012",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "igaz-hamis",
+  "question": "A BAV-modellben a relevancia az észlelt minőséghez és a hűséghez kapcsolódik.",
+  "answer": false,
+  "explanation": "Az észlelt minőséghez és a hűséghez az elismertség kapcsolódik. A relevancia a megfontoláshoz és a kipróbáláshoz, a különbözőség a haszonkulcshoz és a kulturális megfeleléshez, az ismertség a tudatossághoz és a fogyasztói tapasztalathoz.",
+  "source": "3ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-013",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "question": "Egy új, szokatlan formatervezésű elektromos roller-márka nagyon vonzó a fiataloknak, de még alig ismerik. A BAV-mátrix melyik negyedébe tartozik?",
+  "options": [
+   "piaci rés (fel nem ismert potenciál)",
+   "vezető pozíció",
+   "új vagy fókuszálatlan márka",
+   "pusztuló, csökkenő márka",
+   "kultuszmárka (lovemark)"
+  ],
+  "answer": "piaci rés (fel nem ismert potenciál)",
+  "explanation": "Magas erősség (különleges, releváns), alacsony tekintély (kevesen ismerik és ismerik el): ez a fel nem ismert potenciál. A kultuszmárka nem a mátrix negyede, hanem a pozicionálásnál szereplő fogalom.",
+  "source": "3ZH jegyzet 2.3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-014",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "question": "Keller vevőalapú márkaértékmodelljében (CBBE) a márkaismeret mely két összetevőből áll?",
+  "options": [
+   "márkaismertségből és márkaimázsból",
+   "márkaértékből és márkaértékelésből",
+   "különbözőségből és relevanciából",
+   "márkaelemekből és márkaszemélyiségből",
+   "felidézésből és felismerésből"
+  ],
+  "answer": "márkaismertségből és márkaimázsból",
+  "explanation": "A márkaismeretnek két ága van: ismeri-e a vevő a márkát (ismertség), és mit gondol róla (imázs). A felidézés és a felismerés már a márkaismertség két dimenziója.",
+  "source": "3ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-7-015",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "question": "A tévéskvízben azt kérdezik a játékostól: „Nevezzen meg egy kávémárkát!” Ő azonnal rávágja egy márka nevét. A márkaismertség melyik dimenziója működik?",
+  "options": [
+   "a márka felidézése (brand recall)",
+   "a márka felismerése (brand recognition)",
+   "a márkaimázs",
+   "a márkaszemélyiség",
+   "a márka pozicionálása"
+  ],
+  "answer": "a márka felidézése (brand recall)",
+  "explanation": "Felidézésről akkor beszélünk, ha a kategória hallatán magától jut eszébe a márka. Felismerés az, amikor a márkával újra találkozva eszébe jut, hogy már találkozott vele.",
+  "source": "3ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-016",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "igaz-hamis",
+  "question": "A márkaismertség a márkaimázs kialakulásának szükséges feltétele: amit a vevő nem ismer, arról nem alakulhat ki márkaasszociáció.",
+  "answer": true,
+  "explanation": "A márkaismertség három szerepe között ott van, hogy szükséges feltétele a márka imázsának és asszociációinak kifejlesztéséhez.",
+  "source": "3ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-7-017",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "igaz-hamis",
+  "question": "Ha a vevő ismeri a márkát, nagyobb eséllyel kerül be abba a szűk körbe, amelyből a vásárláskor választ, mint egy ismeretlen márka.",
+  "answer": true,
+  "explanation": "A márkaismertség egyik szerepe, hogy növeli a valószínűségét annak, hogy a márka a figyelembe vett márkák halmazába kerül; a másik kettő: befolyásolja a halmazon belüli döntést, és feltétele az imázsnak.",
+  "source": "3ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-018",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM tartozik Aaker márkaszemélyiség-dimenziói közé?",
+  "options": [
+   "hűség",
+   "őszinteség",
+   "izgalmasság",
+   "kifinomultság",
+   "durvaság"
+  ],
+  "answer": "hűség",
+  "explanation": "Aaker öt dimenziója: őszinteség, izgalmasság, kompetencia, kifinomultság, durvaság. A hűség a márkahűségre utal, nem a márkaszemélyiségre.",
+  "source": "3ZH jegyzet 2.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-019",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "feleletvalasztos",
+  "question": "Egy sajtgyártó a jól ismert márkanevén új, csökkentett zsírtartalmú változatot hoz forgalomba, ugyanabban a sajtkategóriában. A márkafejlesztési mátrix melyik mezője ez?",
+  "options": [
+   "termékcsalád-bővítés",
+   "termékkategória-bővítés",
+   "multimárka",
+   "új márka",
+   "közös márka"
+  ],
+  "answer": "termékcsalád-bővítés",
+  "explanation": "Meglévő márkanév és meglévő termékkategória: termékcsalád-bővítés (line extension), például új íz, forma, összetétel vagy kiszerelés.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-020",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "feleletvalasztos",
+  "question": "Egy ismert sportcipőmárka a saját nevén hátizsákokat és zoknikat is gyártani kezd. Melyik stratégia ez?",
+  "options": [
+   "termékkategória-bővítés",
+   "termékcsalád-bővítés",
+   "multimárka",
+   "új márka",
+   "kereskedelmi márka"
+  ],
+  "answer": "termékkategória-bővítés",
+  "explanation": "A márkanév meglévő, a termékkategória új: ez a termékkategória-bővítés. A termékcsalád-bővítés a meglévő kategórián belül marad.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-021",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "feleletvalasztos",
+  "question": "Egy ételgyártó, hogy ne kockáztassa a prémium márkájának imázsát, az olcsó mélyfagyasztott termékeit egy teljesen más nevű márkán értékesíti, ugyanabban a termékkategóriában. Melyik stratégia ez?",
+  "options": [
+   "multimárka",
+   "termékcsalád-bővítés",
+   "termékkategória-bővítés",
+   "új márka",
+   "márkakiterjesztés"
+  ],
+  "answer": "multimárka",
+  "explanation": "Új márkanév, meglévő termékkategória: multimárka. Az „új márka” mezőhöz új kategória is kellene, a márkakiterjesztés pedig mindig a meglévő márkanevet használja.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-022",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "igaz-hamis",
+  "question": "A márkakiterjesztés fogalma a márkafejlesztési mátrix mind a négy mezőjét lefedi.",
+  "answer": false,
+  "explanation": "Márkakiterjesztés csak a felső sor: a meglévő márkanevet használó termékcsalád-bővítés és termékkategória-bővítés. A multimárka és az új márka új márkanevet jelent.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-023",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "parositas",
+  "question": "Párosítsd a márkafejlesztési stratégiát a márkanév és a termékkategória helyzetével!",
+  "answer": [
+   [
+    "termékcsalád-bővítés",
+    "meglévő márkanév, meglévő termékkategória"
+   ],
+   [
+    "termékkategória-bővítés",
+    "meglévő márkanév, új termékkategória"
+   ],
+   [
+    "multimárka",
+    "új márkanév, meglévő termékkategória"
+   ],
+   [
+    "új márka",
+    "új márkanév, új termékkategória"
+   ]
+  ],
+  "explanation": "A mátrix az Ansoff-mátrixhoz hasonló felépítésű, de a tengelyei a márkanév és a termékkategória. A felső sor (meglévő név) a márkakiterjesztés.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-024",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "parositas",
+  "question": "Melyik márkatípushoz melyik leírás tartozik?",
+  "answer": [
+   [
+    "gyártói márka",
+    "a gyártó a termékeit saját márkanév alatt forgalmazza"
+   ],
+   [
+    "kereskedelmi márka",
+    "a termék a viszonteladó márkaneve alatt kerül forgalomba"
+   ],
+   [
+    "licencmárka",
+    "ismert név (például rajzfilmfigura, híres sportoló) használati joga"
+   ],
+   [
+    "közös márka",
+    "két vagy több vállalati márkanév együttes alkalmazása"
+   ]
+  ],
+  "explanation": "A négy fajta: gyártói, kereskedelmi, licenc és közös márka. A kereskedelmi márka a kereskedő neve, a közös márkánál két cég neve szerepel.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-025",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "igaz-hamis",
+  "question": "A termékcsalád-bővítés (line extension) hátránya, hogy összezavarhatja az anyamárka imázsát.",
+  "answer": false,
+  "explanation": "Ez a termékkategória-bővítés hátránya. A termékcsalád-bővítésnél a „túlterhelt” márkanév zavarja meg a vevőket; előnye, hogy olcsó és alacsony kockázatú.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-7-026",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be Keller vevőalapú márkaérték-modelljét (CBBE): a márkaismeret két részét, a márkaismertség dimenzióit és szerepét, valamint a márkaimázs elemeit. Hozz saját példát is.",
+  "answer": [
+   "Definíció: a CBBE az a különbségi hatás, amelyet a fogyasztó márkával kapcsolatos ismeretei hoznak létre a márka marketingtevékenységére adott reagálásban (Keller).",
+   "Márkaismeret = márkaismertség + márkaimázs.",
+   "Márkaismertség: felismerés (a találkozás felidéződik, ha látja a márkát) és felidézés (a kategória hallatán eszébe jut); szerepei: bekerül a figyelembe vett halmazba, befolyásolja a halmazon belüli döntést, feltétele az imázsnak.",
+   "Márkaimázs: asszociációk összessége (jellemzők, előnyök, átfogó értékelés); számít a kedvezőség, az erő és az egyediség; márkaszemélyiség (Aaker öt dimenziója).",
+   "Sorrend: az ismertség az alap, az imázs csak erre épülhet rá.",
+   "Példa (saját): egy új hazai energiaital: ha a vevő a kategória hallatán nem gondol rá, az ismertség (felidézés) gyenge; a „sportos, fiatalos” asszociációk az imázsát adják.",
+   "Kapcsolódás: a márkaérték (equity) a vevők fejében lévő többlet, szemben a pénzügyi márkaértékeléssel."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): márkaismeret felbontása 3 pont, ismertség dimenziói és szerepe 3 pont, imázs 2 pont, példa és kapcsolódás 2 pont.",
+  "source": "3ZH jegyzet 2.3 · 2.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-7-027",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Magyarázd el a márkafejlesztési mátrixot: mi a két dimenziója, melyik a négy stratégia, mi a márkakiterjesztés, és mi az egyes stratégiák egy-egy előnye és hátránya? Egy-egy saját példát is adj.",
+  "answer": [
+   "Felépítés: két dimenzió, a márkanév (meglévő/új) és a termékkategória (meglévő/új); hasonló az Ansoff-mátrixhoz, de a tengelyek mások.",
+   "Termékcsalád-bővítés: meglévő név, meglévő kategória; előny: olcsó, alacsony kockázat; hátrány: túlterhelt márkanév, vevői zavar.",
+   "Termékkategória-bővítés: meglévő név, új kategória; előny: gyors megismerés és elfogadás alacsonyabb fejlesztési költséggel; hátrány: az anyamárka imázsa zavarossá válhat.",
+   "Multimárka: új név, meglévő kategória; előny: több szegmens, több polchely; hátrány: kis részesedés márkánként, szétaprózódó erőforrások.",
+   "Új márka: új név, új kategória; előny: megkülönböztetés; hátrány: erőforrások szétaprózódása.",
+   "Márkakiterjesztés: a felső sor (meglévő név), az anyamárka használata.",
+   "Példák (saját): termékcsalád: új ízű joghurt ugyanazon a néven; kategóriabővítés: sportcipőmárka zoknival; multimárka: egy gyártó két különböző nevű mosogatószere; új márka: a gyártó új néven vezet be egy teljesen új kategóriát."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): mátrix felépítése 2 pont, négy stratégia 4 pont, előny–hátrány 2 pont, márkakiterjesztés 1 pont, példák 1 pont.",
+  "source": "3ZH jegyzet 2.5",
+  "official": false,
+  "difficulty": 3
+ }
+]

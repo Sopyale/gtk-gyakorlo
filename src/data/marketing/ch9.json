@@ -1,0 +1,479 @@
+[
+ {
+  "id": "mk-9-001",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "igaz-hamis",
+  "question": "Az ár a marketingmix egyetlen olyan eleme, amely bevételt termel; a többi elem költséggel jár.",
+  "answer": true,
+  "explanation": "Az árakon keresztül realizálódik a vállalat árbevétele és nyeresége, és az ár és a kereslet mértéke között szoros összefüggés van.",
+  "source": "3ZH jegyzet 4.1",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-9-002",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "igaz-hamis",
+  "question": "Az alsó rezervációs árat a vevő észlelt értéke, a felső rezervációs árat a termék költségei határozzák meg.",
+  "answer": false,
+  "explanation": "Fordítva: az alsó rezervációs ár a költség (ez alatt nem érdemes eladni), a felső a vevő észlelt értéke (ennél többet nem fizet).",
+  "source": "3ZH jegyzet 4.1",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-003",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "feleletvalasztos",
+  "question": "Hol alakul ki a tényleges ár az árstratégiák mozgástere szerint?",
+  "options": [
+   "a költségek (alsó rezervációs ár) és a vevő észlelt értéke (felső rezervációs ár) között",
+   "a versenytársak legalacsonyabb és legmagasabb ára között, a költségektől függetlenül",
+   "az alsó rezervációs ár alatt, mert a vevő mindig olcsóbban akar vásárolni",
+   "a felső rezervációs ár felett, ha a márka erős",
+   "a költségek és a haszonkulcs között"
+  ],
+  "answer": "a költségek (alsó rezervációs ár) és a vevő észlelt értéke (felső rezervációs ár) között",
+  "explanation": "A sávon belül az árat a versenytársak, a kereslet árérzékenysége, a vállalati és marketingcélok és a mix határozzák meg.",
+  "source": "3ZH jegyzet 4.1 · 4.3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-9-004",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik módszer a költségalapú árképzés legegyszerűbb formája?",
+  "options": [
+   "haszonkulcselvű árazás",
+   "tervezett megtérülésre alapozott árazás",
+   "értékelvű árazás",
+   "értéknövelt árképzés",
+   "versenyalapú árképzés"
+  ],
+  "answer": "haszonkulcselvű árazás",
+  "explanation": "A haszonkulcselvű árazás a termék költségeire standard árrést tesz. A tervezett megtérülésre alapozott módszer az ár úgy alakítja, hogy a befektetés hozama elérje a kívánt szintet.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-9-005",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Egy asztalosműhely az elkészült bútor költségéhez minden megrendelésnél ugyanazt a 30%-os árrést adja hozzá. Melyik árképzési módszert használja?",
+  "options": [
+   "haszonkulcselvű árazás",
+   "tervezett megtérülésre alapozott árazás",
+   "tartósan alacsony ár (EDLP)",
+   "értéknövelt árképzés",
+   "lefölöző árazás"
+  ],
+  "answer": "haszonkulcselvű árazás",
+  "explanation": "Standard árrés a költségekre: költség alapú, haszonkulcselvű módszer. Előnye, hogy az eladó ismeri a költségeit; hátránya, hogy nem veszi figyelembe a keresletet és a konkurenseket.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-006",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Egy diszkontáruházlánc folyamatosan alacsony árakat tart, és csak ritkán tart akciót. Melyik árképzési módszerről van szó?",
+  "options": [
+   "értékelvű árazás: tartósan alacsony ár (EDLP)",
+   "értékelvű árazás: „magas-alacsony” árazás",
+   "értéknövelt árképzés",
+   "haszonkulcselvű árazás",
+   "piaclefölözés"
+  ],
+  "answer": "értékelvű árazás: tartósan alacsony ár (EDLP)",
+  "explanation": "Az EDLP-nél folyamatosan alacsonyak az árak, nincs vagy ritka az árpromóció. A „magas-alacsony” árazásnál épp a gyakori akció a lényeg.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-007",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Egy ruházati lánc a listaárait magasan tartja, de gyakori kampányokban időlegesen az állandóan alacsony árak szintje alá viszi azokat. Melyik módszer ez?",
+  "options": [
+   "„magas-alacsony” árazás",
+   "tartósan alacsony ár (EDLP)",
+   "tervezett megtérülésre alapozott árazás",
+   "értéknövelt árképzés",
+   "behatoló árképzés"
+  ],
+  "answer": "„magas-alacsony” árazás",
+  "explanation": "A kiskereskedő folyamatosan magasabb árakat alkalmaz, és ezeket ösztönző kampányokban időlegesen lejjebb viszi. Ez is az értékelvű (észlelt érték szerinti) csoportba tartozik.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-008",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Egy autószerviz ingyenes kölcsönautót és házhozszállítást ad a javítás mellé, ezért magasabb árat kér. Melyik árképzési módszer ez?",
+  "options": [
+   "értéknövelt árképzés",
+   "értékelvű árazás (EDLP)",
+   "haszonkulcselvű árazás",
+   "versenyalapú árképzés",
+   "promóciós árképzés"
+  ],
+  "answer": "értéknövelt árképzés",
+  "explanation": "Az értéknövelt árképzésnél a hozzáadott szolgáltatások teszik lehetővé a magasabb árat. Az értékelvű módszernél jó minőséget kínálnak viszonylag alacsony áron.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-009",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "igaz-hamis",
+  "question": "Az értéknövelt árképzés lényege, hogy jó minőséget kínálnak viszonylag alacsony áron.",
+  "answer": false,
+  "explanation": "Ez az értékelvű árazás. Az értéknövelt árképzésnél hozzáadott szolgáltatásokat nyújtanak, és ezért magasabb áron adhatják a terméket.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-9-010",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "igaz-hamis",
+  "question": "Az észlelt érték szerinti árazás mindig magas árat jelent.",
+  "answer": false,
+  "explanation": "Az észlelt érték szerinti árazás nem feltétlenül magas ár: az értékelvű módszerek (tartósan alacsony ár, „magas-alacsony”) jó minőséget kínálnak viszonylag alacsony áron.",
+  "source": "3ZH jegyzet 4.2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "mk-9-011",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "parositas",
+  "question": "Párosítsd az árazási stratégiát a hozzá illő helyzettel!",
+  "answer": [
+   [
+    "lefölöző árazás",
+    "más fizet, mint aki használja (például céges számlára vásárolnak), és a váltás költségei magasak"
+   ],
+   [
+    "behatoló árképzés",
+    "gyorsan nagy piaci részesedés a cél, a mások belépését is akadályozni lehet vele"
+   ],
+   [
+    "segédtermékek árazása",
+    "olcsó alapkészülék, magasabb árrésű kellék"
+   ],
+   [
+    "tiszta csomagárazás",
+    "a termékek csak együtt, egy csomagban kaphatók"
+   ]
+  ],
+  "explanation": "A lefölözésnek kedvez a nagy érték, a magas vásárlóerő, a verseny hiánya és a magas váltási költség. A behatoló ár a nagy versenyű piacra belépéshez és mások távoltartásához kell (a túlzott forma a dömping). A másik kettő a termékmix árazásának technikája.",
+  "source": "3ZH jegyzet 4.4 · 4.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-012",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik feltétel támogatja a lefölöző árazást?",
+  "options": [
+   "a váltás költségei magasak (például hűségszerződés, bankváltás)",
+   "erős verseny a piacon",
+   "a vevők alacsony vásárlóereje",
+   "a termék értéke csekély a vevőknek",
+   "a cél a gyors, nagy piaci részesedés"
+  ],
+  "answer": "a váltás költségei magasak (például hűségszerződés, bankváltás)",
+  "explanation": "Lefölözésnél a magas ár akkor tartható, ha a termék nagy értéket képvisel, a vevők vásárlóereje magas, nincs verseny, és a váltás költsége (pénz és erőfeszítés) magas. A gyors részesedés a behatolás célja.",
+  "source": "3ZH jegyzet 4.4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-9-013",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "feleletvalasztos",
+  "question": "Egy új streamingszolgáltatás az első évben szinte jelképes előfizetési díjat kér, hogy gyorsan nagy előfizetői bázist építsen. Melyik árképzési stratégia ez?",
+  "options": [
+   "behatoló árképzés",
+   "lefölöző árazás",
+   "értéknövelt árképzés",
+   "haszonkulcselvű árazás",
+   "pszichológiai árképzés"
+  ],
+  "answer": "behatoló árképzés",
+  "explanation": "Alacsony ár egy új termékre, hogy nagy számú vevőt vonzzanak és nagy piaci részesedést érjenek el.",
+  "source": "3ZH jegyzet 4.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-014",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "igaz-hamis",
+  "question": "Lefölöző árazásnak kedvez, ha a termék használója és a számla kifizetője nem ugyanaz a személy, például vállalati utazásoknál vagy a gyerekeknek szánt termékeknél.",
+  "answer": true,
+  "explanation": "Ha más fizet, mint aki használja, az ár kevésbé érzékeny; ez a lefölözés egyik feltétele a diák szerint.",
+  "source": "3ZH jegyzet 4.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-015",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "igaz-hamis",
+  "question": "Ha a behatoló árat a versenytársak kiszorítására és a piacra lépés megakadályozására használják, dömpingárról (felfaló árazásról) beszélünk, amely tisztességtelen, és az országok szabályozni igyekeznek.",
+  "answer": true,
+  "explanation": "A behatolás egyik indoka mások belépésének megakadályozása is, de ennek túlzott formája a dömping vagy ragadozó árazás.",
+  "source": "3ZH jegyzet 4.4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-016",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "feleletvalasztos",
+  "question": "Egy kávégép-gyártó a készüléket olcsón adja, a hozzá való kapszulákon viszont magasabb árrést érvényesít. A termékmix árképzési technikái közül melyik ez?",
+  "options": [
+   "segédtermékek árazása",
+   "kiegészítők árazása",
+   "melléktermékek árazása",
+   "csomagárazás",
+   "termékcsalád-árazás"
+  ],
+  "answer": "segédtermékek árazása",
+  "explanation": "Amelyik terméknél segédtermék kell a használathoz, az alapterméket kedvezőbb áron adják, a segédterméken magasabb árréssel dolgoznak (nyomtató–patron típusú logika).",
+  "source": "3ZH jegyzet 4.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-017",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "feleletvalasztos",
+  "question": "Egy mobilszolgáltató rögzített havi alapdíjat és percenkénti használati díjat számol fel. Melyik árazási módszer ez?",
+  "options": [
+   "kétrészes árazás",
+   "csomagárazás (tiszta csomag)",
+   "melléktermékek árazása",
+   "termékcsalád-árazás",
+   "haszonkulcselvű árazás"
+  ],
+  "answer": "kétrészes árazás",
+  "explanation": "Szolgáltatóknál a kétrészes árazás a rögzített alapdíj és a változó használati díj kombinációja; a segédtermék-árazás egyik formája.",
+  "source": "3ZH jegyzet 4.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-018",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "feleletvalasztos",
+  "question": "Egy szoftvercég az irodai programjait csak együtt, egyetlen csomagban árusítja. Melyik technika ez?",
+  "options": [
+   "tiszta csomagárazás",
+   "vegyes csomagárazás",
+   "kiegészítők árazása",
+   "segédtermékek árazása",
+   "melléktermékek árazása"
+  ],
+  "answer": "tiszta csomagárazás",
+  "explanation": "Tiszta csomag: csak csomagban kapható. Vegyes csomag: egyesével és csomagban is, a csomag jellemzően olcsóbb.",
+  "source": "3ZH jegyzet 4.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-019",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "igaz-hamis",
+  "question": "A termékmix árazásánál az elv az, hogy az egyes termékek haszna külön-külön maximális legyen, nem a mix egészéé.",
+  "answer": false,
+  "explanation": "A termékmix árazásánál a termékmix együttes haszonmaximalizálása a cél, nem az egyes termékeké külön-külön.",
+  "source": "3ZH jegyzet 4.5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-020",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "parositas",
+  "question": "Párosítsd az áradaptációs technikát a példájával!",
+  "answer": [
+   [
+    "árengedmények és kedvezmények",
+    "a hamarabb fizető vevők alacsonyabb árat kapnak"
+   ],
+   [
+    "differenciált árazás",
+    "diák- és nyugdíjasjegy"
+   ],
+   [
+    "pszichológiai árképzés",
+    "1999 Ft a 2000 Ft helyett"
+   ],
+   [
+    "promóciós árképzés",
+    "ideiglenes leárazás a listaár alá, akár a költség alá is"
+   ],
+   [
+    "földrajzi árképzés",
+    "barter vagy kompenzációs ügylet külföldi vevővel"
+   ]
+  ],
+  "explanation": "Az áradaptáció az árak igazítása a változó vevői igényekhez és körülményekhez; tesztben a felismerés a lényeg: a kulcsszó mutatja a technikát.",
+  "source": "3ZH jegyzet 4.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-021",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "feleletvalasztos",
+  "question": "Egy áruház a készletkisöprés érdekében egy hétig a listaár alá viszi egy termék árát, néhány terméknél még a költség alá is. Melyik áradaptációs technika ez?",
+  "options": [
+   "promóciós árképzés",
+   "árengedmény a gyors fizetőknek",
+   "differenciált árazás",
+   "pszichológiai árképzés",
+   "földrajzi árképzés"
+  ],
+  "answer": "promóciós árképzés",
+  "explanation": "A promóciós árképzés a termékek ideiglenes leárazása a rövid távú értékesítés növelésére, akár a költség alatt is (például veszteségvezető árazás).",
+  "source": "3ZH jegyzet 4.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-022",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "feleletvalasztos",
+  "question": "Egy exportőr a megállapodás szerint a termékei árának egy részét készpénzben, a többit a vevő országában gyártott áruban kapja meg. Melyik áradaptációs technikához tartozik ez?",
+  "options": [
+   "földrajzi árképzés (kompenzációs ügylet)",
+   "árengedmények és kedvezmények",
+   "pszichológiai árképzés",
+   "promóciós árképzés",
+   "dinamikus árképzés"
+  ],
+  "answer": "földrajzi árképzés (kompenzációs ügylet)",
+  "explanation": "A földrajzi árképzés azt szabályozza, milyen áron adja a cég a termékeit a különböző régiókban és országokban; a kompenzációs ügylet, a barter, a visszavásárlás és az offset ide tartozik.",
+  "source": "3ZH jegyzet 4.6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "mk-9-023",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "igaz-hamis",
+  "question": "Az árdiszkrimináció lényege, hogy ugyanazt a terméket két vagy több eltérő áron adják, és az árkülönbség nem arányos a költségkülönbséggel.",
+  "answer": true,
+  "explanation": "A differenciált árazás ide kapcsolódó formája az árdiszkrimináció; fokai: első fok (egyénenként más ár), másodfok (mennyiség szerint), harmadfok (vevőcsoportok szerint).",
+  "source": "3ZH jegyzet 4.6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-9-024",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "igaz-hamis",
+  "question": "A kereslet árrugalmassága az ár százalékos változásának és a kereslet százalékos változásának hányadosa.",
+  "answer": false,
+  "explanation": "Fordítva: az árrugalmasság = a kereslet %-os változása / az ár %-os változása. Rugalmas kereslet: kis ármozgást nagy keresletváltozás követ.",
+  "source": "3ZH jegyzet 4.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-9-025",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Mutasd be a három alap-árstratégiát és a hozzájuk tartozó módszereket (név, lényeg, egy-egy saját példa).",
+  "answer": [
+   "Az ár a költség (alsó rezervációs ár) és az észlelt érték (felső rezervációs ár) között alakul ki; ezekhez jön a versenytársak árai és a vállalati célok.",
+   "Költség alapú: standard árrés a költségekre (haszonkulcselvű árazás) vagy a kívánt hozamhoz igazított ár (tervezett megtérülés); előny: ismert költség; hátrány: nem veszi figyelembe a keresletet és a konkurenseket; példa: asztalosműhely 30% árréssel.",
+   "Észlelt érték szerinti (fogyasztóorientált): értékelvű (EDLP; „magas-alacsony”: jó minőség viszonylag alacsony áron) és értéknövelt (hozzáadott szolgáltatás, magasabb ár); példa: diszkontlánc (EDLP), autószerviz kölcsönautóval (értéknövelt).",
+   "Verseny alapú: a versenytársak költségeit, árait, várható árreakcióit veszi figyelembe; példa: bútoráruházak egymás árait követve.",
+   "Folyamat: a költség alapúnál a termékből és költségből indulunk, az érték alapúnál a vevő igényeiből és az észlelt értékből.",
+   "Kapcsolódás: az érték alapú nem jelent szükségképpen magas árat."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): három stratégia 3 pont, módszerek 3 pont, példák 2 pont, folyamatkülönbség vagy kapcsolódás 2 pont.",
+  "source": "3ZH jegyzet 4.1 · 4.2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-9-026",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "kifejtos",
+  "points": 10,
+  "question": "Hasonlítsd össze az új termék árazásának két stratégiáját, a lefölözést és a behatolást: mi a lényegük, mikor célszerűek, és hozz egy-egy saját példát.",
+  "answer": [
+   "Lefölöző árazás: az ár magasról indul, és idővel fokozatosan csökken.",
+   "Mikor lefölöző: nagy értékű a termék, fizetőképesek a vevők, a használó és a számla kifizetője különbözik, a vevő nehezen vált (a váltás költsége pénz és fáradság is), versenytárs híján, sürgető vásárlási kedv mellett.",
+   "Behatoló árképzés: alacsony ár, hogy sok vevőt vonzzanak és gyorsan nagy piaci részesedést érjenek el.",
+   "Mikor behatoló: nagy versenyű piacra csak így lehet belépni; későbbi bevételek máshol (kiegészítők, kellékek); mások belépésének megakadályozása; veszély: dömping.",
+   "Példa (saját): lefölöző: új, egyedülálló technológiájú orvosi eszköz magas induló áron; behatoló: új online lakásbérlő-platform szinte ingyenes belépéssel.",
+   "Kapcsolódás: a PLC-ben a bevezetésnél költségalapú, a növekedésnél behatoló ár szerepel a 7.3 táblázat szerint."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): két stratégia lényege 2 pont, feltételek 4 pont, példa 2 pont, kapcsolódás 1 pont, szerkezet 1 pont.",
+  "source": "3ZH jegyzet 4.4 · 7.3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "mk-9-027",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "kifejtos",
+  "points": 8,
+  "question": "Ismertesd a termékmix árazásának öt technikáját, és mondd meg, mi a közös elv bennük. Mindegyikhez adj egy saját, egy-egy mondatos példát.",
+  "answer": [
+   "Közös elv: nem az egyes termékek külön-külön, hanem a termékmix együttes haszonmaximalizálása.",
+   "Termékcsalád-árazás: a termékcsaládokhoz árlépcsőket vezetnek be; példa: három kávéméret három ársávban.",
+   "Kiegészítők árazása: a fő termékhez külön rendelhető kiegészítők; döntés: mi az alapcsomag része, mi külön kapható; példa: autó felszereltségi csomagjai.",
+   "Segédtermékek árazása: az alapterméket olcsón, a segédterméket magasabb árréssel; kétrészes árazás a szolgáltatóknál; példa: kávégép és kapszula.",
+   "Melléktermékek árazása: a gyártáskor keletkező melléktermék értéke csökkenti vagy növeli a főtermék árát; példa: húsfeldolgozás mellékterméke.",
+   "Csomagárazás: tiszta csomag (csak együtt kapható) és vegyes csomag (külön és együtt is, a csomag olcsóbb); példa: telefon + előfizetés."
+  ],
+  "explanation": "Pontozás (saját becslés, nem hivatalos): közös elv 1 pont, öt technika 5 pont, példák 2 pont.",
+  "source": "3ZH jegyzet 4.5",
+  "official": false,
+  "difficulty": 3
+ }
+]

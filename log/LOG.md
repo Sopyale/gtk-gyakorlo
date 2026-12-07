@@ -3,6 +3,19 @@
 Newest first. Every shipped change gets an entry and a version (see [docs/RULES.md](../docs/RULES.md)).
 Each version is tagged `vX.Y.Z` in git and published as a GitHub release.
 
+## 2.4.2 – 2026-12-08
+
+Marketing 3. ZH (practice set for the ZH of 2026-12-09; the similarity check of the source file found no open hits, there is no original ZH item).
+
+- **Question bank:** 173 own questions in chapters 6–12 (ids `mk-6-…` to `mk-12-…`; the 3. ZH note's chapters 1–7, shifted by
+  five so they do not collide with chapters 1–5 of the 2. ZH, so `section` reads 6.x–12.x and `source` keeps the note's own
+  numbers): 63 igaz-hamis, 71 feleletvalasztos (5 options, as on the real ZH), 20 parositas, 19 kifejtos (points = the
+  estimated scoring guide's sum, 10 each); 57 glossary terms (sections shifted the same way). `mk-10-002` carries
+  `derivedKey: true` (its key generalises the note's 3 × 3 figure to m × n); the owner approved the upload.
+- **Exam:** the 3. ZH card is active (chapters 6–12, 2026-12-09); mock 20 min, 17 questions: igaz-hamis 8 (5 p, the "8–5 rule"),
+  feleletvalasztos 5, parositas 2, kifejtos 2. The point split of the real ZH is unknown, so the mock scoring is an estimate.
+- **Checks:** `check-data` now accepts 2–5 options in a multiple-choice question.
+
 ## 2.4.1 – 2026-12-06
 
 Közgazdaságtan 2. ZH (practice set for the ZH of 2026-12-07; the similarity check of the source file found 0 open hits).
