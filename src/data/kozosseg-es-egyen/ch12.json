@@ -1,0 +1,405 @@
+[
+ {
+  "id": "ke2-12-001",
+  "chapter": 12,
+  "section": "12.1",
+  "type": "feleletvalasztos",
+  "question": "Melyik mondás fejezi ki az asszertív hozzáállást?",
+  "options": [
+   "én is győzök, te is győzöl",
+   "én győzök, te veszítesz",
+   "te győzöl, én engedek",
+   "senki ne győzzön"
+  ],
+  "answer": "én is győzök, te is győzöl",
+  "explanation": "Az első agresszív, a második passzív hozzáállás kimenete.",
+  "source": "Jegyzet 12.1 · Gy4, dia 2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-12-002",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik stílusra jellemző, hogy igyekszik bosszút állni, de nyílt konfrontáció nélkül?",
+  "options": [
+   "passzív-agresszív",
+   "passzív",
+   "agresszív",
+   "asszertív"
+  ],
+  "answer": "passzív-agresszív",
+  "explanation": "Kiállna magáért, de hiányzik hozzá az erő.",
+  "source": "Jegyzet 12.2 · Gy4, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-003",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "question": "Kolléga kér túlórát, Réka halkan, lesütött szemmel rábólint, holott fontos programja lenne. Melyik stílus?",
+  "options": [
+   "passzív",
+   "asszertív",
+   "agresszív",
+   "passzív-agresszív"
+  ],
+  "answer": "passzív",
+  "explanation": "Kerüli az összeütközést, nem képviseli a saját igényét.",
+  "source": "Jegyzet 12.2 · Gy4, dia 5–6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-004",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "feleletvalasztos",
+  "question": "„Persze, megcsinálom. Úgyis mindig én csinálok mindent, nem?” – mondja gúnyosan, sóhajtva. Melyik stílus?",
+  "options": [
+   "passzív-agresszív",
+   "asszertív",
+   "passzív",
+   "megelőző én-üzenet"
+  ],
+  "answer": "passzív-agresszív",
+  "explanation": "Gúny és sóhaj, nyílt konfrontáció nélkül.",
+  "source": "Jegyzet 12.2 · Gy4, dia 5–10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-005",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "rovid-valasz",
+  "question": "Zsolt a csapatmegbeszélésen belevág mások szavába, másokat hibáztat, és hangosan parancsolgat. Melyik kommunikációs stílus ez?",
+  "answer": [
+   "agresszív",
+   "agresszivitás",
+   "agresszív stílus"
+  ],
+  "explanation": "Nem figyel másokra, bántó, könnyen eszkalál.",
+  "source": "Jegyzet 12.2 · Gy4, dia 5–6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-006",
+  "chapter": 12,
+  "section": "12.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM szerepel az asszertív jogok között (Alberti és Emmons)?",
+  "options": [
+   "jogod van ahhoz, hogy mások mindig egyetértsenek veled",
+   "jogod van nemet mondani bűntudat nélkül",
+   "jogod van megváltoztatni a véleményedet",
+   "jogod van azt mondani: nem tudom"
+  ],
+  "answer": "jogod van ahhoz, hogy mások mindig egyetértsenek veled",
+  "explanation": "A jogok a saját kifejezésünkre vonatkoznak, és másokat is megilletnek; egyetértést nem követelhetünk.",
+  "source": "Jegyzet 12.3 · Gy4, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-007",
+  "chapter": 12,
+  "section": "12.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM jellemző az asszertív nem verbális viselkedésre?",
+  "options": [
+   "hideg, fölényes hang és szúrós, le nem vett tekintet",
+   "határozott, meleg, nyugodt hang",
+   "egyenes, nyugodt testtartás",
+   "a mondottakat alátámasztó testbeszéd"
+  ],
+  "answer": "hideg, fölényes hang és szúrós, le nem vett tekintet",
+  "explanation": "Az asszertív szemkontaktus természetes, a hang meleg.",
+  "source": "Jegyzet 12.4 · Gy4, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-008",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "feleletvalasztos",
+  "question": "Ki nevéhez fűződik az a vesztes nélküli konfliktusmegoldó módszer, amelynek eszköze az én-üzenet?",
+  "options": [
+   "Thomas Gordon",
+   "Solomon Asch",
+   "Daryl Bem",
+   "Walter Lippmann"
+  ],
+  "answer": "Thomas Gordon",
+  "explanation": "Gordon-módszer.",
+  "source": "Jegyzet 12.5 · Gy4, dia 16",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-12-009",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik a helyes sorrend az én-üzenet alkotóelemeinél?",
+  "options": [
+   "a másik viselkedése → az érzésem → a hatás → amit szeretnék",
+   "amit szeretnék → a másik minősítése → az érzésem → fenyegetés",
+   "az érzésem → a másik szándéka → tanács → dicséret",
+   "a másik minősítése → a hatás → utasítás → az érzésem"
+  ],
+  "answer": "a másik viselkedése → az érzésem → a hatás → amit szeretnék",
+  "explanation": "Mikor te… – én érzem… – a hatások… – inkább szeretném…",
+  "source": "Jegyzet 12.5 · Gy4, dia 20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-010",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "feleletvalasztos",
+  "question": "Az én-üzenet melyik része hagyható el, ha egyértelmű?",
+  "options": [
+   "az, hogy mit szeretnénk a másiktól",
+   "a konkrét viselkedés megnevezése",
+   "a saját érzés kimondása",
+   "a viselkedés hatása"
+  ],
+  "answer": "az, hogy mit szeretnénk a másiktól",
+  "explanation": "A negyedik elem elhagyható.",
+  "source": "Jegyzet 12.5 · Gy4, dia 20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-011",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik mondat teljes, szabályos én-üzenet?",
+  "options": [
+   "Amikor a megbeszélés tíz perccel a kezdés után indul, mert rád várunk, feszült leszek, mert nem érünk a napirend végére.",
+   "Úgy érzem, te sosem vagy képes időben érkezni.",
+   "Ha még egyszer elkésel, szólok a vezetőnek.",
+   "Igazán megtanulhatnád végre, hogyan kell órát nézni."
+  ],
+  "answer": "Amikor a megbeszélés tíz perccel a kezdés után indul, mert rád várunk, feszült leszek, mert nem érünk a napirend végére.",
+  "explanation": "Konkrét viselkedés, saját érzés, kézzelfogható hatás; a többi minősítés, fenyegetés, kioktatás.",
+  "source": "Jegyzet 12.5 · Gy4, dia 20–24",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-12-012",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 69. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az én-üzenet kevésbé vált ki védekezést, mint a te-üzenet.",
+   "Az én-üzenet nem a másik embert minősíti, hanem a saját érzésünkről és a viselkedés hatásáról tájékoztat."
+  ],
+  "answer": "A",
+  "explanation": "Mivel nem támadás, a másik nyitottabb az igényre.",
+  "source": "Jegyzet 12.5 · Gy4, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-013",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "feleletvalasztos",
+  "question": "„Úgy érzem, hogy te egyszerűen lusta vagy.” Mi ez a mondat?",
+  "options": [
+   "rejtett te-üzenet",
+   "megelőző én-üzenet",
+   "elismerő én-üzenet",
+   "asszertív jog"
+  ],
+  "answer": "rejtett te-üzenet",
+  "explanation": "Az „úgy érzem” után minősítés jön, nem érzés.",
+  "source": "Jegyzet 12.6 · Gy4, dia 28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-014",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM te-üzenet a diasor felosztása szerint?",
+  "options": [
+   "„Nagyon fáradt vagyok, és nehezen tudok most figyelni.”",
+   "„Ügyes vagy, neked ez biztosan menni fog.”",
+   "„Azt tanácsolom, kezdd a legkönnyebbel.”",
+   "„Ugyan, nem olyan nagy ügy ez.”"
+  ],
+  "answer": "„Nagyon fáradt vagyok, és nehezen tudok most figyelni.”",
+  "explanation": "A dicséret, a tanácsadás és a bagatellizálás is te-üzenet; a helyes mondat a saját állapotról szól.",
+  "source": "Jegyzet 12.6 · Gy4, dia 30",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-12-015",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "feleletvalasztos",
+  "question": "Az én-üzenet miért „felelősség-üzenet”?",
+  "options": [
+   "a küldő vállalja a saját érzését, a fogadóra hagyja, hogy változtat-e",
+   "a küldő minden felelősséget a fogadóra hárít",
+   "a fogadó felel a küldő érzéseiért",
+   "egyik félnek sincs benne felelőssége"
+  ],
+  "answer": "a küldő vállalja a saját érzését, a fogadóra hagyja, hogy változtat-e",
+  "explanation": "A küldő a saját állapotáért, a fogadó a saját viselkedéséért felel.",
+  "source": "Jegyzet 12.6 · Gy4, dia 29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-016",
+  "chapter": 12,
+  "section": "12.7",
+  "type": "feleletvalasztos",
+  "question": "„Előre szólok: pénteken négykor el kell mennem, kérlek, addig zárjuk le a közös részt.” Melyik én-üzenet típus?",
+  "options": [
+   "megelőző",
+   "elutasító",
+   "elismerő",
+   "konfrontáló"
+  ],
+  "answer": "megelőző",
+  "explanation": "Egy igényünk teljesítéséhez előre kérjük a másik segítségét.",
+  "source": "Jegyzet 12.7 · Gy4, dia 31–33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-017",
+  "chapter": 12,
+  "section": "12.7",
+  "type": "feleletvalasztos",
+  "question": "„Nem vállalom a hétvégi ügyeletet, mert már elígérkeztem a családomnak.” Melyik én-üzenet típus?",
+  "options": [
+   "elutasító",
+   "megelőző",
+   "elismerő",
+   "önfeltáró"
+  ],
+  "answer": "elutasító",
+  "explanation": "Nemet mondunk egy követelésre, és megmondjuk, miért.",
+  "source": "Jegyzet 12.7 · Gy4, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-018",
+  "chapter": 12,
+  "section": "12.7",
+  "type": "rovid-valasz",
+  "question": "„Nagyon örültem, hogy segítettél a prezentációban, megnyugtatott.” Milyen típusú én-üzenet ez?",
+  "answer": [
+   "elismerő",
+   "elismerő én-üzenet"
+  ],
+  "explanation": "Pozitív visszajelzés a saját érzésünkről.",
+  "source": "Jegyzet 12.7 · Gy4, dia 31",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-019",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "rovid-valasz",
+  "question": "Mi a neve annak a megfogalmazásnak, amellyel a másik viselkedése kiváltotta saját érzésünket mondjuk ki, minősítés nélkül?",
+  "answer": [
+   "én-üzenet",
+   "énüzenet",
+   "én üzenet"
+  ],
+  "explanation": "Ez az én-üzenet.",
+  "source": "Jegyzet 12.5 · Gy4, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-12-020",
+  "chapter": 12,
+  "section": "12.2",
+  "type": "kifejtos",
+  "question": "Hasonlítsd össze a passzív, az agresszív, a passzív-agresszív és az asszertív viselkedést, mindegyikhez adj példamondatot!",
+  "points": 20,
+  "answer": [
+   "Passzív: kerüli az ütközést, nem képviseli a jogait",
+   "Agresszív: nem figyel másokra, hibáztat, bántó",
+   "Passzív-agresszív: bosszú nyílt konfrontáció nélkül, gúny",
+   "Asszertív: én-üzenet, tény és vélemény szétválasztása, bizalmat kelt",
+   "Mindegyikhez egy példamondat"
+  ],
+  "explanation": "Négy stílus, lényeg és példa.",
+  "source": "Jegyzet 12.2 · Gy4, dia 5–10",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-12-021",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "kifejtos",
+  "question": "Mi az én-üzenet? Írd le a részeit, írj egy saját példát, és magyarázd meg, miért hatékonyabb a te-üzenetnél!",
+  "points": 20,
+  "answer": [
+   "Az átélt érzés szóbeli megfogalmazása, amelyet a másik viselkedése váltott ki",
+   "Részei: konkrét viselkedés, érzés, hatás, (kívánság)",
+   "Saját példa mind a három kötelező elemmel",
+   "Nem minősít, ezért kevesebb védekezést és ellentámadást vált ki",
+   "Nem rontja a kapcsolatot, növeli a változási hajlandóságot"
+  ],
+  "explanation": "Meghatározás, felépítés, példa, indok.",
+  "source": "Jegyzet 12.5 · Gy4, dia 18–29",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-12-022",
+  "chapter": 12,
+  "section": "12.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 70. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A Gordon-módszer a vesztes nélküli konfliktusmegoldásra törekszik.",
+   "Az én-üzenet negyedik eleme elhagyható, ha egyértelmű."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de az elhagyhatóság nem indokolja a vesztes nélküli célt.",
+  "source": "Jegyzet 12.5 · Gy4, dia 16 és 20",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-12-023",
+  "chapter": 12,
+  "section": "12.6",
+  "type": "relacio",
+  "question": "Relációanalízis, 71. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A dicséret a diasor szerint én-üzenet.",
+   "A rejtett te-üzenet nem vált ki védekezést, mert „úgy érzem”-mel kezdődik."
+  ],
+  "answer": "E",
+  "explanation": "A dicséret a te-üzenetek közt szerepel; a rejtett te-üzenet is védekezést vált ki.",
+  "source": "Jegyzet 12.6 · Gy4, dia 28–30",
+  "official": false,
+  "difficulty": 3
+ }
+]

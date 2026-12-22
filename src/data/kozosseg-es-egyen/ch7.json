@@ -1,0 +1,1206 @@
+[
+ {
+  "id": "ke-7-001",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "kifejtos",
+  "question": "Mi az attribúció, és milyen tipikus torzításai vannak? Mondj mindegyikre példát!",
+  "points": 20,
+  "answer": [
+   "A viselkedés okaira való következtetés: személy vagy helyzet",
+   "Alapvető attribúciós hiba",
+   "Önkiszolgáló torzítás",
+   "Következmények súlyosságának hatása vagy önattribúció",
+   "Saját példák"
+  ],
+  "explanation": "Fogalom, legalább két torzítás, példák.",
+  "source": "Jegyzet 6. fejezet · Ea4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-002",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Kik jók a hazugságészlelésben a dia szerint?",
+  "options": [
+   "a titkosszolgálat emberei",
+   "a rendőrnyomozók",
+   "a vámhivatali emberek",
+   "a CIA ügynökei"
+  ],
+  "answer": "a titkosszolgálat emberei",
+  "explanation": "A titkosszolgálat emberei jók a hazugságészlelésben (szemben a rendőrnyomozókkal, vámhivatali emberekkel és a CIA ügynökeivel).",
+  "source": "Jegyzet 6.1 · 4. EA, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-003",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Mit tett Rosenhan (1973)?",
+  "options": [
+   "problémamentes embereket utalt be 12 pszichiátriai intézetbe, akik azt állították, hangokat hallanak",
+   "fényképekről ítéltetett meg embereket",
+   "Castróról szóló esszéket olvastatott",
+   "kvízjátékot szervezett a Stanfordon"
+  ],
+  "answer": "problémamentes embereket utalt be 12 pszichiátriai intézetbe, akik azt állították, hangokat hallanak",
+  "explanation": "Átlagosan két hetet töltöttek bent, és nem leplezték le őket – de néhány páciens gyanította.",
+  "source": "Jegyzet 6.1 · 4. EA, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-004",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a fizikai szépséghez kötődő pozitív elvárás vagy hatás a dia szerint?",
+  "options": [
+   "a vonzóbb vádlottakat szigorúbban ítélik meg",
+   "idegenek inkább segítenek vonzó külsejű személynek",
+   "a tanárok a vonzóbb gyermeket ítélik intelligensebbnek",
+   "a vonzóbb embereket inkább alkalmazzák"
+  ],
+  "answer": "a vonzóbb vádlottakat szigorúbban ítélik meg",
+  "explanation": "A dia szerint a vonzóbb vádlottak alacsonyabb óvadék ellenében kerülnek szabadlábra.",
+  "source": "Jegyzet 6.1 · 4. EA, dia 6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-005",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "question": "Egy elegáns öltönyös férfi babakocsit tol egy üzleti ebéden az igazgatókkal. Mi a kiugró tulajdonság?",
+  "options": [
+   "a gyerek a babakocsiban",
+   "az elegáns öltöny",
+   "a férfi életkora",
+   "az étterem"
+  ],
+  "answer": "a gyerek a babakocsiban",
+  "explanation": "Üzleti környezetben a gyerek a kiugró → „szerető édesapa” vagy „nem tudta, kire bízni”. A bölcsődei pikniken az öltöny a kiugró → „merev, konzervatív”.",
+  "source": "Jegyzet 6.2 · 4. EA, dia 7–8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-006",
+  "chapter": 7,
+  "section": "7.2",
+  "type": "feleletvalasztos",
+  "question": "Ugyanez a férfi egy bölcsődei szülői pikniken tolja a babakocsit. Mi lesz a kiugró, és milyen következtetést vonunk le?",
+  "options": [
+   "az elegáns öltöny → „kissé merev és konzervatív”, rideg tőzsdecápa",
+   "a gyerek → szerető édesapa",
+   "a babakocsi → gondos apuka",
+   "semmi, mert nincs kiugró információ"
+  ],
+  "answer": "az elegáns öltöny → „kissé merev és konzervatív”, rideg tőzsdecápa",
+  "explanation": "Mindkét helyzetben markáns véleményünk lesz – attól függ, mi a kiugró az adott helyzetben.",
+  "source": "Jegyzet 6.2 · 4. EA, dia 8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-007",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "question": "Mi a séma?",
+  "options": [
+   "emberek, tárgyak, helyzetek osztályainak mentális reprezentációja",
+   "a viselkedés okaira való következtetés",
+   "két esemény együttjárásának túlbecslése",
+   "a kísérlet utáni tájékoztatás"
+  ],
+  "answer": "emberek, tárgyak, helyzetek osztályainak mentális reprezentációja",
+  "explanation": "Séma: az észlelés és gondolkodás eredményei; segítségükkel egyszerűsíthetjük és rendszerezhetjük a nagy mennyiségű információt.",
+  "source": "Jegyzet 6.3 · 4. EA, dia 9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-008",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "question": "Mi az énséma?",
+  "options": [
+   "énfogalmaink együttese",
+   "a mások által rólunk alkotott vélemény",
+   "az ideális én",
+   "a lehetséges selfek"
+  ],
+  "answer": "énfogalmaink együttese",
+  "explanation": "„Magunkról is: énfogalmaink együttese = énsémánk.” (Pl. álláshirdetésnél a hirdetés sémáját az énsémánkkal vetjük össze.)",
+  "source": "Jegyzet 6.3 · 4. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-009",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "question": "Kinek a kísérlete nyomán készült a „Jóska”-kísérlet?",
+  "options": [
+   "Luchins (1957)",
+   "Asch (1951)",
+   "Chapman (1967)",
+   "Walster (1966)"
+  ],
+  "answer": "Luchins (1957)",
+  "explanation": "Elsőbbségi hatás – a „Jóska”-kísérlet (Luchins, 1957 nyomán).",
+  "source": "Jegyzet 6.4 · 4. EA, dia 12–13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-010",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "question": "Mi az elsőbbségi hatás?",
+  "options": [
+   "általában az elsőként szerzett információ gyakorolja a legnagyobb hatást az összbenyomásra",
+   "az utolsóként szerzett információ hat a legjobban",
+   "a csoportban mindenki vonzóbbnak tűnik",
+   "egy tulajdonság kihat a többire"
+  ],
+  "answer": "általában az elsőként szerzett információ gyakorolja a legnagyobb hatást az összbenyomásra",
+  "explanation": "Az agy a legelőször megragadhatónak tűnő sémát tekinti kiindulási alapnak – ez a legegyszerűbb stratégia.",
+  "source": "Jegyzet 6.4 · 4. EA, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-011",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "feleletvalasztos",
+  "question": "A diák 30 feladatból mindig pontosan 15-öt oldott meg. Hány helyes megoldást becsültek átlagosan azok, akik a sikereket a sorozat ELEJÉN látták?",
+  "options": [
+   "21-et",
+   "13-at",
+   "15-öt",
+   "30-at"
+  ],
+  "answer": "21-et",
+  "explanation": "Elején látott sikerek → átlagosan 21; végén → 13 (valójában 15); a sikereit az elején mutatót tehetségesebbnek is ítélték.",
+  "source": "Jegyzet 6.4 · 4. EA, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-012",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "feleletvalasztos",
+  "question": "Minek a következménye mindenekelőtt az elsőbbségi hatás a dia szerint?",
+  "options": [
+   "a sémás feldolgozásnak",
+   "a társas facilitációnak",
+   "a véletlen besorolásnak",
+   "az RTM kiszorításos felejtésének"
+  ],
+  "answer": "a sémás feldolgozásnak",
+  "explanation": "Első benyomáskor a legjobban illő sémát keressük, előzetes döntést hozunk, és utána minden további információt ebbe olvasztunk.",
+  "source": "Jegyzet 6.3, 6.4 · 4. EA, dia 15–16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-013",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "feleletvalasztos",
+  "question": "Kik vizsgálták a szurkoló-hatást (2013)?",
+  "options": [
+   "Walker és Vul",
+   "Jones és Harris",
+   "Snyder, Tanke és Berscheid",
+   "Ross, Amabile és Steinmetz"
+  ],
+  "answer": "Walker és Vul",
+  "explanation": "Walker és Vul (2013): ugyanazokat az arcokat csoportképen jobbra értékelték, mint külön fotón (4 és 16 fős csoportokkal is).",
+  "source": "Jegyzet 6.5 · 4. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-014",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "feleletvalasztos",
+  "question": "Mi az attribúció?",
+  "options": [
+   "a viselkedés okaira való következtetés",
+   "a viselkedés megfigyelése",
+   "a csoportnormához való igazodás",
+   "a kísérlet változóinak azonosítása"
+  ],
+  "answer": "a viselkedés okaira való következtetés",
+  "explanation": "Látunk egy viselkedést, és eldöntjük, melyik lehetséges oknak tulajdonítható. Mindannyian intuitív, naiv pszichológusok vagyunk.",
+  "source": "Jegyzet 6.6 · 4. EA, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-015",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "feleletvalasztos",
+  "question": "Milyen két igény hajtja az attribúciót a dia szerint?",
+  "options": [
+   "a világ koherens látása és megértése, illetve a környezet feletti kontroll",
+   "az önértékelés növelése és a konformitás",
+   "a jutalom elérése és a büntetés elkerülése",
+   "az ellenőrzés és a kapcsolattartás"
+  ],
+  "answer": "a világ koherens látása és megértése, illetve a környezet feletti kontroll",
+  "explanation": "Mások viselkedése okának ismerete → előrejelzés → a két igény kielégítése.",
+  "source": "Jegyzet 6.6 · 4. EA, dia 20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-016",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – mikor NEM jellemző különösen, hogy attribúciót végzünk a dia szerint?",
+  "options": [
+   "ha az események a szokásos, elvárható módon zajlanak",
+   "ha a cselekvés váratlan, szokatlan",
+   "ha a cél nem teljesül",
+   "ha negatív, kellemetlen következményekkel jár"
+  ],
+  "answer": "ha az események a szokásos, elvárható módon zajlanak",
+  "explanation": "Az események szokásos, elvárható lefolyása többnyire nem igényel külön magyarázatot.",
+  "source": "Jegyzet 6.6 · 4. EA, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-017",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik diszpozícionális attribúció?",
+  "options": [
+   "„Őrült sofőr!”",
+   "„Talán rosszul van a sofőr.”",
+   "„Biztos sürgős dolga van.”",
+   "„Csúszik az út.”"
+  ],
+  "answer": "„Őrült sofőr!”",
+  "explanation": "Diszpozícionális = belső ok (személyiségjegy). A többi szituációs (külső) magyarázat.",
+  "source": "Jegyzet 6.6 · 4. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-018",
+  "chapter": 7,
+  "section": "7.7",
+  "type": "feleletvalasztos",
+  "question": "Mi az alapvető attribúciós hiba?",
+  "options": [
+   "alábecsüljük a viselkedés szituációs okait, és személyiségjegyekre következtetünk",
+   "a sikereinket belső, a kudarcainkat külső okokra vezetjük vissza",
+   "a súlyos következményű cselekvéseknél nagyobbnak látjuk a felelősséget",
+   "két ritka esemény együttjárását túlbecsüljük"
+  ],
+  "answer": "alábecsüljük a viselkedés szituációs okait, és személyiségjegyekre következtetünk",
+  "explanation": "Általános oki sémánk túl nagy hangsúlyt helyez a személyre és túl kicsit a helyzetre.",
+  "source": "Jegyzet 6.7 · 4. EA, dia 23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-019",
+  "chapter": 7,
+  "section": "7.7",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott Jones és Harris (1967) kísérlete?",
+  "options": [
+   "az alanyok akkor is pozitívabb Castro-attitűdöt tulajdonítottak a pozitív esszék íróinak, ha pénzfeldobás döntötte el, ki milyen esszét ír",
+   "a csoportképen vonzóbbnak tűnnek az arcok",
+   "a kérdezők tudását túlbecsülik",
+   "az első információ hat legjobban"
+  ],
+  "answer": "az alanyok akkor is pozitívabb Castro-attitűdöt tulajdonítottak a pozitív esszék íróinak, ha pénzfeldobás döntötte el, ki milyen esszét ír",
+  "explanation": "Az alapvető attribúciós hiba klasszikus kísérlete: a szituáció elég lett volna magyarázatnak.",
+  "source": "Jegyzet 6.7 · 4. EA, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-020",
+  "chapter": 7,
+  "section": "7.7",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott Ross, Amabile és Steinmetz (1977) kvízjáték-kísérlete?",
+  "options": [
+   "a játékosok és a megfigyelők következetesen magasabbra értékelték a kérdezők tudását",
+   "a kérdezők a saját tudásukat túlértékelték",
+   "a játékosok a saját tudásukat túlértékelték",
+   "a megfigyelők pontosan ítéltek"
+  ],
+  "answer": "a játékosok és a megfigyelők következetesen magasabbra értékelték a kérdezők tudását",
+  "explanation": "A kérdező a saját tudása alapján talált ki kérdéseket (szituációs előny), mégis okosabbnak látták – túl nagy hangsúly a diszpozícionális tényezőkön. A kérdezők a saját tudásukat nem értékelték magasabbra.",
+  "source": "Jegyzet 6.7 · 4. EA, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-021",
+  "chapter": 7,
+  "section": "7.8",
+  "type": "feleletvalasztos",
+  "question": "Mi az önattribúció?",
+  "options": [
+   "saját gondolatainkról, viselkedésünkről alkotott ítéleteinket hasonló folyamatok (és hibák) jellemzik, mint mások megítélését",
+   "a sikereink belső okra vezetése",
+   "az énsémánk és egy álláshirdetés összevetése",
+   "a másoktól kapott visszajelzés"
+  ],
+  "answer": "saját gondolatainkról, viselkedésünkről alkotott ítéleteinket hasonló folyamatok (és hibák) jellemzik, mint mások megítélését",
+  "explanation": "Külső szemlélőként, adott jelekből kiindulva attribuálunk magunknak viselkedéskiváltó okokat (pl. szívhang-visszajelzés, körömrágás).",
+  "source": "Jegyzet 6.8 · 4. EA, dia 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-022",
+  "chapter": 7,
+  "section": "7.8",
+  "type": "feleletvalasztos",
+  "question": "Mi az önkiszolgáló torzítás?",
+  "options": [
+   "sikereinket belső, diszpozícionális okokra vezetjük vissza, kudarcainkért külső tényezőket hibáztatunk",
+   "mások viselkedésénél alábecsüljük a szituációs okokat",
+   "a csoportban vonzóbbnak látjuk magunkat",
+   "átlag felettinek gondoljuk magunkat"
+  ],
+  "answer": "sikereinket belső, diszpozícionális okokra vezetjük vissza, kudarcainkért külső tényezőket hibáztatunk",
+  "explanation": "Példa: ha felvesznek, a nagyszerű önéletrajzunknak tudjuk be; ha nem, azt gondoljuk, nem tetszettünk az interjúztatónak.",
+  "source": "Jegyzet 6.8 · 4. EA, dia 27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-023",
+  "chapter": 7,
+  "section": "7.8",
+  "type": "feleletvalasztos",
+  "question": "Mit mond ki Walster (1966) a következmények súlyosságának hatásáról?",
+  "options": [
+   "a cselekvő felelőssége nagyobbnak tűnik súlyos következményű cselekvéseknél, mint triviálisaknál",
+   "a súlyos következményeket mindig a szituációnak tulajdonítjuk",
+   "a triviális cselekvéseknél nagyobb a felelősség",
+   "a következmények nem befolyásolják a felelősség megítélését"
+  ],
+  "answer": "a cselekvő felelőssége nagyobbnak tűnik súlyos következményű cselekvéseknél, mint triviálisaknál",
+  "explanation": "A következmények súlyosságának hatása (Walster, 1966).",
+  "source": "Jegyzet 6.8 · 4. EA, dia 28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-024",
+  "chapter": 7,
+  "section": "7.9",
+  "type": "feleletvalasztos",
+  "question": "Mik az implikált személyiségelméletek?",
+  "options": [
+   "azok a speciális minták és torzítások, amelyeket korlátozott információ alapján egy ismeretlen személyről alkotott első benyomásnál használunk",
+   "a pszichológusok tudományos személyiségelméletei",
+   "a projektív tesztek",
+   "a selfdiszkrepancia típusai"
+  ],
+  "answer": "azok a speciális minták és torzítások, amelyeket korlátozott információ alapján egy ismeretlen személyről alkotott első benyomásnál használunk",
+  "explanation": "Sztereotípiáink – személyek csoportjairól alkotott sémáink – valójában az együttjárások elméletei.",
+  "source": "Jegyzet 6.9 · 4. EA, dia 29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-025",
+  "chapter": 7,
+  "section": "7.11",
+  "type": "feleletvalasztos",
+  "question": "A 2 × 2-es tábla (kitalált) adatai: homoszexuálisok közt 10 feminin mozgású a 100-ból, heteroszexuálisok közt 100 az 1000-ből. Mi a helyes következtetés?",
+  "options": [
+   "nincs korreláció, mert mindkét csoportban 10% az arány",
+   "erős pozitív korreláció van, mert A = 10",
+   "erős korreláció van, mert B = 100",
+   "nem lehet megmondani, mert a D rovat nagy"
+  ],
+  "answer": "nincs korreláció, mert mindkét csoportban 10% az arány",
+  "explanation": "A helyes módszer a két arány összevetése (10/100 = 10% vs. 100/1000 = 10%) – a tábla összes rovatát figyelembe kell venni.",
+  "source": "Jegyzet 6.11 · 4. EA, dia 33–35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-026",
+  "chapter": 7,
+  "section": "7.11",
+  "type": "feleletvalasztos",
+  "question": "Melyik rovatra figyelünk szinte kizárólag, és ezzel erősítjük a hamis sztereotípiát?",
+  "options": [
+   "az „A” rovatra (feminin mozgású homoszexuálisok)",
+   "a „D” rovatra",
+   "a „C” rovatra",
+   "a „B” rovatra"
+  ],
+  "answer": "az „A” rovatra (feminin mozgású homoszexuálisok)",
+  "explanation": "A hamis sztereotípiák gyakran azért élnek, mert csak az „A” rovatra figyelünk.",
+  "source": "Jegyzet 6.11 · 4. EA, dia 36",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-027",
+  "chapter": 7,
+  "section": "7.11",
+  "type": "feleletvalasztos",
+  "question": "Melyik rovat tartalmazza a „nem-eseményeket”, és egyben a legtöbb esetet?",
+  "options": [
+   "a „D” rovat (sem nem homoszexuális, sem nem feminin mozgású férfiak)",
+   "az „A” rovat",
+   "a „B” rovat",
+   "a „C” rovat"
+  ],
+  "answer": "a „D” rovat (sem nem homoszexuális, sem nem feminin mozgású férfiak)",
+  "explanation": "A nem-események hatalma: a meg sem történt eseménynél nincs kevésbé élénk, pedig a D rovat tartalmazza a legtöbb esetet (900).",
+  "source": "Jegyzet 6.11 · 4. EA, dia 35, 37",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-028",
+  "chapter": 7,
+  "section": "7.11",
+  "type": "feleletvalasztos",
+  "question": "Melyik rovatot szinte sosem tudjuk megbecsülni a dia szerint?",
+  "options": [
+   "a „C” rovatot (feminin mozgást nem mutató homoszexuálisok)",
+   "az „A” rovatot",
+   "a „D” rovatot",
+   "egyiket sem"
+  ],
+  "answer": "a „C” rovatot (feminin mozgást nem mutató homoszexuálisok)",
+  "explanation": "A C-be tartozókat ránézésre automatikusan D-nek gondoljuk, tovább erősítve a hamis sztereotípiát.",
+  "source": "Jegyzet 6.11 · 4. EA, dia 36–37",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-029",
+  "chapter": 7,
+  "section": "7.12",
+  "type": "feleletvalasztos",
+  "question": "Mi az illuzórikus korreláció?",
+  "options": [
+   "az észlelők két esemény, jelenség, tulajdonság között korrelációt feltételeznek akkor is, ha valójában nincs, illetve az észleltnél kisebb mértékű",
+   "tökéletes negatív korreláció",
+   "egy harmadik tényező által okozott valódi korreláció",
+   "a korrelációs együttható 0 értéke"
+  ],
+  "answer": "az észlelők két esemény, jelenség, tulajdonság között korrelációt feltételeznek akkor is, ha valójában nincs, illetve az észleltnél kisebb mértékű",
+  "explanation": "Illuzórikus korreláció (dia 38); kísérlete: Chapman (1967).",
+  "source": "Jegyzet 6.12 · 4. EA, dia 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-030",
+  "chapter": 7,
+  "section": "7.12",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott Chapman (1967) szópáros kísérlete?",
+  "options": [
+   "túlbecsülték a valós asszociációt mozgató (tigris–oroszlán) és a feltűnő (cseresznyevirág–füzet) párok gyakoriságát, pedig minden pár kétszer hangzott el",
+   "pontosan becsülték a gyakoriságot",
+   "az első párokra emlékeztek a legjobban",
+   "a hosszú szavakat kevésbé vették észre"
+  ],
+  "answer": "túlbecsülték a valós asszociációt mozgató (tigris–oroszlán) és a feltűnő (cseresznyevirág–füzet) párok gyakoriságát, pedig minden pár kétszer hangzott el",
+  "explanation": "Az illuzórikus korreláció kísérleti bizonyítéka.",
+  "source": "Jegyzet 6.12 · 4. EA, dia 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-031",
+  "chapter": 7,
+  "section": "7.13",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott az „asztalfő”-kísérlet (asztal fölé hajló emberek képe)?",
+  "options": [
+   "ha férfi ül az asztalfőn, őt választják a csoport szellemi vezérének; ha nő, akkor valaki mást (esetleg senkit)",
+   "az asztalfőn ülőt sosem választják vezetőnek",
+   "a nőt gyakrabban választják vezetőnek",
+   "a vezető kiválasztása véletlenszerű"
+  ],
+  "answer": "ha férfi ül az asztalfőn, őt választják a csoport szellemi vezérének; ha nő, akkor valaki mást (esetleg senkit)",
+  "explanation": "Nemi sztereotípiák (szerzőt a dia nem ad meg).",
+  "source": "Jegyzet 6.13 · 4. EA, dia 39",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-032",
+  "chapter": 7,
+  "section": "7.13",
+  "type": "feleletvalasztos",
+  "question": "Mi a gond a sztereotípiákkal a dia szerint?",
+  "options": [
+   "nem személyesen rólunk szólnak, hanem egy – tőlünk általában független – absztrakt skatulyáról",
+   "az, hogy mindig negatívak",
+   "az, hogy csak a nőkre vonatkoznak",
+   "az, hogy mindig pontosak"
+  ],
+  "answer": "nem személyesen rólunk szólnak, hanem egy – tőlünk általában független – absztrakt skatulyáról",
+  "explanation": "„Nem az a gond, hogy feltétlenül negatívak…”; a férfiakról alkotott sztereotípiák is legalább ennyire veszélyesek és rombolók.",
+  "source": "Jegyzet 6.13 · 4. EA, dia 39",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-033",
+  "chapter": 7,
+  "section": "7.14",
+  "type": "feleletvalasztos",
+  "question": "Mi az önbeteljesítő jóslat körének helyes sorrendje?",
+  "options": [
+   "elvárás a célszeméllyel kapcsolatban → sémához igazodó viselkedés felé → a célszemély megfelelő viselkedéssel válaszol → az elvárások megerősödnek",
+   "viselkedés → elvárás → megerősödés → válasz",
+   "a célszemély viselkedése → elvárás → sémához igazodó viselkedés → megerősödés",
+   "elvárás → megerősödés → viselkedés → válasz"
+  ],
+  "answer": "elvárás a célszeméllyel kapcsolatban → sémához igazodó viselkedés felé → a célszemély megfelelő viselkedéssel válaszol → az elvárások megerősödnek",
+  "explanation": "Példa: „kedves és barátságos ember” → mosolygás, közvetlenség → mosolyog, udvarias → „még inkább ezt várom legközelebb”.",
+  "source": "Jegyzet 6.14 · 4. EA, dia 40–41",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-034",
+  "chapter": 7,
+  "section": "7.14",
+  "type": "feleletvalasztos",
+  "question": "Snyder, Tanke és Berscheid (1977) kísérletében mit tapasztaltak a külső megfigyelők, akik csak a lányokat hallották?",
+  "options": [
+   "nyíltabbnak, kedvesebbnek, szociábilisabbnak értékelték azokat a lányokat, akiket a fiúk vonzónak hittek",
+   "semmilyen különbséget nem hallottak",
+   "a „kevésbé szép” lányokat ítélték kedvesebbnek",
+   "a fiúkat ítélték szociábilisabbnak"
+  ],
+  "answer": "nyíltabbnak, kedvesebbnek, szociábilisabbnak értékelték azokat a lányokat, akiket a fiúk vonzónak hittek",
+  "explanation": "A fotókat véletlenszerűen rendelték a mappákhoz – a fiúk elvárása hívta elő a lányok viselkedését (önbeteljesítő jóslat).",
+  "source": "Jegyzet 6.14 · 4. EA, dia 42",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-035",
+  "chapter": 7,
+  "section": "7.14",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott az önbeteljesítő állásinterjú-kísérlet?",
+  "options": [
+   "az előítéletes interjúztatók olyan módon lépnek interakcióba, amely kiváltja a sztereotipikus viselkedést, és így fenntartja az előítéletet",
+   "az interjúztatók mindenkivel egyformán viselkednek",
+   "a videót néző megfigyelők nem láttak különbséget",
+   "a kevésbé barátságosan interjúztatottak jobban teljesítettek"
+  ],
+  "answer": "az előítéletes interjúztatók olyan módon lépnek interakcióba, amely kiváltja a sztereotipikus viselkedést, és így fenntartja az előítéletet",
+  "explanation": "A lemásolt „hidegebb” interjústílus fehér pályázóknál is rontotta a teljesítményt.",
+  "source": "Jegyzet 6.14 · 4. EA, dia 43",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-036",
+  "chapter": 7,
+  "section": "7.14",
+  "type": "feleletvalasztos",
+  "question": "Mi a pygmalion hatás?",
+  "options": [
+   "a tanárnak a diákkal szembeni elvárásai a tanulókból az elvárásoknak megfelelő teljesítményt hívják elő",
+   "a vonzó emberek intelligensnek tűnnek",
+   "az első benyomás tartóssága",
+   "a diákok önkiszolgáló torzítása"
+  ],
+  "answer": "a tanárnak a diákkal szembeni elvárásai a tanulókból az elvárásoknak megfelelő teljesítményt hívják elő",
+  "explanation": "Elvárásaink hatalma iskolai helyzetben; véletlenszerűen kijelölt „nagy potenciálú” diákok eredményei javultak szignifikánsan.",
+  "source": "Jegyzet 6.14 · 4. EA, dia 44",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-037",
+  "chapter": 7,
+  "section": "7.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 37. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Jones és Harris kísérletében az alanyok akkor is pozitívabb Castro-attitűdöt tulajdonítottak a pozitív esszék íróinak, ha pénzfeldobás döntött.",
+   "Hajlamosak vagyunk alábecsülni a viselkedés szituációs okait."
+  ],
+  "answer": "A",
+  "explanation": "Ez az alapvető attribúciós hiba: a szituáció elég lett volna magyarázatnak.",
+  "source": "Jegyzet 6.7 · 4. EA, dia 23–24",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-038",
+  "chapter": 7,
+  "section": "7.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 38. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az önkiszolgáló torzítás szerint kudarcainkért külső tényezőket hibáztatunk.",
+   "Az alapvető attribúciós hiba a saját sikereinkre vonatkozik."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: az alapvető attribúciós hiba mások viselkedésének megítélésére vonatkozik.",
+  "source": "Jegyzet 6.7, 6.8 · 4. EA, dia 23, 27",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-039",
+  "chapter": 7,
+  "section": "7.11",
+  "type": "relacio",
+  "question": "Relációanalízis, 39. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A hamis sztereotípiák gyakran azért élnek, mert csak az „A” rovatra figyelünk.",
+   "A „D” rovat a legkevesebb esetet tartalmazza."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: a D rovat (nem-események) tartalmazza a legtöbb esetet.",
+  "source": "Jegyzet 6.11 · 4. EA, dia 36–37",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-040",
+  "chapter": 7,
+  "section": "7.3",
+  "type": "relacio",
+  "question": "Relációanalízis, 40. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az elsőbbségi hatás mindenekelőtt a sémás feldolgozás következménye.",
+   "Első benyomáskor előzetes döntést hozunk, és a további információt ebbe a sémába olvasztjuk."
+  ],
+  "answer": "A",
+  "explanation": "A 16. dia így magyarázza.",
+  "source": "Jegyzet 6.3 · 4. EA, dia 16",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-041",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 41. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A szurkoló-hatás szerint az emberek egyedül vonzóbbnak tűnnek, mint csoportban.",
+   "A holdudvar-hatás kognitív torzítás."
+  ],
+  "answer": "D",
+  "explanation": "Az első hamis (csoportban tűnnek vonzóbbnak); a második igaz.",
+  "source": "Jegyzet 6.5 · 4. EA, dia 17–18",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-042",
+  "chapter": 7,
+  "section": "7.8",
+  "type": "rovid-valasz",
+  "question": "Tomit felvették egy állásra – szerinte a kiváló önéletrajza és a meggyőző interjúja miatt. Egy másik helyen elutasították – szerinte azért, mert az interjúztató eleve nem kedvelte. Melyik torzítás ez?",
+  "answer": [
+   "önkiszolgáló torzítás",
+   "önkiszolgáló"
+  ],
+  "explanation": "Önkiszolgáló torzítás: a sikert belső, a kudarcot külső okokra vezetjük vissza.",
+  "source": "Jegyzet 6.8 · 4. EA, dia 27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-043",
+  "chapter": 7,
+  "section": "7.6",
+  "type": "rovid-valasz",
+  "question": "Egy autós hirtelen bevág eléd. Rögtön az jut eszedbe: „Micsoda bunkó, őrült sofőr!” – eszedbe sem jut, hogy esetleg rosszul van, vagy kórházba siet. Melyik torzítás ez?",
+  "answer": [
+   "alapvető attribúciós hiba"
+  ],
+  "explanation": "Alapvető attribúciós hiba: a szituációs okok alábecsülése, személyiségjegyekre következtetés.",
+  "source": "Jegyzet 6.6, 6.7 · 4. EA, dia 22–23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-044",
+  "chapter": 7,
+  "section": "7.14",
+  "type": "rovid-valasz",
+  "question": "Egy általános iskolában a tanárnak azt mondják, hogy egy (valójában véletlenszerűen kiválasztott) néhány diák „nagy fejlődési potenciállal” rendelkezik. Év végére épp ezeknek a diákoknak javulnak szignifikánsan az eredményei. Melyik hatás ez?",
+  "answer": [
+   "pygmalion hatás",
+   "pygmalion-hatás",
+   "pygmalion"
+  ],
+  "explanation": "Pygmalion hatás: a tanár elvárásai az elvárásnak megfelelő teljesítményt hívják elő (az önbeteljesítő jóslat iskolai esete).",
+  "source": "Jegyzet 6.14 · 4. EA, dia 44",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-045",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "rovid-valasz",
+  "question": "Egy cég HR-ese a nagyon vonzó külsejű jelöltről első látásra azt feltételezi, hogy biztosan intelligens, megbízható és jó csapatjátékos is. Melyik torzítás ez?",
+  "answer": [
+   "holdudvar-hatás",
+   "holdudvar hatás",
+   "holdudvar"
+  ],
+  "explanation": "Holdudvar-hatás: egy észlelt tulajdonsághoz (pl. vonzóság) konzisztensnek tűnő más tulajdonságokat kapcsolunk („a vonzó emberek intelligensek”).",
+  "source": "Jegyzet 6.5 · 4. EA, dia 17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-046",
+  "chapter": 7,
+  "section": "7.5",
+  "type": "rovid-valasz",
+  "question": "Barátnőd észreveszi, hogy a csoportképeken mindenki jobban néz ki, mint a róluk készült egyéni fotókon. Melyik kognitív torzítás ez (a kurzus terminusával)?",
+  "answer": [
+   "szurkoló-hatás",
+   "pompomlány effektus",
+   "szurkoló hatás",
+   "pompomlány-effektus",
+   "cheerleader-effektus"
+  ],
+  "explanation": "Szurkoló-hatás (pompomlány effektus): az emberek csoportban vonzóbbnak tűnnek, mint egyedül (Walker és Vul, 2013).",
+  "source": "Jegyzet 6.5 · 4. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-047",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "rovid-valasz",
+  "question": "Egy új kollégáról az első napon azt hallod, hogy segítőkész és vicces; később kiderül, hogy néha pontatlan, de ez már alig változtat a jó véleményeden. Melyik hatás ez?",
+  "answer": [
+   "elsőbbségi hatás",
+   "elsőbbségi"
+  ],
+  "explanation": "Elsőbbségi hatás: az elsőként szerzett információ gyakorolja a legnagyobb hatást az összbenyomásra.",
+  "source": "Jegyzet 6.4 · 4. EA, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-048",
+  "chapter": 7,
+  "section": "7.14",
+  "type": "rovid-valasz",
+  "question": "Bence azt hallja, hogy az új szomszédja „nagyon kedves ember”. Ezért mosolyogva, közvetlenül köszön neki; a szomszéd viszonozza a mosolyt és barátságosan beszélget vele. Bence ezek után még inkább biztos benne, hogy a szomszéd kedves. Melyik mechanizmus ez?",
+  "answer": [
+   "önbeteljesítő jóslat",
+   "önbeteljesítő"
+  ],
+  "explanation": "Önbeteljesítő jóslat: elvárás → sémához igazodó viselkedés → a célszemély megfelelő válasza → az elvárás megerősödik.",
+  "source": "Jegyzet 6.14 · 4. EA, dia 40–41",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-049",
+  "chapter": 7,
+  "section": "7.8",
+  "type": "rovid-valasz",
+  "question": "Egész nap rágtad a körmödet, és este arra jutsz: „biztosan bánt engem valami” – pedig lehet, hogy csak beszakadt. Hogy hívják azt, amikor a saját viselkedésünkből következtetünk annak okaira?",
+  "answer": [
+   "önattribúció"
+  ],
+  "explanation": "Önattribúció: saját viselkedésünk okait is külső szemlélőként, jelekből kiindulva következtetjük ki – hasonló hibákkal.",
+  "source": "Jegyzet 6.8 · 4. EA, dia 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-050",
+  "chapter": 7,
+  "section": "7.8",
+  "type": "rovid-valasz",
+  "question": "Egy gyár dolgozója egy apró figyelmetlenséget követ el. Ha emiatt semmi nem történik, senki nem foglalkozik vele; ha viszont ugyanebből súlyos baleset lesz, mindenki őt tartja felelősnek, és nagyon elítéli. Melyik torzításról van szó (Walster, 1966)?",
+  "answer": [
+   "a következmények súlyosságának hatása",
+   "következmények súlyossága",
+   "következmények súlyosságának hatása"
+  ],
+  "explanation": "Walster (1966): a cselekvő felelőssége nagyobbnak tűnik súlyos következményű cselekvéseknél, mint triviálisaknál.",
+  "source": "Jegyzet 6.8 · 4. EA, dia 28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-051",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "A videóelőadás szerint hogyan nevezzük azt a torzítást, amikor a „vegetáriánus bankpénztárost” legalább olyan valószínűnek tartjuk, mint a „bankpénztárost”?",
+  "options": [
+   "az alapgyakoriság (alapeloszlás) figyelmen kívül hagyása",
+   "holdudvar-hatás",
+   "elsőbbségi hatás",
+   "önkiszolgáló torzítás"
+  ],
+  "answer": "az alapgyakoriság (alapeloszlás) figyelmen kívül hagyása",
+  "explanation": "A szűkebb csoport nem lehet nagyobb a tágabbnál; a feltűnő részletek miatt mégis elhanyagoljuk a statisztikát.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 51:42–53:34",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-052",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "rovid-valasz",
+  "question": "Egy történet alapján valakit inkább „biciklis könyvtárosnak” tartunk, mint egyszerűen „könyvtárosnak”, pedig az előbbiek csak az utóbbiak egy része. Mit hagyunk figyelmen kívül (egy-két szó)?",
+  "answer": [
+   "alapgyakoriság",
+   "alapeloszlás",
+   "az alapeloszlás figyelmen kívül hagyása",
+   "alapgyakoriság elhanyagolása"
+  ],
+  "explanation": "A részhalmaz valószínűsége nem lehet nagyobb a teljes halmazénál.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 52:11–53:34",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-053",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Az előadó kísérletében a B csoportnak feleannyi tagjáról hangzik el állítás, mint az A-nak, és mindkettőnél kétharmad pozitív, egyharmad negatív. Milyen benyomás alakul ki?",
+  "options": [
+   "a kisebbségi B csoporthoz aránytalanul kötjük a negatív tulajdonságokat",
+   "a két csoportot pontosan egyformának látjuk",
+   "az A csoportot látjuk negatívabbnak, mert róla több negatívum hangzott el",
+   "a B csoportot látjuk pozitívabbnak, mert róla kevesebb az adat"
+  ],
+  "answer": "a kisebbségi B csoporthoz aránytalanul kötjük a negatív tulajdonságokat",
+  "explanation": "Két kiugró dolog (kisebbség, negatív állítás) együttjárását túlbecsüljük: illuzórikus korreláció.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 1:00:49–1:02:07",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-054",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Miért kell az újságíróknak a videó szerint óvatosnak lenniük a bűnügyi hírekben az etnikai utalásokkal?",
+  "options": [
+   "két kiugró dolog együttes előfordulását az olvasó felülbecsüli",
+   "az olvasó a hírek végét jegyzi meg jobban",
+   "a kvízjáték-kísérlet szerint a kérdezőt hiszik okosabbnak",
+   "az etnikai utalás csökkenti a figyelmet"
+  ],
+  "answer": "két kiugró dolog együttes előfordulását az olvasó felülbecsüli",
+  "explanation": "A bűneset és a kisebbség is kiugró, ez illuzórikus korrelációt kelt.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 1:02:10–1:02:50",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-055",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Valaki azt állítja: „A politikusok korruptak.” Hány csoport létszámát kellene ismerni az együttjárás megítéléséhez, és melyikről szoktunk leginkább megfeledkezni?",
+  "options": [
+   "négyet; a nem korrupt nem politikusokról",
+   "kettőt; a korrupt politikusokról",
+   "egyet; a korrupt politikusokról",
+   "négyet; a korrupt politikusokról"
+  ],
+  "answer": "négyet; a nem korrupt nem politikusokról",
+  "explanation": "A korrelációhoz mind a négy rovat kell; a „dupla nem-esemény” eszünkbe sem jut.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 59:30–1:00:12",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-056",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "A videóelőadás szerint hogyan viszonyul egymáshoz a séma, a sztereotípia és az implikált személyiségelmélet?",
+  "options": [
+   "rokon értelmű, egymással összefüggő fogalmak",
+   "egymást kizáró fogalmak",
+   "a séma csak tárgyakra, a sztereotípia csak saját magunkra vonatkozik",
+   "az implikált személyiségelmélet mindig pontos, a sztereotípia sosem"
+  ],
+  "answer": "rokon értelmű, egymással összefüggő fogalmak",
+  "explanation": "Az előadó szerint ezek oda-vissza összefüggnek: feltételezett együttjárásokról van szó.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 49:30–49:55",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-057",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Mivel magyarázza az előadó, hogy sémák nélkül nehezen boldogulnánk a mai társas világban?",
+  "options": [
+   "idegrendszerünk kis közösségekhez alakult, ma viszont rengeteg emberrel találkozunk",
+   "a sémák nélkül nem működne a rövid távú memória akusztikus kódolása",
+   "a sémák teljesen torzításmentes ítéletet adnak",
+   "a mai emberek kevesebb ingert kapnak, ezért unatkoznak"
+  ],
+  "answer": "idegrendszerünk kis közösségekhez alakult, ma viszont rengeteg emberrel találkozunk",
+  "explanation": "A sémák „mentális fiókok”, amelyek csökkentik az információs terhelést; ára a torzítás.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 12:14–13:23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-058",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Mit mond a videó a „kisugárzó szépség” (radiating beauty) hatásáról?",
+  "options": [
+   "a vonzó női partner mellett a férfit vonzóbbnak látják; fordított irányban az eredmény jóval gyengébb",
+   "mindkét irányban egyforma erősségű",
+   "a csoportban mindenkit kevésbé látunk vonzónak",
+   "csak gyermekekről készült fotóknál jelenik meg"
+  ],
+  "answer": "a vonzó női partner mellett a férfit vonzóbbnak látják; fordított irányban az eredmény jóval gyengébb",
+  "explanation": "A partner vonzereje átsugárzik, főleg nő → férfi irányban; a szurkoló-hatás viszont mindkét irányban működik.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 29:02–30:42",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-059",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Az elsőbbségi hatás ismeretében melyik érv szól az előadó szerint a vizsgaközpontban írt, gépi értékelésű dolgozat mellett?",
+  "options": [
+   "a pontozást nem befolyásolja, hogy a jó válaszok a dolgozat elején vagy végén vannak",
+   "a hallgatók ott gyorsabban olvasnak",
+   "a feleletválasztós kérdéseknél nincs sémaaktiválás a hallgatóban",
+   "a pompomlány effektus csoportos vizsgán erősíti a pontszámot"
+  ],
+  "answer": "a pontozást nem befolyásolja, hogy a jó válaszok a dolgozat elején vagy végén vannak",
+  "explanation": "Az emberi javító az eleje alapján sémát aktiválhat; a gép nem.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 24:03–24:23",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-060",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Milgram előzetesen megkérdezte korának vezető szociálpszichológusait, hányan mennek el 450 voltig. Miért tévedtek nagyot a videó szerint?",
+  "options": [
+   "a személyiségből indultak ki, és alábecsülték a helyzet erejét (alapvető attribúciós hiba)",
+   "az önkiszolgáló torzítás miatt saját magukat vették mintának",
+   "az elsőbbségi hatás miatt csak az első résztvevőt nézték",
+   "illuzórikus korrelációt láttak a kor és az engedelmesség között"
+  ],
+  "answer": "a személyiségből indultak ki, és alábecsülték a helyzet erejét (alapvető attribúciós hiba)",
+  "explanation": "Kb. 1%-ot jósoltak: diszpozícionálisan attribuáltak.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 39:31–40:47",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-061",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Az előadó szerint a kvízjáték-kísérletben ki ítélte meg helyesen a helyzet szerepét?",
+  "options": [
+   "a kérdezők",
+   "a válaszolók",
+   "a külső megfigyelők",
+   "a válaszolók és a megfigyelők együtt"
+  ],
+  "answer": "a kérdezők",
+  "explanation": "A kérdezők tudták, hogy nem okosabbak; a másik két csoport diszpozícionálisan attribuált.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 44:29–45:39",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-062",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Mikor attribuálunk a videó szerint a saját viselkedésünkből úgy, mint egy külső megfigyelő?",
+  "options": [
+   "kevésbé alapvető, kevésbé egyértelmű dolgoknál",
+   "a legfontosabb érzelmeinknél, például hogy szeretjük-e a házastársunkat",
+   "soha, mert mindig közvetlenül belelátunk magunkba",
+   "csak akkor, ha mások megkérnek rá"
+  ],
+  "answer": "kevésbé alapvető, kevésbé egyértelmű dolgoknál",
+  "explanation": "A fontos dolgoknál „betekintünk a lelkünkbe”; a mellékeseknél a saját jeleinkből következtetünk.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 46:11–47:22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-7-063",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "A bizottságot betanították, hogy egyes jelentkezőkkel úgy viselkedjen, ahogy korábban a fekete jelentkezőkkel, de most csak fehérek jöttek. Mit mutattak a videófelvételek?",
+  "options": [
+   "az így kezelt jelentkezők kevésbé tűntek felkészültnek",
+   "a jelentkezők teljesítménye nem változott",
+   "az így kezelt jelentkezők magabiztosabbak lettek",
+   "a bizottság nem tudott apró jelzésekben eltérően viselkedni"
+  ],
+  "answer": "az így kezelt jelentkezők kevésbé tűntek felkészültnek",
+  "explanation": "Apró nem verbális különbségek is kiváltják a sztereotípiához illő viselkedést: önbeteljesítő jóslat.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 1:09:35–1:10:28",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-064",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "feleletvalasztos",
+  "question": "Mi szükséges a videó szerint a diák részéről is ahhoz, hogy a pygmalion hatás működjön?",
+  "options": [
+   "észlelje és értelmezze a felé irányuló elvárást, bátorítást",
+   "tudjon arról, hogy a tesztet kitalálták",
+   "előre kitűnő tanuló legyen",
+   "ne érzékelje a tanár nem verbális jelzéseit"
+  ],
+  "answer": "észlelje és értelmezze a felé irányuló elvárást, bátorítást",
+  "explanation": "Kétirányú folyamat: aki nem veszi a társas jelzéseket, kevésbé reagál.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 1:12:57–1:13:32",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-065",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "kifejtos",
+  "question": "Mi az önbeteljesítő jóslat? Mutasd be a körforgását, és ismertess három példát a videóelőadásból!",
+  "points": 20,
+  "answer": [
+   "Elvárás → annak megfelelő viselkedés → a másik ehhez illő válasza → az elvárás megerősödik",
+   "Telefonos interjú a vonzónak hitt lánnyal: a külső hallgatók barátságosabbnak ítélték",
+   "Állásinterjú: apró bátorító vagy visszafogó jelzések a jelentkező teljesítményét is alakítják",
+   "Pygmalion hatás: a véletlenül „tehetségesnek” mondott gyerek matekeredménye javul",
+   "Ezért a sztereotípiák önfenntartók"
+  ],
+  "explanation": "Körforgás, három példa, következmény.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 1:05:12–1:12:16",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-066",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 42. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A holdudvar-hatás miatt a vonzó embert hajlamosak vagyunk kevésbé intelligensnek tartani.",
+   "Ez a torzítás mindig tudatos mérlegelés eredménye."
+  ],
+  "answer": "E",
+  "explanation": "A vonzósághoz pozitív tulajdonságokat társítunk, nem tudatosan.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 27:29–28:58",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-067",
+  "chapter": 7,
+  "section": "7.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 43. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A szurkoló-hatás mindkét nem megítélésénél működik.",
+   "A Rosenhan-kísérlet álbetegeit átlagosan két hétig nem leplezték le."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de két független eredmény.",
+  "source": "Jegyzet 6. fejezet · 4. EA videó, 04:21 és 32:03",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-068",
+  "chapter": 7,
+  "section": "7.10",
+  "type": "feleletvalasztos",
+  "question": "Valaki csak azokat az eseteket gyűjti, amelyek igazolják azt a feltevését, hogy a kövér emberek vidámak. A következtetés melyik szakaszában hibázik?",
+  "options": [
+   "adatgyűjtés",
+   "kódolás",
+   "mintaméret megválasztása",
+   "az eredmény közlése"
+  ],
+  "answer": "adatgyűjtés",
+  "explanation": "Adatgyűjtés: csak a hipotézisnek megfelelő eseteket vesszük figyelembe; kódolás: az adatot az elméletünk szerint értelmezzük.",
+  "source": "Jegyzet 6.10 · 4. EA, dia 30",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-7-069",
+  "chapter": 7,
+  "section": "7.4",
+  "type": "relacio",
+  "question": "Relációanalízis, 44. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A Jóska-kísérletben a két leírásrész sorrendje befolyásolta, hányan tartották Jóskát barátságosnak.",
+   "Az először kapott információ rendszerint a legnagyobb hatással van az összbenyomásra."
+  ],
+  "answer": "A",
+  "explanation": "Elsőbbségi hatás: barátságos rész elöl 78%, barátságtalan elöl 18%.",
+  "source": "Jegyzet 6.4 · 4. EA, dia 12–13",
+  "official": false,
+  "difficulty": 3
+ }
+]

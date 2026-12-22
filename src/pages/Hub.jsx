@@ -54,7 +54,7 @@ export default function Hub({ subject }) {
                   const cd = cq.filter((q) => answers[q.id]).length;
                   return (
                     <li key={c.n}>
-                      <b>{c.n}</b><span>{c.short}</span>
+                      <b>{c.no ?? c.n}</b><span>{c.short}</span>
                       <i aria-label={`${cd} / ${cq.length}`}><em style={{ width: `${cq.length ? (cd / cq.length) * 100 : 0}%` }} /></i>
                     </li>
                   );

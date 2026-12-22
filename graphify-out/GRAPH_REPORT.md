@@ -1,148 +1,133 @@
-# Graph Report - gtk-gyakorlo  (2026-10-21)
+# Graph Report - gtk-gyakorlo  (2026-12-23)
 
 ## Corpus Check
-- 63 files · ~57,957 words
+- 149 files · ~267,153 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .css 1)
 
 ## Summary
-- 376 nodes · 1015 edges · 18 communities (16 shown, 2 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.87)
+- 477 nodes · 1288 edges · 14 communities (13 shown, 1 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 16 edges (avg confidence: 0.88)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `65b2b1fe`
+- Built from commit: `e78e01c2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - charts.jsx
-- quiz.js
+- Home.jsx
 - account.js
-- account.test.mjs
+- quiz.test.mjs
 - App.jsx
 - href
-- check-data.mjs
 - package.json
 - Tasks
 - gtk-gyakorlo – specification
 - Coverage plan – Közgazdaságtan (stage 1)
-- QuestionCard.jsx
+- quiz.js
 - Change log
 - Project rules
-- GTK gyakorló
-- 1. Server-based AI on our own machine for checking typed definitions
 
 ## God Nodes (most connected - your core abstractions)
-1. `href()` - 34 edges
-2. `sx()` - 30 edges
-3. `sy()` - 30 edges
-4. `load()` - 28 edges
-5. `Axes()` - 24 edges
-6. `Figure()` - 22 edges
-7. `App()` - 19 edges
-8. `L()` - 19 edges
-9. `lucide-react` - 17 edges
-10. `react` - 17 edges
+1. `load()` - 39 edges
+2. `href()` - 35 edges
+3. `sx()` - 32 edges
+4. `sy()` - 32 edges
+5. `Tasks` - 32 edges
+6. `Change log` - 32 edges
+7. `Figure()` - 29 edges
+8. `Axes()` - 26 edges
+9. `save()` - 25 edges
+10. `react` - 21 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `1.12.0 – 2026-10-28` --references--> `score()`  [INFERRED]
+  log/LOG.md → src/lib/quiz.js
+- `2.1.0 – 2026-10-31` --references--> `streak()`  [INFERRED]
+  log/LOG.md → src/lib/quiz.js
 - `4. Pages and modes` --references--> `checkDefinition()`  [INFERRED]
   SPEC.md → src/lib/quiz.js
-- `App()` --calls--> `Layout()`  [EXTRACTED]
-  src/App.jsx → src/components/Layout.jsx
-- `App()` --calls--> `Account()`  [EXTRACTED]
-  src/App.jsx → src/pages/Account.jsx
-- `App()` --calls--> `Admin()`  [EXTRACTED]
-  src/App.jsx → src/pages/Admin.jsx
-- `App()` --calls--> `Flashcards()`  [EXTRACTED]
-  src/App.jsx → src/pages/Flashcards.jsx
+- `2.2.0 – 2026-10-31` --references--> `weekDays()`  [INFERRED]
+  log/LOG.md → src/lib/quiz.js
+- `2.2.0 – 2026-10-31` --references--> `streak()`  [INFERRED]
+  log/LOG.md → src/lib/quiz.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (18 total, 2 thin omitted)
+## Communities (14 total, 1 thin omitted)
 
 ### Community 0 - "charts.jsx"
-Cohesion: 0.10
-Nodes (58): BudgetIncomeShift(), BudgetPriceRotate(), BudgetReadPrice(), C(), ConsumerOptimum(), DdSsBoth(), DemandShift(), Dot() (+50 more)
+Cohesion: 0.09
+Nodes (67): BudgetIncomeShift(), BudgetPriceRotate(), BudgetReadPrice(), C(), ConsumerOptimum(), DdSsBoth(), DemandShift(), Dot() (+59 more)
 
-### Community 1 - "quiz.js"
-Cohesion: 0.10
-Nodes (48): lucide-react, Countdown(), LegalBanner(), bySubject(), chapterFiles, getGlossary(), getQuestions(), glossaryFiles (+40 more)
+### Community 1 - "Home.jsx"
+Cohesion: 0.08
+Nodes (49): 2.2.0 – 2026-10-31, Count(), Countdown(), HeroPlot(), InstallCard(), installed(), remindZh(), ART (+41 more)
 
 ### Community 2 - "account.js"
-Cohesion: 0.11
-Nodes (38): @supabase/supabase-js, authStorage, completeProfile(), deleteAccount(), ELTE, EMAIL, friendly(), getClient() (+30 more)
+Cohesion: 0.12
+Nodes (37): authStorage, completeProfile(), deleteAccount(), ELTE, EMAIL, friendly(), getClient(), listFeedback() (+29 more)
 
-### Community 3 - "account.test.mjs"
+### Community 3 - "quiz.test.mjs"
 Cohesion: 0.18
 Nodes (7): local, remote, bank, mock, q, term, y
 
 ### Community 4 - "App.jsx"
-Cohesion: 0.19
-Nodes (14): App(), Ring(), getScope(), getSubject(), parse(), useRoute(), Changelog(), day() (+6 more)
+Cohesion: 0.18
+Nodes (16): App(), getSubject(), checkDefinition(), definitionVerdict(), shuffle(), parse(), useRoute(), loadModel() (+8 more)
 
 ### Community 5 - "href"
-Cohesion: 0.19
-Nodes (20): react, Count(), HeroPlot(), AccountButton(), AdminLink(), DrawerAdmin(), Layout(), SubjectLinks() (+12 more)
-
-### Community 6 - "check-data.mjs"
-Cohesion: 0.17
-Nodes (8): errors, figDir, figures, root, strict, subjects, TYPES, warnings
+Cohesion: 0.12
+Nodes (36): lucide-react, react, COLORS, Confetti(), FeedbackPrompt(), RATINGS, Focus(), AccountButton() (+28 more)
 
 ### Community 7 - "package.json"
 Cohesion: 0.07
-Nodes (27): dependencies, @fontsource-variable/bricolage-grotesque, @fontsource-variable/figtree, lucide-react, react, react-dom, @supabase/supabase-js, devDependencies (+19 more)
+Nodes (28): dependencies, @fontsource-variable/bricolage-grotesque, @fontsource-variable/figtree, lucide-react, react, react-dom, @supabase/supabase-js, devDependencies (+20 more)
 
 ### Community 8 - "Tasks"
-Cohesion: 0.12
-Nodes (16): 1.0.0, 1.1.0, 1.2.0, 1.2.1, 1.3.0, 1.4.0, 1.5.0, 1.5.1 (+8 more)
+Cohesion: 0.06
+Nodes (32): 1.0.0, 1.10.0, 1.11.0, 1.12.0, 1.13.0, 1.1.0, 1.2.0, 1.2.1 (+24 more)
 
 ### Community 9 - "gtk-gyakorlo – specification"
 Cohesion: 0.12
-Nodes (16): 10. Commands, 11. Testing, 12. Boundaries, 13. Success criteria, 1. Objective, 2. Scope, 3. Tech stack, 4. Pages and modes (+8 more)
+Nodes (17): 10. Commands, 11. Testing, 12. Boundaries, 13. Success criteria, 1. Objective, 2. Scope, 3. Tech stack, 4. Pages and modes (+9 more)
 
 ### Community 10 - "Coverage plan – Közgazdaságtan (stage 1)"
 Cohesion: 0.33
 Nodes (5): Coverage plan – Közgazdaságtan (stage 1), Figures (inline SVG components), Glossary / flashcards, New questions per chapter and type, New questions per section
 
-### Community 11 - "QuestionCard.jsx"
-Cohesion: 0.22
-Nodes (14): KEY_TF, QuestionCard(), Report(), figures, sendTicket(), state, correctText(), isCorrect() (+6 more)
+### Community 11 - "quiz.js"
+Cohesion: 0.08
+Nodes (48): ACCEPT, errors, figDir, figures, root, strict, subjects, TYPES (+40 more)
 
 ### Community 13 - "Change log"
-Cohesion: 0.14
-Nodes (14): 1.0.0 – 2026-10-19, 1.1.0 – 2026-10-19, 1.2.0 – 2026-10-19, 1.2.1 – 2026-10-19, 1.3.0 – 2026-10-19, 1.4.0 – 2026-10-19, 1.5.0 – 2026-10-19, 1.5.1 – 2026-10-19 (+6 more)
+Cohesion: 0.06
+Nodes (31): 1.0.0 – 2026-10-19, 1.10.0 – 2026-10-27, 1.11.0 – 2026-10-27, 1.12.0 – 2026-10-28, 1.13.0 – 2026-10-29, 1.1.0 – 2026-10-19, 1.2.0 – 2026-10-19, 1.2.1 – 2026-10-19 (+23 more)
 
 ### Community 14 - "Project rules"
-Cohesion: 0.25
-Nodes (8): Content and copyright, Design, Language, Plugins, Privacy and secrets, Project rules, Question bank for every subject and ZH (owner's rule), Workflow for every change
-
-### Community 15 - "GTK gyakorló"
-Cohesion: 0.25
-Nodes (8): Accounts setup, Adding a subject or a ZH, Deploying and versions, Editing questions, Features, GTK gyakorló, Running locally, Tech
-
-### Community 16 - "1. Server-based AI on our own machine for checking typed definitions"
-Cohesion: 0.33
-Nodes (5): 1.1 Where the model can run, 1.2 Hardware for 200 students clicking "Ellenőrzés" at the same moment, answer in at most 1 second, 1.3 Store of answers already judged, 1. Server-based AI on our own machine for checking typed definitions, Ideas
+Cohesion: 0.07
+Nodes (27): Content and copyright, Design, Language, Matematika: task types (owner's rule), Plugins, Privacy and secrets, Project rules, Question bank for every subject and ZH (owner's rule) (+19 more)
 
 ## Knowledge Gaps
-- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `gtk-gyakorlo – specification` connect `gtk-gyakorlo – specification` to `RULES.md`?**
-  _High betweenness centrality (0.313) - this node is a cross-community bridge._
+- **Why does `Change log` connect `Change log` to `Home.jsx`, `Project rules`?**
+  _High betweenness centrality (0.284) - this node is a cross-community bridge._
 - **Should `charts.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10403863037752414 - nodes in this community are weakly interconnected._
-- **Why does `checkDefinition()` connect `quiz.js` to `gtk-gyakorlo – specification`, `QuestionCard.jsx`, `check-data.mjs`?**
-  _High betweenness centrality (0.311) - this node is a cross-community bridge._
-- **Should `quiz.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.09882232462877624 - nodes in this community are weakly interconnected._
-- **Why does `4. Pages and modes` connect `gtk-gyakorlo – specification` to `quiz.js`?**
-  _High betweenness centrality (0.304) - this node is a cross-community bridge._
+  _Cohesion score 0.08925673482635509 - nodes in this community are weakly interconnected._
+- **Why does `streak()` connect `Home.jsx` to `quiz.js`, `Change log`?**
+  _High betweenness centrality (0.134) - this node is a cross-community bridge._
+- **Should `Home.jsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.08448540706605223 - nodes in this community are weakly interconnected._
+- **Why does `2.2.0 – 2026-10-31` connect `Home.jsx` to `Change log`?**
+  _High betweenness centrality (0.130) - this node is a cross-community bridge._
 - **Should `account.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.11014492753623188 - nodes in this community are weakly interconnected._
-- **Should `package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.06818181818181818 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12121212121212122 - nodes in this community are weakly interconnected._
+- **Should `href` be split into smaller, more focused modules?**
+  _Cohesion score 0.12156448202959831 - nodes in this community are weakly interconnected._

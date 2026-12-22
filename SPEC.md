@@ -199,6 +199,7 @@ Question object:
 
 Short answers are compared case-, accent- and whitespace-insensitively; the model answer is always shown afterwards.
 
+A whole-subject exam ("Vizsga") may number its chapters in its own note's order (`renumber`).
 Other ZH formats map onto these types: kakukktojás (odd one out) is `feleletvalasztos` ("Melyik NEM …?"), esettörténet
 and definition completion are `rovid-valasz`, "fogalom + indoklás" is `kifejtos` with its points. An exam's mock ZH can set
 its own type mix in `subjects.json`: `"mock": { "minutes": 25, "mix": { "tobbszoros": 2, "feleletvalasztos": 6, … } }`; a mix value can be `{ n, chapters, boost, pairs, points }` to filter and weight the draw by chapter, and `multiScoring: "deduct"` scores többszörös with deductions (see README).

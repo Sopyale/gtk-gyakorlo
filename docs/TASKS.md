@@ -207,6 +207,11 @@ Every change the owner asks for is added here as a new task before work starts, 
       options, 20 parositas, 19 kifejtos; `mk-10-002` `derivedKey`), 57 glossary terms, the 3. ZH exam card live with a 20 min /
       17 question mock; `check-data` allows 5 options. Owner approved ("mehet", 2026-12-07)
 
+## 2.4.3 (Közösség és egyén vizsga)
+
+- [x] (2026-12-23) Upload the Közösség és egyén whole-exam bank (464 new questions; the 52 `ke2-1` items are also its chapter 7),
+      174 glossary terms, the "Vizsga" card (12 chapters, mock 50 min / 100 p). The owner approved the push in advance.
+
 ## Open
 
 - [ ] 2.5.0: ranks bronze to diamond, profile card, opt-in leaderboard under a nickname (new non-destructive SQL,

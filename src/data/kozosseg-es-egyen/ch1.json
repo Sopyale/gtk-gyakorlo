@@ -919,5 +919,43 @@
   "source": "Jegyzet 1.11 · Ea5, dia 32",
   "official": false,
   "difficulty": 2
+ },
+ {
+  "id": "ke2-1-053",
+  "chapter": 1,
+  "section": "1.1",
+  "type": "kifejtos",
+  "question": "Hasonlítsd össze a nem verbális és a verbális kommunikációt! Térj ki a keletkezésre, a sebességre, a tudatosságra és arra, mit közlünk inkább az egyikkel, mit a másikkal; írj egy gyakorlati következményt is.",
+  "points": 20,
+  "answer": [
+   "A nem verbális fejlődéstörténetileg sokkal régebbi",
+   "Gyorsabban kódoljuk és dekódoljuk",
+   "Kevésbé tudatos, kevesebb kontroll és figyelem jut rá",
+   "A nyelv inkább a külső világ problémáiról, a nem verbális üzenet a társas életről, vonzalmakról, attitűdökről szól",
+   "Következmény: hasznos lehet a hazugság felismerésében"
+  ],
+  "explanation": "A jó válasz a négy különbséget és egy következményt is megadja.",
+  "source": "Jegyzet 7.1 · Ea5, dia 3 és 7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-1-054",
+  "chapter": 1,
+  "section": "1.7",
+  "type": "kifejtos",
+  "question": "Mutasd be a dramaturgiai modellt és a homlokzat fogalmát! Mi történik, ha a homlokzat összeomlik?",
+  "points": 20,
+  "answer": [
+   "A hétköznapi interakciókat a színház metaforájával írja le: szerepek, alakítás, közönség",
+   "Homlokzat: az alakítás során szándékosan vagy szándéktalanul használt állandó kifejezéskészlet",
+   "Részei: a környezet és a személyes homlokzat",
+   "A résztvevők együttműködnek a homlokzat fenntartásában",
+   "Összeomláskor zavarodottság (ideges nevetés, erőltetett vicc, kínos csend), majd közös helyreállítás"
+  ],
+  "explanation": "A kulcsszavak: színház, homlokzat, kooperáció, helyreállítás.",
+  "source": "Jegyzet 7.7 · Ea5",
+  "official": false,
+  "difficulty": 3
  }
 ]

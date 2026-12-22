@@ -1,0 +1,337 @@
+[
+ {
+  "id": "ke2-10-001",
+  "chapter": 10,
+  "section": "10.1",
+  "type": "feleletvalasztos",
+  "question": "A diasor szerint melyik kurzusrész foglalkozott a ME (megismert én) oldallal?",
+  "options": [
+   "az előadások",
+   "a gyakorlatok",
+   "a próba-ZH",
+   "az ajánlott tankönyv"
+  ],
+  "answer": "az előadások",
+  "explanation": "A 8 előadás a ME, a 4 gyakorlat az I (skill-szerű témák).",
+  "source": "Jegyzet 10.1 · Ea8, dia 3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-10-002",
+  "chapter": 10,
+  "section": "10.2",
+  "type": "feleletvalasztos",
+  "question": "A videóban az előadó hogyan javasolja elképzelni a verbális és a nem verbális komponens szerepét a kommunikációs teljesítményben?",
+  "options": [
+   "szorzatként: egyik sem lehet nulla",
+   "összegként: az egyik pótolhatja a másikat",
+   "különbségként: a kisebbet ki kell vonni",
+   "a nem verbális teljesen független a teljesítménytől"
+  ],
+  "answer": "szorzatként: egyik sem lehet nulla",
+  "explanation": "Szorzatnál bármelyik nulla érték az egészet nullázza.",
+  "source": "Jegyzet 10.2 · Ea8, dia 8 · videó 46:10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-003",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik a diasor felsorolásában kísérlet, és nem gyakorlati alkalmazás (az előadó szerint sem az)?",
+  "options": [
+   "a csokis keksz finomabbnak tűnik, ha mások is sokat ettek belőle",
+   "a sorozatok alá kevert nevetés",
+   "az utcai zenész előre bekészített aprója",
+   "a „minden háziasszony ezt választja” szlogen"
+  ],
+  "answer": "a csokis keksz finomabbnak tűnik, ha mások is sokat ettek belőle",
+  "explanation": "A kekszes vizsgálat a konformitást mutatja ki; a többi a felhasználása.",
+  "source": "Jegyzet 10.3 · Ea8, dia 11 · videó 51:02",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-004",
+  "chapter": 10,
+  "section": "10.3",
+  "type": "feleletvalasztos",
+  "question": "Egy vendéglő kiírja: „Ma már 80-an kérték a napi menüt.” Melyik jelenségre épít elsősorban?",
+  "options": [
+   "konformitás",
+   "hiány",
+   "kognitív disszonancia",
+   "kölcsönös vonzalom"
+  ],
+  "answer": "konformitás",
+  "explanation": "A mások viselkedéséhez igazodunk.",
+  "source": "Jegyzet 10.3 · Ea8, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-005",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik norma alapján működik a „becsapott ajtó” módszer?",
+  "options": [
+   "viszonyosság",
+   "elkötelezettség",
+   "engedelmeskedés",
+   "hasonlóság"
+  ],
+  "answer": "viszonyosság",
+  "explanation": "A másik „engedett”, amit viszonozni illik. Az elkötelezettségre az ajtóba tett láb és az alacsony labda épül.",
+  "source": "Jegyzet 10.4 · Ea8, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-006",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "question": "Egy adománygyűjtő előbb virágot nyom a járókelő kezébe, aztán kér pénzt. Melyik normára épít?",
+  "options": [
+   "viszonyosság",
+   "elkötelezettség",
+   "engedelmeskedés",
+   "hiány"
+  ],
+  "answer": "viszonyosság",
+  "explanation": "Az előzetes ajándék viszonzási késztetést kelt.",
+  "source": "Jegyzet 10.4 · Ea8, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-007",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "question": "Valaki igent mond egy olcsó nyaralásra, majd kiderül, hogy a poggyász és a transzfer külön fizetős, mégsem mondja le. Melyik technika működött?",
+  "options": [
+   "alacsony labda",
+   "becsapott ajtó",
+   "előzetes ajándék",
+   "csúcsmodell módszer"
+  ],
+  "answer": "alacsony labda",
+  "explanation": "A már meghozott döntés „lábakat növeszt”, a romló feltételek mellett is kitartunk.",
+  "source": "Jegyzet 10.4 · Ea8, dia 19",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-10-008",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik a helyes páros?",
+  "options": [
+   "ajtóba tett láb – először kicsi, aztán nagy kérés",
+   "becsapott ajtó – először kicsi, aztán nagy kérés",
+   "alacsony labda – először elutasított óriási kérés",
+   "előzetes ajándék – elkötelezettség normája"
+  ],
+  "answer": "ajtóba tett láb – először kicsi, aztán nagy kérés",
+  "explanation": "A becsapott ajtó a nagy kéréssel kezd; az ajándék a viszonyosságra épít.",
+  "source": "Jegyzet 10.4 · Ea8, dia 13–19",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-10-009",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "rovid-valasz",
+  "question": "Egy értékesítő előbb egy drága, teljes csomagot ajánl, amit elutasítasz, majd „engedményként” az alapcsomagot, amit eredetileg is el akart adni. Mi a módszer neve?",
+  "answer": [
+   "becsapott ajtó",
+   "becsapott ajtó módszer",
+   "egy lépés hátra"
+  ],
+  "explanation": "Túl nagy kérés, elutasítás, kisebb kérés.",
+  "source": "Jegyzet 10.4 · Ea8, dia 15–16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-010",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "feleletvalasztos",
+  "question": "Mi a „puszta észlelés” (ismerősségi) hatás a vonzalomban?",
+  "options": [
+   "amivel sokszor találkozunk, azt jobban szeretjük",
+   "aki szeret minket, azt szeretjük",
+   "a hozzánk hasonlókat kedveljük",
+   "egy jó tulajdonság kihat az egész megítélésre"
+  ],
+  "answer": "amivel sokszor találkozunk, azt jobban szeretjük",
+  "explanation": "A többi: kölcsönös vonzalom, hasonlóság, holdudvarhatás.",
+  "source": "Jegyzet 10.5 · Ea8, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-011",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "feleletvalasztos",
+  "question": "Miért vonzó a véleménybeli hasonlóság a diasor szerint?",
+  "options": [
+   "alátámasztja a gondolkodásunk helyességét, erősíti az önértékelésünket",
+   "mert a másik így engedelmesebb",
+   "mert ritka, és a ritka értékes",
+   "mert csökkenti a kategorizációt"
+  ],
+  "answer": "alátámasztja a gondolkodásunk helyességét, erősíti az önértékelésünket",
+  "explanation": "A hasonló vélemény megerősítés.",
+  "source": "Jegyzet 10.5 · Ea8, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-012",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik szűrővizsgálati üzenet eredményesebb a diasor szerint?",
+  "options": [
+   "amelyik arra hívja fel a figyelmet, mit veszíthet, aki nem megy el",
+   "amelyik a nyereséget hangsúlyozza",
+   "amelyik nem mond semmit a következményekről",
+   "amelyik korlátlan időt ad a gondolkodásra és nem sürget"
+  ],
+  "answer": "amelyik arra hívja fel a figyelmet, mit veszíthet, aki nem megy el",
+  "explanation": "A veszteség jobban motivál, mint ugyanakkora nyereség.",
+  "source": "Jegyzet 10.6 · Ea8, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-013",
+  "chapter": 10,
+  "section": "10.6",
+  "type": "relacio",
+  "question": "Relációanalízis, 62. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A korlátozott készlet hirdetése vonzóbbá teheti a terméket.",
+   "Ha valami kevésbé elérhető, a döntési szabadságunk sérülni látszik."
+  ],
+  "answer": "A",
+  "explanation": "Ez a hiány elvének lélektani forrása.",
+  "source": "Jegyzet 10.6 · Ea8, dia 23",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-10-014",
+  "chapter": 10,
+  "section": "10.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik páros nevezi meg ugyanazt az utat?",
+  "options": [
+   "centrális – szisztematikus",
+   "centrális – heurisztikus",
+   "perifériás – alapos",
+   "perifériás – racionális"
+  ],
+  "answer": "centrális – szisztematikus",
+  "explanation": "Centrális = szisztematikus = alapos; perifériás = heurisztikus = felületes.",
+  "source": "Jegyzet 10.7 · Ea8, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-015",
+  "chapter": 10,
+  "section": "10.7",
+  "type": "feleletvalasztos",
+  "question": "A néző motivált, de a hangos buli közben nem képes figyelni az érvekre, a reklámban viszont kedvenc sportolója szerepel. Mi várható a modell szerint?",
+  "options": [
+   "perifériás úton kismértékű attitűdváltozás",
+   "centrális úton erős, tartós változás",
+   "semmilyen feldolgozás nem indulhat el",
+   "biztosan negatív változás az érvek miatt"
+  ],
+  "answer": "perifériás úton kismértékű attitűdváltozás",
+  "explanation": "Kapacitás nélkül a perifériás jel hat, kis és rövid változást okoz.",
+  "source": "Jegyzet 10.7 · Ea8, dia 24",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-10-016",
+  "chapter": 10,
+  "section": "10.8",
+  "type": "feleletvalasztos",
+  "question": "Melyik a hétköznapi megismerés jellemzője a diasor táblázata szerint?",
+  "options": [
+   "a gyakorlatiasság a cél, heurisztikák és automatikus folyamatok jellemzik",
+   "az elméletek empirikus tesztelése",
+   "a kritikus alapállás",
+   "az észlelési torzítások tudatos kiküszöbölése"
+  ],
+  "answer": "a gyakorlatiasság a cél, heurisztikák és automatikus folyamatok jellemzik",
+  "explanation": "A többi a tudományos megismerés jellemzője.",
+  "source": "Jegyzet 10.8 · Ea8, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-10-017",
+  "chapter": 10,
+  "section": "10.4",
+  "type": "kifejtos",
+  "question": "Mutass be három befolyásolási technikát, mindegyikhez nevezd meg a mögötte álló normát, és mondj rájuk hétköznapi példát!",
+  "points": 20,
+  "answer": [
+   "Becsapott ajtó: viszonyosság; nagy kérés elutasítása után kisebb",
+   "Ajtóba tett láb: elkötelezettség; kis kérés után nagy",
+   "Alacsony labda: elkötelezettség; elfogadás után romló feltételek",
+   "A normákat automatikusan, nem kényszerből követjük",
+   "Saját példa mindegyikhez"
+  ],
+  "explanation": "Technika, norma, példa hármasa.",
+  "source": "Jegyzet 10.4 · Ea8, dia 12–19",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-10-018",
+  "chapter": 10,
+  "section": "10.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 63. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A vonzó külső előnyt jelenthet az állásinterjún.",
+   "A kölcsönös vonzalom azt jelenti, hogy azokat szeretjük, akik szeretnek minket."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de két külön jelenség.",
+  "source": "Jegyzet 10.5 · Ea8, dia 20–21",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-10-019",
+  "chapter": 10,
+  "section": "10.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 64. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A perifériás út erős és tartós attitűdváltozást eredményez.",
+   "A centrális út alacsony szintű szellemi erőfeszítést jelent."
+  ],
+  "answer": "E",
+  "explanation": "Fordítva: a centrális út nagy erőfeszítés és tartós változás.",
+  "source": "Jegyzet 10.7 · Ea8, dia 24",
+  "official": false,
+  "difficulty": 3
+ }
+]

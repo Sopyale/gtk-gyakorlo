@@ -3,6 +3,17 @@
 Newest first. Every shipped change gets an entry and a version (see [docs/RULES.md](../docs/RULES.md)).
 Each version is tagged `vX.Y.Z` in git and published as a GitHub release.
 
+## 2.4.3 – 2026-12-23
+
+Közösség és egyén whole exam ("Vizsga"; the similarity check of the source file found 0 open hits).
+
+- **Question bank:** 464 new own questions (331 feleletvalasztos, 65 relacio, 51 rovid-valasz, 17 kifejtos) and 174 glossary
+  terms. Site chapter 1 stays the nonverbal chapter of the 2. ZH (plus 2 new kifejtos, `ke2-1-053`/`054`); note chapters 1–6
+  are site chapters 2–7 (`ke-2-…` to `ke-7-…`), note chapters 8–12 keep their numbers (`ke2-8-…` to `ke2-12-…`).
+- **Exam:** "Vizsga", 12 chapters, mock 50 min / 100 p: 32 feleletvalasztos, 8 relacio, 1 kifejtos (points and type split
+  are estimates). No date yet.
+- **Code:** an exam with `renumber: true` numbers chapters and sections in its own order, so they match its note.
+
 ## 2.4.2 – 2026-12-08
 
 Marketing 3. ZH (practice set for the ZH of 2026-12-09; the similarity check of the source file found no open hits, there is no original ZH item).

@@ -1,0 +1,921 @@
+[
+ {
+  "id": "ke-6-001",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "kifejtos",
+  "question": "Hasonlítsd össze a laboratóriumi, a terep- és a kvázi-kísérletet, és magyarázd meg a belső és a külső érvényességet!",
+  "points": 20,
+  "answer": [
+   "Labor: jó kontroll, reprodukálható, mesterséges helyzet",
+   "Terep: életszerű, gyengébb kontroll",
+   "Kvázi: a független változót nem a kutató manipulálja (etikai okból is)",
+   "Belső érvényesség: egyértelmű oksági következtetés",
+   "Külső érvényesség: általánosíthatóság"
+  ],
+  "explanation": "Három típus és két érvényesség.",
+  "source": "Jegyzet 5. fejezet · Ea3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-002",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM szerepel a dián a Milgram-kísérlet kritikájaként vagy pozitív hatásaként?",
+  "options": [
+   "magas a külső érvényessége, ezért eredményei bármely helyzetre általánosíthatók",
+   "laborkísérlet: alacsony a külső érvényessége",
+   "bár elvileg kiszállhat, a kísérletvezető nógatja a „tanárt”",
+   "hozzájárult a szociálpszichológiai kísérletek etikai dimenziójának fejlesztéséhez"
+  ],
+  "answer": "magas a külső érvényessége, ezért eredményei bármely helyzetre általánosíthatók",
+  "explanation": "Kritika: laborkísérlet → alacsony külső érvényesség, nem általánosítható; mintavételi hiba; nógatás. Pozitív hatás: megváltoztatta az engedelmességről és felelősségről való gondolkodást; az etikai dimenzió fejlődése.",
+  "source": "Jegyzet 5.1 · 3. EA, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-003",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM etikai kérdés a Milgram-kísérlettel kapcsolatban a dia szerint?",
+  "options": [
+   "a résztvevők túl kevés pénzt kaptak",
+   "elfogadhatatlan mértékű stressz (ideges nevetgélés, körmök karba mélyesztése)",
+   "csapás a kísérleti személy önértékelésére",
+   "visszaélés a tudomány tekintélyével"
+  ],
+  "answer": "a résztvevők túl kevés pénzt kaptak",
+  "explanation": "A dia három etikai problémája: elfogadhatatlan stressz, csapás az önértékelésre, visszaélés a tudomány tekintélyével.",
+  "source": "Jegyzet 5.1 · 3. EA, dia 4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-004",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Mi a szociálpszichológiai kísérletezés etikai dilemmája?",
+  "options": [
+   "a szabad tudományos vizsgálódás és az emberek méltósághoz és magánélethez való joga közötti feszültség",
+   "a belső és a külső érvényesség közötti választás",
+   "a labor- és terepkísérlet közötti választás",
+   "a korreláció és az okság közötti különbség"
+  ],
+  "answer": "a szabad tudományos vizsgálódás és az emberek méltósághoz és magánélethez való joga közötti feszültség",
+  "explanation": "„Mivel ártunk / használunk többet – ha elvégezzük a kísérletet, vagy ha nem?”",
+  "source": "Jegyzet 5.2 · 3. EA, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-005",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Mit mond a dia a megtévesztésről?",
+  "options": [
+   "tulajdonképpen hazugság",
+   "minden kísérletben kötelező",
+   "etikailag sosem probléma",
+   "a debriefing egyik formája"
+  ],
+  "answer": "tulajdonképpen hazugság",
+  "explanation": "Megtévesztés: „tulajdonképpen hazugság”. Kérdés: milyen vizsgálatokban szükséges feltétlenül, és mennyire megbocsátható?",
+  "source": "Jegyzet 5.2 · 3. EA, dia 6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-006",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM pszichés ártalom a dia felsorolásában?",
+  "options": [
+   "fájdalom",
+   "méltóság sérülése",
+   "unalom",
+   "szorongás"
+  ],
+  "answer": "fájdalom",
+  "explanation": "A fájdalom és a kellemetlenség fizikai ártalom. Pszichés: méltóság sérülése, unalom, szorongás, önismeret (!).",
+  "source": "Jegyzet 5.2 · 3. EA, dia 6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-007",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Mikor nem teljesíthető az informált beleegyezés (teljes tájékoztatás)?",
+  "options": [
+   "amikor a kísérlet valódi céljáról, hipotéziséről nem szabad beszámolni, mert befolyásolná a végkimenetelt",
+   "amikor a résztvevő nagykorú",
+   "amikor terepkísérletről van szó",
+   "soha"
+  ],
+  "answer": "amikor a kísérlet valódi céljáról, hipotéziséről nem szabad beszámolni, mert befolyásolná a végkimenetelt",
+  "explanation": "Ilyenkor megtévesztés kell. Témák: segítségnyújtás, faji vagy nemi előítélet, agresszió, konformitás.",
+  "source": "Jegyzet 5.2 · 3. EA, dia 9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-008",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM szerepel a dián olyan témaként, ahol megtévesztés kell?",
+  "options": [
+   "memória",
+   "segítségnyújtás",
+   "faji vagy nemi előítélet",
+   "konformitás"
+  ],
+  "answer": "memória",
+  "explanation": "A dia témái: segítségnyújtás, faji vagy nemi előítélet, agresszió, konformitás.",
+  "source": "Jegyzet 5.2 · 3. EA, dia 9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-009",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Mi a debriefing (lezáró beszélgetés)?",
+  "options": [
+   "a kísérletet KÖVETŐ eljárás, amelyben a résztvevők teljes és részletes tájékoztatást kapnak; megtévesztésnél fel kell tárni a valódi célt",
+   "a kísérlet ELŐTTI tájékoztatás az informált beleegyezés megszerzéséhez",
+   "az etikai bizottság engedélye",
+   "a kontrollcsoport kijelölése"
+  ],
+  "answer": "a kísérletet KÖVETŐ eljárás, amelyben a résztvevők teljes és részletes tájékoztatást kapnak; megtévesztésnél fel kell tárni a valódi célt",
+  "explanation": "Debriefing: a kísérlet utáni teljes tájékoztatás a tervezésről, célról, várható eredményekről. Az előzetes tájékoztatás az informált beleegyezés elve.",
+  "source": "Jegyzet 5.2, 5.3 · 3. EA, dia 8, 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-010",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a debriefing célja a dia szerint?",
+  "options": [
+   "a résztvevők informált beleegyezésének megszerzése a kísérlet előtt",
+   "a résztvevők egészségesen és jó érzésekkel távozzanak",
+   "a résztvevők tanuljanak valamit",
+   "kiderüljön, működött-e a fedőtörténet"
+  ],
+  "answer": "a résztvevők informált beleegyezésének megszerzése a kísérlet előtt",
+  "explanation": "A célok: jó érzésekkel távozzanak; tanuljanak (önmagukról, a pszichológiáról, az emberről); a kísérletezők is tanuljanak; működött-e a fedőtörténet.",
+  "source": "Jegyzet 5.3 · 3. EA, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-011",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Ki replikálta 2009-ben Milgram kísérletét a mai etikai elvek betartásával?",
+  "options": [
+   "Jerry Burger",
+   "Solomon Asch",
+   "Hannah Arendt",
+   "Rosenhan"
+  ],
+  "answer": "Jerry Burger",
+  "explanation": "Jerry Burger, 2009 – „Milgram reloaded”.",
+  "source": "Jegyzet 5.3 · 3. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-012",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM jellemezte Burger (2009) replikációját?",
+  "options": [
+   "a kísérlet 450 V-ig tartott",
+   "csak a pszichológiailag egészségesek vehettek részt",
+   "többször biztosították őket, hogy kiszállhatnak (és az 50 $-t megtarthatják)",
+   "a lezáró beszélgetés az igazsággal kezdődött"
+  ],
+  "answer": "a kísérlet 450 V-ig tartott",
+  "explanation": "Burgernél a kísérlet 150 V-ig tartott.",
+  "source": "Jegyzet 5.3 · 3. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-013",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "feleletvalasztos",
+  "question": "Burger (2009) replikációjában a résztvevők hány százaléka engedelmeskedett?",
+  "options": [
+   "70%",
+   "65%",
+   "25%",
+   "95%"
+  ],
+  "answer": "70%",
+  "explanation": "70% engedelmeskedett, nők csakúgy, mint férfiak. A dia hozzáteszi: „gyakorlatilag megegyezik Milgram nagyságrendjével (82%)”.",
+  "source": "Jegyzet 5.3 · 3. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-014",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "question": "Mi a szociálpszichológia legtömörebb meghatározása a dián?",
+  "options": [
+   "a társas viselkedés tudománya",
+   "az egyéni személyiség tudománya",
+   "a csoportok közgazdaságtana",
+   "a klinikai tesztek tudománya"
+  ],
+  "answer": "a társas viselkedés tudománya",
+  "explanation": "Kevésbé tömören: tudomány, amely azt vizsgálja, hogyan befolyásolják az egyén gondolatait, érzéseit és viselkedését más emberek (Allport, 1985).",
+  "source": "Jegyzet 5.4 · 3. EA, dia 15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-015",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "question": "Kinek a meghatározása: „tudomány, amely azt vizsgálja, hogy az egyén gondolatait, érzéseit és viselkedését hogyan befolyásolják más emberek”?",
+  "options": [
+   "Allport, 1985",
+   "Zajonc, 1965",
+   "Szokolszky",
+   "Higgins, 1997"
+  ],
+  "answer": "Allport, 1985",
+  "explanation": "A dia „Allport, 1985”-öt ír, keresztnév nélkül.",
+  "source": "Jegyzet 5.4 · 3. EA, dia 15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-016",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM igaz a dia szerint arról, mire jó / mire nem jó a szociálpszichológia?",
+  "options": [
+   "egyszer s mindenkorra megmondja, hogyan van a világ",
+   "tesztelhető (igazolható és/vagy cáfolható) hipotéziseket gyárt",
+   "nem egyszerű kézikönyv („life hack for dummies”)",
+   "több ismerettől önmagában nem lesz jobb az életünk, de ha jól használjuk, jobb lehet"
+  ],
+  "answer": "egyszer s mindenkorra megmondja, hogyan van a világ",
+  "explanation": "A dia szerint a szociálpszichológia NEM mondja meg egyszer s mindenkorra, hogyan van a világ.",
+  "source": "Jegyzet 5.4 · 3. EA, dia 16–17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-017",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Mi az empirikus tudomány?",
+  "options": [
+   "elsősorban a (közvetlen) érzékszervi tapasztalatból igyekszik következtetéseket levonni",
+   "tisztán logikai levezetésekre épül",
+   "csak kvalitatív módszereket használ",
+   "a józan észre alapoz"
+  ],
+  "answer": "elsősorban a (közvetlen) érzékszervi tapasztalatból igyekszik következtetéseket levonni",
+  "explanation": "Empirikus tudomány: (közvetlen) érzékszervi tapasztalatból von le következtetéseket; hipotéziseket gyárt és szisztematikusan tesztel.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-018",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Egy kutató azt vizsgálja, hogyan hat a háttérzaj erőssége a teszteredményekre: három csoportban különböző zajszintet állít be, és megméri a pontszámokat. Mi a független változó?",
+  "options": [
+   "a háttérzaj erőssége",
+   "a teszteredmény",
+   "a résztvevők életkora",
+   "a terem hőmérséklete"
+  ],
+  "answer": "a háttérzaj erőssége",
+  "explanation": "A független változót a kutató szisztematikusan befolyásolja (ok); a teszteredmény a függő változó (okozat, mérés); a többi tényezőt állandón kell tartani (külső változók).",
+  "source": "Jegyzet 5.5 · 3. EA, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-019",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Mit jelent a ceteris paribus?",
+  "options": [
+   "„egyébként azonos feltételek mellett”: minden más változatlansága mellett egyetlen független változót befolyásolunk",
+   "„a véletlen alapján”: az alanyokat véletlenszerűen soroljuk be",
+   "„a kontroll nélkül”",
+   "„a következmények súlyossága szerint”"
+  ],
+  "answer": "„egyébként azonos feltételek mellett”: minden más változatlansága mellett egyetlen független változót befolyásolunk",
+  "explanation": "Ceteris paribus: egyébként azonos feltételek mellett.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-020",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Mi a véletlen besorolás célja?",
+  "options": [
+   "az alanyok különbözőségéből eredő külső változók kontrollja",
+   "a független változó manipulálása",
+   "a külső érvényesség növelése",
+   "a megtévesztés elkerülése"
+  ],
+  "answer": "az alanyok különbözőségéből eredő külső változók kontrollja",
+  "explanation": "Véletlen besorolás: az alanyok ugyanolyan eséllyel kerülnek bármelyik kísérletváltozathoz.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-021",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Mit jelent egy kísérlet külső érvényessége?",
+  "options": [
+   "a kísérlet eredményei a kísérleti mintán, beállításon és helyzeten túl általánosíthatók",
+   "a kísérlet egyértelmű oksági információt hordoz",
+   "a külső változók állandók",
+   "a résztvevők nem tudják, hogy kísérletben vannak"
+  ],
+  "answer": "a kísérlet eredményei a kísérleti mintán, beállításon és helyzeten túl általánosíthatók",
+  "explanation": "Külső érvényesség = általánosíthatóság.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-022",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik kísérlettípus példája a dián Muzafer és Carolyn Sherif gyerekekkel végzett kísérlete?",
+  "options": [
+   "terepkísérlet",
+   "laborkísérlet",
+   "kvázi-kísérlet",
+   "korrelációs kutatás"
+  ],
+  "answer": "terepkísérlet",
+  "explanation": "Terepkísérlet. A laborkísérlet példái: Asch, Milgram.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-023",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik kísérlettípus példái a dián Asch és Milgram kísérletei?",
+  "options": [
+   "laborkísérlet",
+   "terepkísérlet",
+   "kvázi-kísérlet",
+   "kvalitatív esettanulmány"
+  ],
+  "answer": "laborkísérlet",
+  "explanation": "Laborkísérlet: mesterségesen behatárolt, imitált környezet.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-024",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik a laborkísérlet előnye a dia szerint?",
+  "options": [
+   "viszonylag könnyű kontrollálni a külső és a független változókat; könnyű reprodukálni",
+   "a résztvevők nem tudják, hogy kísérletben vesznek részt",
+   "magas a külső érvényessége",
+   "olcsó és bármikor alkalmazható etikai probléma esetén is"
+  ],
+  "answer": "viszonylag könnyű kontrollálni a külső és a független változókat; könnyű reprodukálni",
+  "explanation": "Hátránya: a helyzet mesterséges volta megváltoztathatja az eredményt; alacsony külső érvényesség, magas lehet az elvárásjellemzők hatása.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-025",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "question": "Miért alacsony a terepkísérletben az elvárásjellemzők hatása?",
+  "options": [
+   "mert az alanyok gyakran nem is tudják, hogy kísérletben vesznek részt",
+   "mert a kutató nem manipulál",
+   "mert laborban zajlik",
+   "mert nincs kontrollcsoport"
+  ],
+  "answer": "mert az alanyok gyakran nem is tudják, hogy kísérletben vesznek részt",
+  "explanation": "Terepkísérlet: természetes közeg, a résztvevők viselkedése jobb eséllyel követi a valós magatartást.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-026",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "question": "Mikor alkalmazható a dia szerint különösen a kvázi-kísérlet?",
+  "options": [
+   "ha a független változó manipulálása súlyos etikai problémát vetne fel",
+   "ha könnyű reprodukálni kell",
+   "ha a külső változókat pontosan kontrollálni kell",
+   "ha gyors és olcsó eredmény kell"
+  ],
+  "answer": "ha a független változó manipulálása súlyos etikai problémát vetne fel",
+  "explanation": "Hátránya: nagyon drága, hosszadalmas, nincs kontroll a külső tényezők felett – a megismétlés gyakorlatilag lehetetlen.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-027",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a terepkísérlet hátránya a dia szerint?",
+  "options": [
+   "a helyzet mesterséges volta megváltoztathatja az eredményt",
+   "nehezebben kontrollálhatók a külső tényezők",
+   "egyetlen független változó hatásának kimutatására kevésbé alkalmas",
+   "hosszabban tarthat, mert meg kell várni, amíg a feltételek előállnak"
+  ],
+  "answer": "a helyzet mesterséges volta megváltoztathatja az eredményt",
+  "explanation": "A mesterséges helyzet a LABORkísérlet hátránya.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 23–24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-028",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "feleletvalasztos",
+  "question": "Mit vizsgál a korrelációs kutatás?",
+  "options": [
+   "két (numerikus) változó együttjárását, illetve együtt-nem-járását",
+   "ok-okozati kapcsolatot manipulációval",
+   "a jelenségek egyediségét kontextusban",
+   "a résztvevők személyiségét projektív módon"
+  ],
+  "answer": "két (numerikus) változó együttjárását, illetve együtt-nem-járását",
+  "explanation": "Korrelációs kutatás: két változó együttjárása; a korrelációs együttható (r) előjele az irányt, nagysága a szorosságot mutatja.",
+  "source": "Jegyzet 5.7 · 3. EA, dia 27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-029",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "feleletvalasztos",
+  "question": "Mi okozza a dia szerint az aszfalt puhasága és a gutaütések száma közötti korrelációt?",
+  "options": [
+   "egy 3. tényező: a napsütés-hőség",
+   "az aszfalt kipárolgása mérgez",
+   "a gutaütések lágyítják az aszfaltot",
+   "teljesen véletlen"
+  ],
+  "answer": "egy 3. tényező: a napsütés-hőség",
+  "explanation": "Oksági kapcsolatra nem lehet csak úgy következtetni a korrelációból.",
+  "source": "Jegyzet 5.7 · 3. EA, dia 28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-030",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "feleletvalasztos",
+  "question": "Mit akarnak szemléltetni a Nicolas Cage-filmek és a medencébe fulladások, illetve a mozzarellafogyasztás és a mérnöki doktorátusok grafikonjai?",
+  "options": [
+   "a korreláció nem oksági kapcsolat",
+   "a belső érvényesség fontosságát",
+   "az elsőbbségi hatást",
+   "a kvalitatív kutatás előnyeit"
+  ],
+  "answer": "a korreláció nem oksági kapcsolat",
+  "explanation": "„Csak óvatosan a korrelációval!” – együtt mozgó, de oksági kapcsolatban nem álló adatsorok.",
+  "source": "Jegyzet 5.7 · 3. EA, dia 29–32",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-031",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 32. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az aszfalt puhasága és a gutaütések száma között korreláció van.",
+   "Az aszfalt kipárolgása mérgez."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: egy harmadik tényező (napsütés-hőség) okozza mindkettőt.",
+  "source": "Jegyzet 5.7 · 3. EA, dia 28",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-032",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 33. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A korrelációból nem lehet csak úgy oksági kapcsolatra következtetni.",
+   "Két változó együttjárását egy harmadik tényező is okozhatja."
+  ],
+  "answer": "A",
+  "explanation": "A dia aszfalt–gutaütés példája épp ezt mutatja.",
+  "source": "Jegyzet 5.7 · 3. EA, dia 28",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-033",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 34. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A belső érvényesség jellemzően a kísérleti kutatásban magasabb.",
+   "A kísérleti kutatás eredményei mindig általánosíthatók."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: az általánosíthatóság a külső érvényesség, és pl. a laborkísérleté alacsony.",
+  "source": "Jegyzet 5.5, 5.6 · 3. EA, dia 22–23",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-034",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "relacio",
+  "question": "Relációanalízis, 35. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A laborkísérletek külső érvényessége alacsony.",
+   "A laborkísérletben a független változót nem a kutató manipulálja."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: laborkísérletben a kutató manipulál (a kvázi-kísérletben nem).",
+  "source": "Jegyzet 5.6 · 3. EA, dia 23",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-035",
+  "chapter": 6,
+  "section": "6.8",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik HAMIS a Rorschach-tesztről a dia szerint?",
+  "options": [
+   "szociálpszichológiai teszt",
+   "10 ábra, részben színes, tengelyesen szimmetrikus tintapacák",
+   "csak kiképzett szakember veheti fel",
+   "definiálatlan az inger, de itt is vannak jellemző válaszok"
+  ],
+  "answer": "szociálpszichológiai teszt",
+  "explanation": "A dia szerint a Rorschach nem szociálpszichológiai, hanem klinikai teszt.",
+  "source": "Jegyzet 5.8 · 3. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-036",
+  "chapter": 6,
+  "section": "6.9",
+  "type": "feleletvalasztos",
+  "question": "Kinek a meghatározása: a kvalitatív kutatás „olyan eljárás, amely lehetővé teszi a jelenségek egyediségét megőrző, kontextusba ágyazott leírását és megértését”?",
+  "options": [
+   "Szokolszky",
+   "Allport",
+   "Babbie",
+   "Smith és Mackie"
+  ],
+  "answer": "Szokolszky",
+  "explanation": "Szokolszky meghatározása a 35. dián.",
+  "source": "Jegyzet 5.9 · 3. EA, dia 35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-037",
+  "chapter": 6,
+  "section": "6.9",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM igaz a kvalitatív kutatásra a dia szerint?",
+  "options": [
+   "reprezentatív mintákkal dolgozik",
+   "induktív kutatási stratégia",
+   "nagyobb hangsúly az interpretáción",
+   "életközeli helyzetekben végzett vizsgálatok"
+  ],
+  "answer": "reprezentatív mintákkal dolgozik",
+  "explanation": "A kvalitatív kutatás mintái nem reprezentatívak. Módszerek: megfigyelés, tartalomelemzés, élettörténeti elemzés, kvalitatív interjú, fókuszcsoport, esettanulmány.",
+  "source": "Jegyzet 5.9 · 3. EA, dia 35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-038",
+  "chapter": 6,
+  "section": "6.9",
+  "type": "feleletvalasztos",
+  "question": "Mi a kvalitatív módszerek hátránya a dia szerint?",
+  "options": [
+   "megbízhatóságuk és érvényességük kétséges: nem megismételhetők, olykor anekdotikusak, nem objektívek",
+   "túl drágák és túl gyorsak",
+   "nem adnak gazdag információt",
+   "nem vizsgálják a kontextust"
+  ],
+  "answer": "megbízhatóságuk és érvényességük kétséges: nem megismételhetők, olykor anekdotikusak, nem objektívek",
+  "explanation": "Előnyük: gazdag, mélyreható információ, egyedi helyzetek komplex megragadása, a kutatás kezdeti vagy utófázisában hasznos.",
+  "source": "Jegyzet 5.9 · 3. EA, dia 36",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-039",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Mi a kontrollcsoport?",
+  "options": [
+   "minden egyéb hatásnak kiteszik, a (vélt) független változó kivételével",
+   "minden hatásnak kiteszik, a független változót is beleértve",
+   "csak a független változónak teszik ki",
+   "a kísérletvezetők csoportja"
+  ],
+  "answer": "minden egyéb hatásnak kiteszik, a (vélt) független változó kivételével",
+  "explanation": "A kísérleti csoportot minden hatásnak kiteszik; a kontrollcsoportot a (vélt) független változó kivételével mindennek.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 37",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-040",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Mi az empirikus tudományok általános nehézsége az „Adatok vs. elméletek” dia szerint?",
+  "options": [
+   "véges számú adatot elvben mindig több elmélettel lehet magyarázni",
+   "az adatok mindig ellentmondanak egymásnak",
+   "egy elmélethez mindig csak egy adat tartozik",
+   "az elméleteket nem lehet tesztelni"
+  ],
+  "answer": "véges számú adatot elvben mindig több elmélettel lehet magyarázni",
+  "explanation": "Példa: ugyanazokra a kísérletekre született Zajonc motivációs drive-elmélete és Baron figyelmi elmélete.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-041",
+  "chapter": 6,
+  "section": "6.8",
+  "type": "rovid-valasz",
+  "question": "Egy kutató azt kéri a résztvevőktől, hogy fejezzenek be félbehagyott mondatokat (pl. „Az édesanyám…”), és a válaszokból következtet a személyiségükre. Melyik teszttípust használja?",
+  "answer": [
+   "fél-projektív teszt",
+   "félprojektív teszt",
+   "fél-projektív"
+  ],
+  "explanation": "Fél-projektív teszt: van némi kontextus, de aluldefiniált az inger (rajzértelmezés, mondatbefejezés, képrendezés).",
+  "source": "Jegyzet 5.8 · 3. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-042",
+  "chapter": 6,
+  "section": "6.3",
+  "type": "rovid-valasz",
+  "question": "A kísérlet végén a kutató leül a résztvevőkkel, elmondja, hogy valójában nem memóriát, hanem engedelmességet vizsgált, elmagyarázza a kísérlet célját és várható eredményeit, és megbizonyosodik róla, hogy mindenki jó érzésekkel távozik. Hogy hívják ezt az eljárást?",
+  "answer": [
+   "debriefing",
+   "lezáró beszélgetés"
+  ],
+  "explanation": "Debriefing (lezáró beszélgetés): a kísérlet utáni teljes tájékoztatás; megtévesztésnél a valódi cél feltárása.",
+  "source": "Jegyzet 5.3 · 3. EA, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-043",
+  "chapter": 6,
+  "section": "6.6",
+  "type": "rovid-valasz",
+  "question": "Egy kutatócsoport két iskola diákjait hasonlítja össze: az egyikben az önkormányzat döntése miatt bevezették a négynapos tanítási hetet, a másikban nem. A kutatók nem befolyásolták, melyik iskolában vezetik be. Milyen kísérlettípus ez?",
+  "answer": [
+   "kvázi-kísérlet",
+   "természetes kísérlet",
+   "kvázikísérlet",
+   "kvázi kísérlet"
+  ],
+  "explanation": "Kvázi- vagy természetes kísérlet: természetes közeg; a független változót nem a kutató manipulálja.",
+  "source": "Jegyzet 5.6 · 3. EA, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-044",
+  "chapter": 6,
+  "section": "6.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 36. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A debriefing a kísérlet utáni tájékoztatás.",
+   "A kvalitatív kutatás jellemzően induktív."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de nincs köztük oksági kapcsolat.",
+  "source": "Jegyzet 5. fejezet · Ea3",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-045",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik etikai alapelv kéri, hogy a résztvevő a döntését befolyásoló lényeges tudnivalókat előre megkapja?",
+  "options": [
+   "informált beleegyezés elve",
+   "minimális ártalom elve",
+   "személyiségi jogok elve",
+   "ceteris paribus elve"
+  ],
+  "answer": "informált beleegyezés elve",
+  "explanation": "A minimális ártalom az ártalmak korlátozását, a személyiségi jogok elve a jogok tiszteletét kéri.",
+  "source": "Jegyzet 5.2 · 3. EA, dia 8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-046",
+  "chapter": 6,
+  "section": "6.2",
+  "type": "feleletvalasztos",
+  "question": "Mit tehet az etikai bizottság egy kutatási tervvel a dia szerint?",
+  "options": [
+   "elutasíthatja, vagy a módosítását kérheti",
+   "csak tudomásul veheti",
+   "maga végzi el a kísérletet",
+   "csak a megjelent cikket vizsgálhatja"
+  ],
+  "answer": "elutasíthatja, vagy a módosítását kérheti",
+  "explanation": "Az intézményeknél bizottságok működnek; a szakmai keret pl. az MPT Etikai Kódexe.",
+  "source": "Jegyzet 5.2 · 3. EA, dia 7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-047",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "question": "Miben rejlik a dia szerint a különbség a szociálpszichológus és a mindennapi ember között?",
+  "options": [
+   "a módszerekben, nem a célokban",
+   "a célokban, nem a módszerekben",
+   "abban, hogy a hétköznapi ember nem figyel másokra",
+   "abban, hogy a kutató nem torzíthat"
+  ],
+  "answer": "a módszerekben, nem a célokban",
+  "explanation": "A próba-ZH is a 13. diát követi: a különbség a módszer.",
+  "source": "Jegyzet 5.4 · 3. EA, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-048",
+  "chapter": 6,
+  "section": "6.4",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM jellemzi a hétköznapi megismerést?",
+  "options": [
+   "elméletek empirikus tesztelése",
+   "pontatlan, szabályozatlan észlelés",
+   "túláltalánosítás",
+   "heurisztikák, automatikus folyamatok"
+  ],
+  "answer": "elméletek empirikus tesztelése",
+  "explanation": "A kritikai alapállás, az empirikus tesztelés és a szisztematikus feldolgozás a tudományos megismerésé.",
+  "source": "Jegyzet 5.4 · 3. EA, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-049",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "feleletvalasztos",
+  "question": "Egy kísérletben azt vizsgálják, javítja-e a mozgás a figyelmet: az egyik csoport sétál, a másik ül, utána mindenki figyelemtesztet ír. Mi a függő változó?",
+  "options": [
+   "a figyelemteszt pontszáma",
+   "az, hogy a résztvevő sétál-e vagy ül",
+   "a teszt helyszíne",
+   "a véletlen besorolás"
+  ],
+  "answer": "a figyelemteszt pontszáma",
+  "explanation": "Amit a kutató beállít (séta / ülés), az a független; amit mér, az a függő változó.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-6-050",
+  "chapter": 6,
+  "section": "6.5",
+  "type": "rovid-valasz",
+  "question": "Hogyan nevezzük azt a változót, amely potenciális hibaforrás, ezért az értékét a kísérlet minden változatában állandóan kell tartani?",
+  "answer": [
+   "külső változó",
+   "külső változó(k)",
+   "külső változók"
+  ],
+  "explanation": "A külső változót kontrolláljuk; a független változót manipuláljuk, a függőt mérjük.",
+  "source": "Jegyzet 5.5 · 3. EA, dia 21",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-051",
+  "chapter": 6,
+  "section": "6.7",
+  "type": "feleletvalasztos",
+  "question": "Két vizsgálatban r = −0,8, illetve r = +0,4. Melyik állítás helyes?",
+  "options": [
+   "az első kapcsolat szorosabb, csak fordított irányú",
+   "a második szorosabb, mert pozitív",
+   "az elsőben nincs kapcsolat, mert negatív",
+   "a két érték azt mutatja, melyik változó az ok"
+  ],
+  "answer": "az első kapcsolat szorosabb, csak fordított irányú",
+  "explanation": "Az előjel az irányt, az abszolút érték az együttjárás szorosságát adja; okságot egyik sem.",
+  "source": "Jegyzet 5.7 · 3. EA, dia 27",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-6-052",
+  "chapter": 6,
+  "section": "6.9",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM kvalitatív módszer a dia felsorolásában?",
+  "options": [
+   "laboratóriumi kísérlet",
+   "fókuszcsoport",
+   "tartalomelemzés",
+   "élettörténeti elemzés"
+  ],
+  "answer": "laboratóriumi kísérlet",
+  "explanation": "Kvalitatív: megfigyelés, tartalomelemzés, élettörténet, interjú, fókuszcsoport, esettanulmány.",
+  "source": "Jegyzet 5.9 · 3. EA, dia 34–36",
+  "official": false,
+  "difficulty": 2
+ }
+]

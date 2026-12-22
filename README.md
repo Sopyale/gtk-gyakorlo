@@ -111,7 +111,8 @@ from the sources.
 1. In `src/data/subjects.json`, set `"active": true` for the subject and fill in `chapters` and `exams`.
 2. Create `src/data/<subject-id>/` with `ch<N>.json` files and, if it has flashcards, a `glossary.json`. The code
    picks them up; without a glossary the Flashcardok and Párosító modes are hidden.
-3. For a new ZH, add an item with its chapter numbers to the `exams` list. A calculation ZH (Matematika) also gets
+3. For a new ZH, add an item with its chapter numbers to the `exams` list. An exam with `"renumber": true` shows its chapters and
+   sections numbered in the order of `subjects.json` (for a whole-subject exam whose data numbers differ from its note). A calculation ZH (Matematika) also gets
    `"mock": { "minutes", "perChapter" }`: the mock ZH then draws that many tasks from every chapter (task type);
    `"chapters": [1, …, 8]` in `mock` limits the draw to those task types.
    A ZH with its own question mix (e.g. Menedzsment: többszörös választás, párosítás, kifejtős) sets

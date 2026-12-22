@@ -1,0 +1,777 @@
+[
+ {
+  "id": "ke-2-001",
+  "chapter": 2,
+  "section": "2.1",
+  "type": "kifejtos",
+  "question": "Mi a selfdiszkrepancia-elmélet lényege (Higgins)? Melyik eltéréshez milyen fókusz és érzés tartozik?",
+  "points": 20,
+  "answer": [
+   "Aktuális, ideális és elvárt én",
+   "Aktuális–ideális eltérés: jutalom elmaradása, csalódottság, lehangoltság; promóciófókusz",
+   "Aktuális–elvárt eltérés: büntetés anticipációja, szorongás; prevenciófókusz",
+   "Ha az aktuális közel van a másik kettőhöz, pozitív érzelmek",
+   "Saját példa"
+  ],
+  "explanation": "Három én, két eltérés, két fókusz.",
+  "source": "Jegyzet 1. fejezet · Ea1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-002",
+  "chapter": 2,
+  "section": "2.2",
+  "type": "feleletvalasztos",
+  "question": "Mi jellemzi az I-t (megismerő én)?",
+  "options": [
+   "szubjektum, a tapasztalatok gyűjtője, aktív cselekvő – folyamat",
+   "objektum, az énről szerzett ismeretek összessége – struktúra",
+   "a self jövőbeli képe: célok + elérésük módja",
+   "a kidolgozott én-aspektusok száma és diverzitása"
+  ],
+  "answer": "szubjektum, a tapasztalatok gyűjtője, aktív cselekvő – folyamat",
+  "explanation": "I = megismerő én: szubjektum, aktív cselekvő, folyamat. A ME a megismert én: objektum, tartalom, struktúra.",
+  "source": "Jegyzet 1.2 · 1. EA, dia 17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-003",
+  "chapter": 2,
+  "section": "2.2",
+  "type": "feleletvalasztos",
+  "question": "Mi jellemzi a ME-t (megismert én)?",
+  "options": [
+   "objektum, tartalom: az énről szerzett ismeretek összessége – struktúra",
+   "szubjektum, aktív cselekvő – folyamat",
+   "az aktuális és az ideális én eltérése",
+   "a self határai a test határaival egyenlők"
+  ],
+  "answer": "objektum, tartalom: az énről szerzett ismeretek összessége – struktúra",
+  "explanation": "ME = megismert én: objektum, tartalom, struktúra.",
+  "source": "Jegyzet 1.2 · 1. EA, dia 17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-004",
+  "chapter": 2,
+  "section": "2.1",
+  "type": "feleletvalasztos",
+  "question": "Mikortól foglalkoztatja a self témája a kutatókat, és mikortól nőtt meg az érdeklődés iránta?",
+  "options": [
+   "az 1890-es évektől; fokozott érdeklődés az 1980–90-es évektől",
+   "az 1950-es évektől; fokozott érdeklődés a 2000-es évektől",
+   "az 1920-as évektől; fokozott érdeklődés az 1960-as évektől",
+   "a 2000-es évektől; azóta folyamatos"
+  ],
+  "answer": "az 1890-es évektől; fokozott érdeklődés az 1980–90-es évektől",
+  "explanation": "A self az 1890-es évektől foglalkoztatja a kutatókat; az 1980–90-es évektől fokozott az érdeklődés.",
+  "source": "Jegyzet 1.1 · 1. EA, dia 16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-005",
+  "chapter": 2,
+  "section": "2.3",
+  "type": "feleletvalasztos",
+  "question": "A self melyik szintjéhez tartozik a dia szerint a saját autónk?",
+  "options": [
+   "testi / fizikai",
+   "belső / spirituális",
+   "személyközi / társas",
+   "társadalmi"
+  ],
+  "answer": "testi / fizikai",
+  "explanation": "„A self határai a test határaival egyenlők” – de ide tartoznak a tulajdontárgyak, pl. az autó is.",
+  "source": "Jegyzet 1.3 · 1. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-006",
+  "chapter": 2,
+  "section": "2.3",
+  "type": "feleletvalasztos",
+  "question": "A self melyik szintjén jelennek meg az etnikai, nemi, vallási és életkori identitások?",
+  "options": [
+   "társadalmi self",
+   "személyközi / társas",
+   "belső / spirituális",
+   "testi / fizikai"
+  ],
+  "answer": "társadalmi self",
+  "explanation": "Társadalmi self: közösség vagy kultúra szintjén megjelenő társas identitások.",
+  "source": "Jegyzet 1.3 · 1. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-007",
+  "chapter": 2,
+  "section": "2.4",
+  "type": "feleletvalasztos",
+  "question": "Mi az én-komplexitás (Linville, 1985)?",
+  "options": [
+   "a különböző helyzetekre, szerepekre, kapcsolatokra kidolgozott én-aspektusok száma és diverzitása",
+   "a self jövőbeli képe",
+   "az aktuális én eltérése az elvárttól",
+   "énfogalmaink együttese"
+  ],
+  "answer": "a különböző helyzetekre, szerepekre, kapcsolatokra kidolgozott én-aspektusok száma és diverzitása",
+  "explanation": "Én-komplexitás (Linville, 1985): a kidolgozott én-aspektusok száma és diverzitása.",
+  "source": "Jegyzet 1.4 · 1. EA, dia 20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-008",
+  "chapter": 2,
+  "section": "2.4",
+  "type": "feleletvalasztos",
+  "question": "Mik a lehetséges selfek?",
+  "options": [
+   "a self jövőbeli képe: ami (még) nem jellemző, de lehet – célok + elérésük módja; általában pozitív",
+   "a self múltbeli állapotai, általában negatívak",
+   "a különböző szerepekre kidolgozott én-aspektusok",
+   "a másokkal való összehasonlítás eredményei"
+  ],
+  "answer": "a self jövőbeli képe: ami (még) nem jellemző, de lehet – célok + elérésük módja; általában pozitív",
+  "explanation": "Lehetséges selfek: az én jövőre vonatkozó összetevői, célok + elérésük módja; általában pozitívak.",
+  "source": "Jegyzet 1.4 · 1. EA, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-009",
+  "chapter": 2,
+  "section": "2.5",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM az önismeret (a self megismerésének) forrása a dia szerint?",
+  "options": [
+   "az állapotfüggő tanulás",
+   "saját viselkedésünk megfigyelése",
+   "saját érzéseink, gondolataink észlelése",
+   "társas visszajelzés, illetve társas összehasonlítás"
+  ],
+  "answer": "az állapotfüggő tanulás",
+  "explanation": "A négy forrás: saját viselkedés megfigyelése, saját érzések/gondolatok észlelése, társas visszajelzés, társas összehasonlítás. Az állapotfüggő tanulás az emlékezet témájához tartozik (1. GY).",
+  "source": "Jegyzet 1.5 · 1. EA, dia 22–23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-010",
+  "chapter": 2,
+  "section": "2.5",
+  "type": "feleletvalasztos",
+  "question": "Mikor fontos különösen az önismeretben saját viselkedésünk megfigyelése?",
+  "options": [
+   "ha a belső érzések gyengék vagy nem egyértelműek",
+   "ha nincs szilárdan kialakult véleményünk magunkról",
+   "ha a terület számunkra nem releváns",
+   "ha a környezet sokat dicsér minket"
+  ],
+  "answer": "ha a belső érzések gyengék vagy nem egyértelműek",
+  "explanation": "A saját viselkedés megfigyelése különösen akkor számít, ha a belső érzések gyengék vagy nem egyértelműek. (A társas visszajelzés számít főleg akkor, ha nincs szilárd véleményünk magunkról.)",
+  "source": "Jegyzet 1.5 · 1. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-011",
+  "chapter": 2,
+  "section": "2.5",
+  "type": "feleletvalasztos",
+  "question": "Mikor hat ránk főleg a társas visszajelzés (mások reakciói, értékelése)?",
+  "options": [
+   "ha nincs szilárdan kialakult véleményünk magunkról",
+   "ha a belső érzések nagyon erősek",
+   "ha felfelé hasonlítunk",
+   "csak gyerekkorban"
+  ],
+  "answer": "ha nincs szilárdan kialakult véleményünk magunkról",
+  "explanation": "Társas visszajelzés: mások reakcióinak, a selfről adott értékelésének hatása – főleg, ha nincs szilárdan kialakult véleményünk magunkról.",
+  "source": "Jegyzet 1.5 · 1. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-012",
+  "chapter": 2,
+  "section": "2.6",
+  "type": "feleletvalasztos",
+  "question": "Milyen összehasonlítás szolgálja a fejlődést?",
+  "options": [
+   "felfelé irányuló összehasonlítás",
+   "lefelé irányuló összehasonlítás",
+   "összehasonlítás kerülése",
+   "csak önmagunk korábbi állapotával való összevetés"
+  ],
+  "answer": "felfelé irányuló összehasonlítás",
+  "explanation": "A dia szerint a fejlődés célját a felfelé irányuló összehasonlítás szolgálja; a pozitív énképet a lefelé irányuló.",
+  "source": "Jegyzet 1.6 · 1. EA, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-013",
+  "chapter": 2,
+  "section": "2.6",
+  "type": "feleletvalasztos",
+  "question": "Ha a célunk a stabil énkép, milyen információt keresünk?",
+  "options": [
+   "olyat, amely megerősíti, amit már tudunk",
+   "olyat, amely a jó és a rossz vonásainkat is meghatározza",
+   "olyat, amely kedvező fényben tüntet fel",
+   "felfelé irányuló összehasonlítást"
+  ],
+  "answer": "olyat, amely megerősíti, amit már tudunk",
+  "explanation": "Stabil énkép: a meglévő tudást megerősítő információ.",
+  "source": "Jegyzet 1.6 · 1. EA, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-014",
+  "chapter": 2,
+  "section": "2.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik idézet kapcsolódik a Lake Wobegon-hatáshoz a dián?",
+  "options": [
+   "„where the women are strong, the men are good-looking, and all the children are above average”",
+   "„What am I really like?”",
+   "„So if it’s good, it’s Mr. Coffee. If it’s bad, it’s me.”",
+   "„Biztonságos… olyannak lenni, mint a többiek.”"
+  ],
+  "answer": "„where the women are strong, the men are good-looking, and all the children are above average”",
+  "explanation": "A Lake Wobegon-hatás diáján ez az idézet áll. A „What am I really like?” az önismeret ábrájáé, a „Mr. Coffee” az attribúció karikatúrájáé, a Zelig-idézet a konformitásé.",
+  "source": "Jegyzet 1.7 · 1. EA, dia 28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-015",
+  "chapter": 2,
+  "section": "2.8",
+  "type": "feleletvalasztos",
+  "question": "Mit mutattak a mellrákos betegekkel készült interjúk?",
+  "options": [
+   "többségük spontán módon nála rosszabb helyzetben lévőkhöz hasonlítja magát",
+   "többségük a nála jobb helyzetben lévőkhöz hasonlítja magát",
+   "többségük kerüli az összehasonlítást",
+   "többségük önértékelése nem változik"
+  ],
+  "answer": "többségük spontán módon nála rosszabb helyzetben lévőkhöz hasonlítja magát",
+  "explanation": "A dia példája: spontán lefelé irányuló összehasonlítás – itt megküzdési mechanizmusként.",
+  "source": "Jegyzet 1.8 · 1. EA, dia 29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-016",
+  "chapter": 2,
+  "section": "2.8",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a pozitív énkép fenntartására való motiváció hatása a dia szerint?",
+  "options": [
+   "A házastársak a saját háztartási hozzájárulásukat alábecsülik, összesítve 100% alá.",
+   "A pozitív tulajdonságok „jellemzőbbek” ránk.",
+   "Könnyebben emlékszünk a pozitív, selfreleváns információra.",
+   "Saját nevünk betűit pozitívabban értékeljük."
+  ],
+  "answer": "A házastársak a saját háztartási hozzájárulásukat alábecsülik, összesítve 100% alá.",
+  "explanation": "Fordítva: felülértékeljük saját háztartási tevékenységünket, a házastársak összesített hozzájárulása meghaladja a 100%-ot. Hatás még: illúziók a kontrollal és a jövővel kapcsolatban.",
+  "source": "Jegyzet 1.8 · 1. EA, dia 31",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-017",
+  "chapter": 2,
+  "section": "2.8",
+  "type": "feleletvalasztos",
+  "question": "Milyen önértékelés vezet a dia szerint könnyebben ellenségességhez?",
+  "options": [
+   "a magas, de törékeny (instabil, mesterségesen felnagyított)",
+   "az alacsony, de stabil",
+   "a pontos",
+   "a lefelé hasonlító"
+  ],
+  "answer": "a magas, de törékeny (instabil, mesterségesen felnagyított)",
+  "explanation": "„A magas, de instabil, mesterségesen felnagyított önértékelés veszélyes; ha magas, de törékeny, könnyebben vezet ellenségességhez.”",
+  "source": "Jegyzet 1.8 · 1. EA, dia 32",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-018",
+  "chapter": 2,
+  "section": "2.9",
+  "type": "feleletvalasztos",
+  "question": "Mit jelent a BIRG rövidítés?",
+  "options": [
+   "Basking in reflected glory",
+   "Being in relevant groups",
+   "Bias in responsibility guessing",
+   "Behaviour in real groups"
+  ],
+  "answer": "Basking in reflected glory",
+  "explanation": "BIRG = Basking in reflected glory: sütkérezés egy (közeli személy vagy) csoport sikerében.",
+  "source": "Jegyzet 1.9 · 1. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-019",
+  "chapter": 2,
+  "section": "2.9",
+  "type": "feleletvalasztos",
+  "question": "Mikor sütkérezünk egy hozzánk közel álló személy sikerében?",
+  "options": [
+   "ha az összehasonlítási dimenzió számunkra nem fontos, nem releváns",
+   "ha az összehasonlítási dimenzió számunkra nagyon releváns",
+   "ha a személy távol áll tőlünk",
+   "ha alacsony az önértékelésünk"
+  ],
+  "answer": "ha az összehasonlítási dimenzió számunkra nem fontos, nem releváns",
+  "explanation": "Ha a dimenzió nekünk nem releváns: sütkérezés (csoportnál BIRG). Ha releváns: nagyon szenvedünk.",
+  "source": "Jegyzet 1.9 · 1. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-020",
+  "chapter": 2,
+  "section": "2.9",
+  "type": "feleletvalasztos",
+  "question": "Melyik a „legjobb kombináció” mások sikerének hatásánál?",
+  "options": [
+   "a partnert olyan területen szárnyaljuk felül, ami nekünk fontos, de neki nem",
+   "a partner olyan területen szárnyal felül minket, ami nekünk fontos",
+   "mindketten ugyanazon a területen érünk el sikert",
+   "egyikünknek sem fontos a terület"
+  ],
+  "answer": "a partnert olyan területen szárnyaljuk felül, ami nekünk fontos, de neki nem",
+  "explanation": "A dia szerint a legjobb, ha a partnert olyan területen szárnyaljuk felül, ami nekünk fontos, de neki nem.",
+  "source": "Jegyzet 1.9 · 1. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-021",
+  "chapter": 2,
+  "section": "2.9",
+  "type": "feleletvalasztos",
+  "question": "Melyik két dimenzió számít abban, hogyan hat ránk egy másik ember sikere?",
+  "options": [
+   "a személyközi közelség és a terület relevanciája",
+   "az életkor és a nem",
+   "a siker nagysága és időpontja",
+   "az önértékelés és a motiváció"
+  ],
+  "answer": "a személyközi közelség és a terület relevanciája",
+  "explanation": "A dia két dimenziója: személyközi közelség és a terület relevanciája.",
+  "source": "Jegyzet 1.9 · 1. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-022",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "feleletvalasztos",
+  "question": "Ki dolgozta ki a selfdiszkrepancia-elméletet?",
+  "options": [
+   "Higgins (1997)",
+   "Linville (1985)",
+   "William James (1890)",
+   "Walster (1966)"
+  ],
+  "answer": "Higgins (1997)",
+  "explanation": "Selfdiszkrepancia-elmélet: Higgins, 1997.",
+  "source": "Jegyzet 1.10 · 1. EA, dia 35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-023",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "feleletvalasztos",
+  "question": "Melyik fókusz kapcsolódik az ideális énhez?",
+  "options": [
+   "promóciófókusz – jutalom elérése",
+   "prevenciófókusz – büntetés elkerülése",
+   "kontrollfókusz",
+   "önkiszolgáló fókusz"
+  ],
+  "answer": "promóciófókusz – jutalom elérése",
+  "explanation": "Ideális én ↔ „jó lenne” ↔ promóció; elvárt én ↔ „kell” ↔ prevenció.",
+  "source": "Jegyzet 1.10 · 1. EA, dia 36–38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-024",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "feleletvalasztos",
+  "question": "Mi az aktuális–elvárt diszkrepancia lényege?",
+  "options": [
+   "a büntetés anticipációja",
+   "a jutalom elmaradása",
+   "a felfelé irányuló összehasonlítás",
+   "a sütkérezés mások sikerében"
+  ],
+  "answer": "a büntetés anticipációja",
+  "explanation": "Aktuális–elvárt: büntetés anticipációja, prevenciófókusz, szorongás. Aktuális–ideális: jutalom elmaradása.",
+  "source": "Jegyzet 1.10 · 1. EA, dia 37–38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-025",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "feleletvalasztos",
+  "question": "Mikor élünk át pozitív érzelmeket Higgins szerint?",
+  "options": [
+   "ha az aktuális én közel van az ideálishoz és az elvárthoz",
+   "ha az ideális én távol van az elvárttól",
+   "ha az aktuális én meghaladja az ideálist",
+   "ha nincs elvárt énünk"
+  ],
+  "answer": "ha az aktuális én közel van az ideálishoz és az elvárthoz",
+  "explanation": "„Pozitív érzelmeket akkor élünk át, ha az aktuális én közel van az ideálishoz és az elvárthoz.”",
+  "source": "Jegyzet 1.10 · 1. EA, dia 36",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-026",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "feleletvalasztos",
+  "question": "Ha az elvárt én nem sikerül, mi következik a dia táblázata szerint?",
+  "options": [
+   "rosszallás → prevenciófókusz",
+   "szomorúság → promóciófókusz",
+   "sütkérezés → BIRG",
+   "pozitív érzelmek"
+  ],
+  "answer": "rosszallás → prevenciófókusz",
+  "explanation": "Elvárt én: feladatok, felelősség; ha nem sikerül: rosszallás → prevenciófókusz. Ideális én: ha nem sikerül, szomorúság (promóciófókusz).",
+  "source": "Jegyzet 1.10 · 1. EA, dia 36",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-027",
+  "chapter": 2,
+  "section": "2.11",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM szerepel a dián a „Hasznos dolog a self?” kérdésre adott válaszok között?",
+  "options": [
+   "Megszünteti a társas összehasonlítás szükségességét.",
+   "Stabil és áttekinthető tudást ad saját magunkról.",
+   "Bejósolhatóbbá és kezelhetőbbé teszi a másokkal való érintkezést.",
+   "Segít rendszerezni a magunkról szóló társas információt → alkalmazkodás a csoporthoz."
+  ],
+  "answer": "Megszünteti a társas összehasonlítás szükségességét.",
+  "explanation": "A dia még: segíti az együttműködést és mások viselkedésének megértését. A társas összehasonlítás megszüntetése nincs a dián.",
+  "source": "Jegyzet 1.11 · 1. EA, dia 39",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-028",
+  "chapter": 2,
+  "section": "2.9",
+  "type": "relacio",
+  "question": "Relációanalízis, 7. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Ha egy közeli barátunk egy számunkra fontos területen ér el sikert, nagyon szenvedünk.",
+   "Ilyenkor az összehasonlítási dimenzió számunkra releváns."
+  ],
+  "answer": "A",
+  "explanation": "A dia szerint épp a dimenzió relevanciája miatt szenvedünk (ha nem releváns, sütkérezünk).",
+  "source": "Jegyzet 1.9 · 1. EA, dia 33",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-029",
+  "chapter": 2,
+  "section": "2.4",
+  "type": "relacio",
+  "question": "Relációanalízis, 8. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A komplexebb self védettebbé tesz.",
+   "A komplexebb selfet egyszerűbb és olcsóbb működtetni."
+  ],
+  "answer": "C",
+  "explanation": "Az első rész igaz; a második hamis: a komplexebb selfet bonyolultabb, költségesebb, fárasztóbb működtetni.",
+  "source": "Jegyzet 1.4 · 1. EA, dia 20",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-030",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "relacio",
+  "question": "Relációanalízis, 9. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az aktuális–ideális diszkrepancia prevenciófókusszal jár.",
+   "A jutalom elmaradását jelenti."
+  ],
+  "answer": "D",
+  "explanation": "Az első rész hamis (az aktuális–ideális eltérés promóciófókuszú); a második igaz.",
+  "source": "Jegyzet 1.10 · 1. EA, dia 37–38",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-031",
+  "chapter": 2,
+  "section": "2.6",
+  "type": "relacio",
+  "question": "Relációanalízis, 10. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az alacsony önértékelésűek inkább lefelé hasonlítanak.",
+   "A lefelé irányuló összehasonlítás a fejlődést szolgálja."
+  ],
+  "answer": "C",
+  "explanation": "Az első rész igaz; a második hamis: a fejlődést a felfelé irányuló összehasonlítás szolgálja, a lefelé irányuló a pozitív énképet.",
+  "source": "Jegyzet 1.6, 1.8 · 1. EA, dia 25, 29",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-032",
+  "chapter": 2,
+  "section": "2.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 11. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A Lake Wobegon-hatás énvédő mechanizmus.",
+   "Az alacsony önértékelésűek inkább felfelé hasonlítanak."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis (lefelé hasonlítanak).",
+  "source": "Jegyzet 1.7, 1.8 · 1. EA, dia 28–29",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-033",
+  "chapter": 2,
+  "section": "2.9",
+  "type": "rovid-valasz",
+  "question": "Anna legjobb barátnője megnyert egy országos zongoraversenyt. Anna soha nem zongorázott, és a zene sem érdekli különösebben, mégis büszkén meséli mindenkinek, hogy „a legjobb barátnője a bajnok”, és szinte úgy érzi, mintha az ő sikere is lenne.",
+  "answer": [
+   "sütkérezés",
+   "BIRG",
+   "Basking in reflected glory",
+   "sütkérezés mások sikerében",
+   "sütkérezés a sikerben"
+  ],
+  "explanation": "Közeli személy sikere egy számunkra nem releváns területen → sütkérezünk a sikerében; csoporttal hasonló hatás: BIRG (Basking in reflected glory).",
+  "source": "Jegyzet 1.9 · 1. EA, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-034",
+  "chapter": 2,
+  "section": "2.7",
+  "type": "rovid-valasz",
+  "question": "Egy szemináriumi csoportban mindenki kitölt egy kérdőívet: „Hallgatótársaihoz képest Ön mennyire megbízható, kreatív, kedves?” A kiértékelésnél kiderül, hogy a csoport szinte minden tagja átlag feletti értéket adott magának.",
+  "answer": [
+   "Lake Wobegon-hatás",
+   "Lake Wobegon hatás",
+   "Lake Wobegon",
+   "LW-hatás"
+  ],
+  "explanation": "Jobbak vagyunk az átlagnál – vagyis átlagosak vagyunk abban, hogy az átlagnál jobbnak gondoljuk magunkat (énvédő mechanizmus).",
+  "source": "Jegyzet 1.7 · 1. EA, dia 26–28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-035",
+  "chapter": 2,
+  "section": "2.10",
+  "type": "rovid-valasz",
+  "question": "Réka szülei mindig azt várták, hogy jogász legyen, ő azonban grafikus lett. Gyakran szorong, lelkiismeret-furdalása van, és ideges, ha a szüleivel találkozik, mert úgy érzi, nem lett olyan, amilyennek lennie kellene. Melyik elmélet (a dia terminusával) írja le ezt?",
+  "answer": [
+   "selfdiszkrepancia-elmélet",
+   "selfdiszkrepancia",
+   "aktuális-elvárt diszkrepancia",
+   "self-diszkrepancia",
+   "én-diszkrepancia",
+   "aktuális–elvárt eltérés"
+  ],
+  "explanation": "Aktuális–elvárt diszkrepancia (Higgins, 1997): a büntetés anticipációja, prevenciófókusz → szorongás, lelkiismeret-furdalás, idegesség.",
+  "source": "Jegyzet 1.10 · 1. EA, dia 35–38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-036",
+  "chapter": 2,
+  "section": "2.8",
+  "type": "rovid-valasz",
+  "question": "Egy súlyos betegséggel kezelt beteg az interjúban magától azt mondja: „Még szerencsés vagyok, a szobatársam sokkal rosszabb állapotban van.” Milyen összehasonlítást végez (2–3 szó)?",
+  "answer": [
+   "lefelé irányuló összehasonlítás",
+   "lefelé irányuló társas összehasonlítás",
+   "lefelé hasonlítás",
+   "lefelé irányuló"
+  ],
+  "explanation": "Spontán lefelé irányuló összehasonlítás, itt megküzdési mechanizmusként (vö. a mellrákos betegek interjúi).",
+  "source": "Jegyzet 1.8 · 1. EA, dia 29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-037",
+  "chapter": 2,
+  "section": "2.5",
+  "type": "rovid-valasz",
+  "question": "Dávid nem tudja eldönteni, jó vezető-e. Mivel nincs szilárd véleménye magáról, megkérdezi a csapattársait, és az ő értékelésük alapján alakítja ki a képét. Az önismeret melyik forrását használja?",
+  "answer": [
+   "társas visszajelzés",
+   "mások reakciói",
+   "társas visszajelzések"
+  ],
+  "explanation": "Társas visszajelzés: mások reakcióinak, értékelésének hatása – főleg, ha nincs szilárdan kialakult véleményünk magunkról.",
+  "source": "Jegyzet 1.5 · 1. EA, dia 22–23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-038",
+  "chapter": 2,
+  "section": "2.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 12. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az én-komplexitás a kidolgozott én-aspektusok számát és változatosságát jelenti.",
+   "Az ideális énhez promóciófókusz kapcsolódik."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de két külön elmélet fogalma.",
+  "source": "Jegyzet 1. fejezet · Ea1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-039",
+  "chapter": 2,
+  "section": "2.1",
+  "type": "feleletvalasztos",
+  "question": "Kinek a nevéhez fűződik a dia szerint a self kutatásának meghatározó műve, a The Principles of Psychology (1890)?",
+  "options": [
+   "William James",
+   "Robert Zajonc",
+   "Solomon Asch",
+   "E. Tory Higgins"
+  ],
+  "answer": "William James",
+  "explanation": "William James „The Consciousness of Self” fejezete vezette be a Me és I megkülönböztetését.",
+  "source": "Jegyzet 1.1 · 1. EA, dia 16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-040",
+  "chapter": 2,
+  "section": "2.1",
+  "type": "feleletvalasztos",
+  "question": "McGuire és Padawer-Singer (1976) szerint mi adja főként a spontán énképünket?",
+  "options": [
+   "a minket másoktól megkülönböztető jegyek",
+   "a másokkal közös tulajdonságaink",
+   "a szüleink elvárásai",
+   "kizárólag a testi adottságaink"
+  ],
+  "answer": "a minket másoktól megkülönböztető jegyek",
+  "explanation": "Gyakrabban említjük azt, amiben különbözünk másoktól; az énkép több identitásból állhat össze.",
+  "source": "Jegyzet 1.1 · 1. EA, dia 14–15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-041",
+  "chapter": 2,
+  "section": "2.1",
+  "type": "feleletvalasztos",
+  "question": "A „Ki vagyok én?” gyakorlatban valaki ezt írja: „Álmos vagyok.” Melyik válaszcsoportba tartozik a dia szerint?",
+  "options": [
+   "pillanatnyi jellemzők",
+   "személyiségjegyek",
+   "kapcsolati jellemzők",
+   "csoporttagság"
+  ],
+  "answer": "pillanatnyi jellemzők",
+  "explanation": "Az álmos, éhes pillanatnyi állapot; a „vki barátja vagyok” kapcsolati, az „ELTE-s diák vagyok” csoporttagság.",
+  "source": "Jegyzet 1.1 · 1. EA, dia 15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-042",
+  "chapter": 2,
+  "section": "2.5",
+  "type": "rovid-valasz",
+  "question": "Gábor minden reggel zabkását eszik, és ebből arra jut: „úgy látszik, szeretem a zabkását.” Az önismeret melyik forrását használja?",
+  "answer": [
+   "saját viselkedés megfigyelése",
+   "viselkedésünk megfigyelése",
+   "saját viselkedésének megfigyelése",
+   "önmegfigyelés"
+  ],
+  "explanation": "Ugyanúgy a viselkedésből következtet magára, ahogy másokról tennénk; ez különösen gyenge belső érzéseknél fontos.",
+  "source": "Jegyzet 1.5 · 1. EA, dia 22–23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-2-043",
+  "chapter": 2,
+  "section": "2.7",
+  "type": "feleletvalasztos",
+  "question": "Milyen tulajdonságnál erősebb a Lake Wobegon-hatás?",
+  "options": [
+   "kevésbé megfogható tulajdonságnál, pl. vezetőképesség",
+   "jól mérhető tulajdonságnál, pl. matematikai képesség",
+   "csak a testi tulajdonságoknál",
+   "csak olyannál, amit másoknál is ugyanúgy ismerünk"
+  ],
+  "answer": "kevésbé megfogható tulajdonságnál, pl. vezetőképesség",
+  "explanation": "Számít a tulajdonság megfoghatósága és a hozzáférés: a saját erkölcsi érzékünkhöz jobban hozzáférünk, mint a máséhoz.",
+  "source": "Jegyzet 1.7 · 1. EA, dia 28",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-2-044",
+  "chapter": 2,
+  "section": "2.8",
+  "type": "relacio",
+  "question": "Relációanalízis, 13. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Egy friss házaspár a saját válásának esélyét jellemzően kisebbnek hiszi, mint másokét.",
+   "Az emberek a negatív események esélyét magukra nézve rendszerint kisebbre becsülik, mint a társaikra."
+  ],
+  "answer": "A",
+  "explanation": "A pozitív eseményeket magunknál valószínűbbnek, a negatívakat kevésbé valószínűnek tartjuk.",
+  "source": "Jegyzet 1.8 · 1. EA, dia 30",
+  "official": false,
+  "difficulty": 3
+ }
+]

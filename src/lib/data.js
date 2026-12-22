@@ -16,9 +16,18 @@ export const getGlossary = (id) => bySubject(glossaryFiles, id);
 export const getScope = (subject, examId) => {
   const exam = subject.exams?.find((e) => e.id === examId && e.active);
   if (!exam) return null;
-  const chapters = subject.chapters.filter((c) => exam.chapters.includes(c.n));
+  // `renumber`: this exam counts its chapters in its own order (`no`), while `n` stays the data files' number.
+  const chapters = subject.chapters.filter((c) => exam.chapters.includes(c.n))
+    .map((c, i) => (exam.renumber ? { ...c, no: i + 1 } : c));
   return { ...subject, exam, chapters, path: `${subject.id}/${exam.id}`, title: `${subject.name}, ${exam.name}` };
 };
 const inScope = (scope, chapter) => scope.chapters.some((c) => c.n === chapter);
-export const scopeQuestions = (scope) => getQuestions(scope.id).filter((q) => inScope(scope, q.chapter));
-export const scopeGlossary = (scope) => getGlossary(scope.id).filter((g) => inScope(scope, +g.section.split('.')[0]));
+// Section numbers follow the exam's chapter numbers, so they match its note.
+const renumber = (scope, row, chapter) => {
+  const no = scope.chapters.find((c) => c.n === chapter).no;
+  return no ? { ...row, section: row.section.replace(/^\d+/, no) } : row;
+};
+export const scopeQuestions = (scope) => getQuestions(scope.id).filter((q) => inScope(scope, q.chapter))
+  .map((q) => renumber(scope, q, q.chapter));
+export const scopeGlossary = (scope) => getGlossary(scope.id).filter((g) => inScope(scope, +g.section.split('.')[0]))
+  .map((g) => renumber(scope, g, +g.section.split('.')[0]));

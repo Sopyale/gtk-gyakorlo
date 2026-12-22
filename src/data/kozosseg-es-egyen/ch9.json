@@ -1,0 +1,793 @@
+[
+ {
+  "id": "ke2-9-001",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "feleletvalasztos",
+  "question": "„A kerékpározás csökkenti a légszennyezést.” Az attitűd melyik aspektusát fejezi ki ez a mondat?",
+  "options": [
+   "kognitív",
+   "affektív",
+   "konatív",
+   "instrumentális"
+  ],
+  "answer": "kognitív",
+  "explanation": "Ismeret, hiedelem a tárgyról: kognitív aspektus.",
+  "source": "Jegyzet 9.1 · Ea7, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-002",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "feleletvalasztos",
+  "question": "Dóri azt mondja: „Jövő héttől biciklivel járok be.” Ez az attitűd melyik aspektusa?",
+  "options": [
+   "konatív (cselekvéses)",
+   "kognitív",
+   "affektív",
+   "szociális identitás"
+  ],
+  "answer": "konatív (cselekvéses)",
+  "explanation": "Viselkedési szándék: konatív.",
+  "source": "Jegyzet 9.1 · Ea7, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-003",
+  "chapter": 9,
+  "section": "9.1",
+  "type": "feleletvalasztos",
+  "question": "Melyik két tulajdonsággal jellemzi a diasor az attitűd értékelési dimenzióit?",
+  "options": [
+   "irány és intenzitás",
+   "érvényesség és megbízhatóság",
+   "motiváció és kapacitás",
+   "közelség és relevancia"
+  ],
+  "answer": "irány és intenzitás",
+  "explanation": "Az attitűdnek iránya (pozitív, semleges, negatív) és erőssége van.",
+  "source": "Jegyzet 9.1 · Ea7, dia 2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-9-004",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Mi a közvetlen attitűdmérés (önbeszámoló, megfigyelés) közös problémája?",
+  "options": [
+   "az őszinteséget feltételezi, pedig az emberek jó képet igyekeznek mutatni magukról",
+   "mindig reakcióidőt kell hozzá mérni",
+   "csak állatoknál alkalmazható",
+   "nem lehet vele az attitűd irányát megállapítani"
+  ],
+  "answer": "az őszinteséget feltételezi, pedig az emberek jó képet igyekeznek mutatni magukról",
+  "explanation": "Ez a megfigyelői paradoxon; az anonimitás sem old meg mindent.",
+  "source": "Jegyzet 9.2 · Ea7, dia 7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-005",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM közvetett attitűdmérési eljárás a diasor szerint?",
+  "options": [
+   "attitűdskálás közvélemény-kutatás",
+   "híres emberek életrajzának homályos részleteit kiegészíttető kérdések",
+   "a „hamis vezetékek” eljárás",
+   "az implicit asszociációs teszt"
+  ],
+  "answer": "attitűdskálás közvélemény-kutatás",
+  "explanation": "A skálás felmérés önbeszámoló, tehát közvetlen módszer.",
+  "source": "Jegyzet 9.2 · Ea7, dia 7–8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-006",
+  "chapter": 9,
+  "section": "9.2",
+  "type": "rovid-valasz",
+  "question": "A résztvevőket látszólag hazugságvizsgálóra kötik, ezért őszintébben válaszolnak, pedig a gép nem működik. Mi a neve az eljárásnak?",
+  "answer": [
+   "hamis vezetékek",
+   "hamis vezeték",
+   "bogus pipeline"
+  ],
+  "explanation": "A diasor „hamis vezetékek” néven említi a közvetett módszerek között.",
+  "source": "Jegyzet 9.2 · Ea7, dia 8",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-007",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "question": "Valaki azért visel egy egyesület jelvényét, mert így mutatja meg, hová tartozik és mit tart értéknek. Az attitűd melyik funkciója ez?",
+  "options": [
+   "szociális identitás",
+   "ismereti",
+   "instrumentális",
+   "elhárító reakcióidő"
+  ],
+  "answer": "szociális identitás",
+  "explanation": "Az attitűddel azonosulunk referenciacsoportokkal, kifejezzük értékeinket, énképünket.",
+  "source": "Jegyzet 9.3 · Ea7, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-008",
+  "chapter": 9,
+  "section": "9.3",
+  "type": "feleletvalasztos",
+  "question": "„Ha tudom, hogy szeretem a túrós rétest, a pékségben nem kell hosszan gondolkodnom.” Melyik funkció ez leginkább?",
+  "options": [
+   "ismereti: gyors, heurisztikus eligazodás",
+   "szociális identitás",
+   "a megismerési szükséglet csökkentése",
+   "értékelő kondicionálás"
+  ],
+  "answer": "ismereti: gyors, heurisztikus eligazodás",
+  "explanation": "Az attitűd segít gyorsan felmérni a környezetet.",
+  "source": "Jegyzet 9.3 · Ea7, dia 9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-009",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "feleletvalasztos",
+  "question": "Az egyensúly-modellben a személy kedveli a barátját (+), elutasítja a dohányzást (−), a barátja viszont dohányzik (+). Milyen a helyzet?",
+  "options": [
+   "instabil, valamelyik viszony meg fog változni",
+   "egyensúlyi, nincs feszültség",
+   "egyensúlyi, mert két pozitív kapcsolat van benne",
+   "nem értelmezhető három elemmel"
+  ],
+  "answer": "instabil, valamelyik viszony meg fog változni",
+  "explanation": "Az előjelek szorzata negatív, ez feszültséget okoz.",
+  "source": "Jegyzet 9.4 · Ea7, dia 12–13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-010",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik előjel-hármas jelent egyensúlyt (személy–T1, személy–T2, T1–T2)?",
+  "options": [
+   "− − +",
+   "+ − +",
+   "+ + −",
+   "− − −"
+  ],
+  "answer": "− − +",
+  "explanation": "A három előjel szorzata pozitív: (−)·(−)·(+).",
+  "source": "Jegyzet 9.4 · Ea7, dia 12",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-011",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM szerepel a meggyőzés céljai között?",
+  "options": [
+   "az ember személyiségtípusának megváltoztatása",
+   "egy attitűd intenzitásának változtatása",
+   "egy attitűd irányának megváltoztatása",
+   "egy új attitűd kialakítása"
+  ],
+  "answer": "az ember személyiségtípusának megváltoztatása",
+  "explanation": "A meggyőzés az attitűdöt célozza, nem a személyiségtípust.",
+  "source": "Jegyzet 9.5 · Ea7, dia 17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-012",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "feleletvalasztos",
+  "question": "Egy cég új üdítőjét csak vidám zenével és mosolygó arcokkal együtt mutatja, érvek nélkül, és a nézők megkedvelik. Melyik folyamat ez?",
+  "options": [
+   "értékelő kondicionálás (affektív út)",
+   "szisztematikus feldolgozás",
+   "beoltás",
+   "kognitív disszonancia redukciója"
+  ],
+  "answer": "értékelő kondicionálás (affektív út)",
+  "explanation": "A semleges tárgyat pozitív kontextusba helyezik, a pozitív érzés átkerül rá.",
+  "source": "Jegyzet 9.5 · Ea7, dia 19–20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-013",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik jellemző a szisztematikus feldolgozásra?",
+  "options": [
+   "lassú, sok kapacitást igényel, erős és tartós attitűdváltozást hoz",
+   "gyors, ökölszabályokra épül, sekély változást hoz",
+   "kizárólag a forrás vonzerejétől függ",
+   "csak pozitív hangulatban lehetséges"
+  ],
+  "answer": "lassú, sok kapacitást igényel, erős és tartós attitűdváltozást hoz",
+  "explanation": "A gyors, ökölszabályos út a heurisztikus.",
+  "source": "Jegyzet 9.6 · Ea7, dia 21–22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-014",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "feleletvalasztos",
+  "question": "„Ezt a fogkrémet fehér köpenyes fogorvos ajánlja, tehát biztosan jó.” Melyik heurisztika működik?",
+  "options": [
+   "szakértői",
+   "ismerősségi",
+   "üzenethosszúság",
+   "objektivitás"
+  ],
+  "answer": "szakértői",
+  "explanation": "A szakértőség jele (köpeny, cím) elég, az érveket nem vizsgáljuk.",
+  "source": "Jegyzet 9.6 · Ea7, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-015",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "feleletvalasztos",
+  "question": "Egy pincér megismétli a vendég rendelését, és nagyobb borravalót kap. Melyik heurisztikához sorolja ezt a diasor?",
+  "options": [
+   "vonzerő",
+   "ismerősségi",
+   "szakértői",
+   "ár-heurisztika"
+  ],
+  "answer": "vonzerő",
+  "explanation": "Kedveljük, aki finoman utánoz minket; a kedvelés pedig meggyőz.",
+  "source": "Jegyzet 9.6 · Ea7, dia 23–24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-016",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "feleletvalasztos",
+  "question": "Egy dalt a rádió hetekig játszik, és egyre többen megkedvelik. Melyik hatás ez?",
+  "options": [
+   "ismerősségi heurisztika, puszta kitettség",
+   "kontraszthatás",
+   "bumerángeffektus",
+   "becsapott ajtó"
+  ],
+  "answer": "ismerősségi heurisztika, puszta kitettség",
+  "explanation": "Amit gyakran látunk vagy hallunk, rokonszenvesebb lesz.",
+  "source": "Jegyzet 9.6 · Ea7, dia 23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-017",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "relacio",
+  "question": "Relációanalízis, 55. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A heurisztikák használata minden helyzetben irracionális.",
+   "Ha a döntés alapos átgondolásának költsége nagyobb, mint a rossz döntés várható vesztesége, nem érdemes szisztematikusan feldolgozni."
+  ],
+  "answer": "D",
+  "explanation": "Az első hamis: a heurisztikáknak van alapja; a második igaz.",
+  "source": "Jegyzet 9.6 · Ea7, dia 26",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-018",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "feleletvalasztos",
+  "question": "Mi a helyes sorrendje a szisztematikus feldolgozás lépéseinek?",
+  "options": [
+   "figyelem → megértés → reagálás, elaboráció → elfogadás vagy elutasítás",
+   "megértés → figyelem → elfogadás → elaboráció",
+   "elaboráció → figyelem → megértés → elfogadás",
+   "figyelem → elfogadás → megértés → elaboráció"
+  ],
+  "answer": "figyelem → megértés → reagálás, elaboráció → elfogadás vagy elutasítás",
+  "explanation": "Előbb figyelni, majd érteni, aztán kidolgozni, végül dönteni kell.",
+  "source": "Jegyzet 9.7 · Ea7, dia 27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-019",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik motiváló tényező a szisztematikus feldolgozásra, és nem kapacitásbeli?",
+  "options": [
+   "a személyes érintettség",
+   "az előzetes tudás",
+   "a koncentrálás lehetősége",
+   "a feldolgozási képesség"
+  ],
+  "answer": "a személyes érintettség",
+  "explanation": "Motiváció: pontosság, érintettség, ellentmondó információk. A többi a kapacitáshoz tartozik.",
+  "source": "Jegyzet 9.7 · Ea7, dia 28–30",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-020",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "feleletvalasztos",
+  "question": "Egy egészségkampány a dohányzás rémes következményeit mutatja, de nem mond semmit a leszokás módjáról. Mi várható a diasor szerint?",
+  "options": [
+   "a túl erős félelem védekező elkerülést vált ki",
+   "biztosan tartós attitűdváltozás",
+   "a nézők pozitív hangulatban heurisztikusan döntenek",
+   "a nézők előzetes tudása megszűnik"
+  ],
+  "answer": "a túl erős félelem védekező elkerülést vált ki",
+  "explanation": "Recept: mérsékelt ijesztés és kivitelezhető megoldási javaslat együtt.",
+  "source": "Jegyzet 9.7 · Ea7, dia 32",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-021",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "feleletvalasztos",
+  "question": "Milyen hatása van a pozitív érzelmeknek a feldolgozásra?",
+  "options": [
+   "megnehezítik a szisztematikus feldolgozást, az egyszerű heurisztikák működnek",
+   "elősegítik a bonyolult logikai érvek mérlegelését",
+   "nincs semmilyen hatásuk",
+   "csak a koffein hatását erősítik"
+  ],
+  "answer": "megnehezítik a szisztematikus feldolgozást, az egyszerű heurisztikák működnek",
+  "explanation": "A jó hangulat előnyös környezetet jelez, nem kényszerít alapos gondolkodásra.",
+  "source": "Jegyzet 9.7 · Ea7, dia 31",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-022",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "feleletvalasztos",
+  "question": "Mi történhet, ha egy gyenge érvekkel operáló reklámot a néző szisztematikusan dolgoz fel?",
+  "options": [
+   "a várttal ellentétes hatás (bumerángeffektus)",
+   "biztos meggyőzés, mert figyel",
+   "a néző a forrás vonzereje alapján dönt",
+   "nem jön létre semmilyen feldolgozás"
+  ],
+  "answer": "a várttal ellentétes hatás (bumerángeffektus)",
+  "explanation": "Az alapos vizsgálat leleplezi a gyenge érveket, a manipuláció visszaüt.",
+  "source": "Jegyzet 9.7 · Ea7, dia 35",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-023",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "rovid-valasz",
+  "question": "McGuire szerint az attitűd ellenállóbbá tehető, ha az ember előre találkozik egy gyengébb támadással. Mi ennek a neve?",
+  "answer": [
+   "beoltás",
+   "inoculation",
+   "beoltás (inoculation)",
+   "attitűdbeoltás"
+  ],
+  "explanation": "Az előzetes támadás „beoltja” az attitűdöt.",
+  "source": "Jegyzet 9.7 · Ea7, dia 36",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-024",
+  "chapter": 9,
+  "section": "9.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 56. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A „csak ma, csak most” ajánlatok a felületes feldolgozásra építenek.",
+   "Az időszorítás megakadályozza, hogy alternatívákat és további információkat gyűjtsünk."
+  ],
+  "answer": "A",
+  "explanation": "Kevés idő mellett nincs kapacitás a szisztematikus mérlegelésre.",
+  "source": "Jegyzet 9.7 · Ea7, dia 34",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-025",
+  "chapter": 9,
+  "section": "9.8",
+  "type": "feleletvalasztos",
+  "question": "Egy önkéntes először csak egy matricát kér kitenni az ablakra, két héttel később nagy táblát a kertbe. Melyik technika ez?",
+  "options": [
+   "ajtóba tett láb",
+   "becsapott ajtó",
+   "alacsony labda",
+   "beoltás"
+  ],
+  "answer": "ajtóba tett láb",
+  "explanation": "Kis kérés teljesítése után jön a nagy: fokozatos elköteleződés.",
+  "source": "Jegyzet 9.8 · Ea7, dia 39",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-026",
+  "chapter": 9,
+  "section": "9.8",
+  "type": "feleletvalasztos",
+  "question": "Mi szükséges ahhoz, hogy az ajtóba tett láb technika működjön?",
+  "options": [
+   "az első kérés teljesítése önkéntesnek érződjön",
+   "az első kérést kényszerrel teljesíttessék",
+   "az első kérés irreálisan nagy legyen",
+   "a célszemély alaposan ismerje és súlyosnak tartsa a következményeket"
+  ],
+  "answer": "az első kérés teljesítése önkéntesnek érződjön",
+  "explanation": "Kényszernél nincs elköteleződés; a túl nagy kérést elutasítják; komoly következmény alapos mérlegelést indít.",
+  "source": "Jegyzet 9.8 · Ea7, dia 39",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-027",
+  "chapter": 9,
+  "section": "9.8",
+  "type": "feleletvalasztos",
+  "question": "A diasor szerint melyik állítás igaz a cselekvés és az attitűd kapcsolatáról?",
+  "options": [
+   "a saját cselekedeteink is megváltoztathatják az attitűdjeinket",
+   "csak az attitűd hathat a cselekvésre, fordítva nem",
+   "akinek ártunk, azt utána jobban megszeretjük",
+   "a kényszerített mosolygásnak nem lehet semmi hatása"
+  ],
+  "answer": "a saját cselekedeteink is megváltoztathatják az attitűdjeinket",
+  "explanation": "Akinek segítünk, megkedveljük; akit megbántunk, iránta ellenszenvet érzünk.",
+  "source": "Jegyzet 9.8 · Ea7, dia 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-028",
+  "chapter": 9,
+  "section": "9.9",
+  "type": "feleletvalasztos",
+  "question": "Festinger és Carlsmith (1959) kísérletében ki értékelte utólag élvezetesebbnek az unalmas feladatot?",
+  "options": [
+   "aki 1 dollárt kapott a valótlan állításért",
+   "aki 20 dollárt kapott",
+   "a kontrollcsoport, amelyet nem kértek meg semmire",
+   "mindhárom csoport egyformán"
+  ],
+  "answer": "aki 1 dollárt kapott a valótlan állításért",
+  "explanation": "A kis jutalom nem indokolta a hazugságot, ezért a vélemény változott meg.",
+  "source": "Jegyzet 9.9 · Ea7, dia 40",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-029",
+  "chapter": 9,
+  "section": "9.9",
+  "type": "feleletvalasztos",
+  "question": "Hogyan magyarázza Bem önészlelés-elmélete az 1 dollárosok válaszát?",
+  "options": [
+   "saját viselkedésükből következtettek: ennyiért nem hazudtam volna, tehát élveznem kellett",
+   "belső feszültséget éreztek, amit meg akartak szüntetni",
+   "a kísérletvezető vonzereje győzte meg őket",
+   "a feladatot kondicionálás tette kellemessé"
+  ],
+  "answer": "saját viselkedésükből következtettek: ennyiért nem hazudtam volna, tehát élveznem kellett",
+  "explanation": "Bem szerint úgy magyarázzuk magunkat, mint másokat; a feszültség Festinger magyarázata.",
+  "source": "Jegyzet 9.9 · Ea7, dia 41",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-030",
+  "chapter": 9,
+  "section": "9.9",
+  "type": "relacio",
+  "question": "Relációanalízis, 57. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A 20 dollárt kapó résztvevők véleménye nem tért el lényegesen a kontrollcsoportétól.",
+   "A 20 dollár elegendő külső indoklást adott a valótlan állításra, ezért nem keletkezett feszültség."
+  ],
+  "answer": "A",
+  "explanation": "Elegendő külső ok mellett nem kell az attitűdöt módosítani.",
+  "source": "Jegyzet 9.9 · Ea7, dia 40–42",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-031",
+  "chapter": 9,
+  "section": "9.10",
+  "type": "feleletvalasztos",
+  "question": "Ki alkotta meg 1957-ben a kognitív disszonancia elméletét?",
+  "options": [
+   "Leon Festinger",
+   "Daryl Bem",
+   "McGuire",
+   "Walter Lippmann"
+  ],
+  "answer": "Leon Festinger",
+  "explanation": "Festinger (1957).",
+  "source": "Jegyzet 9.10 · Ea7, dia 43",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-9-032",
+  "chapter": 9,
+  "section": "9.10",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM feltétele a disszonancia kialakulásának a diasor lépései szerint?",
+  "options": [
+   "az egyén úgy érezze, kényszerítették a cselekvésre",
+   "felismerje a cselekvés önbecsülést érintő negatív következményét",
+   "fiziológiai arousalt éljen át",
+   "az arousalt a cselekedethez kapcsolja"
+  ],
+  "answer": "az egyén úgy érezze, kényszerítették a cselekvésre",
+  "explanation": "Éppen fordítva: szabad választásnak kell tartania a cselekvést.",
+  "source": "Jegyzet 9.10 · Ea7, dia 44",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-033",
+  "chapter": 9,
+  "section": "9.10",
+  "type": "feleletvalasztos",
+  "question": "Valaki meggyőződése ellenére reklámszöveget ír, de azt mondják neki, hogy az idegességét a most bevett tabletta okozza. Mi várható?",
+  "options": [
+   "nem változik az attitűdje, mert az arousalt nem a tettének tulajdonítja",
+   "még erősebben megváltozik az attitűdje",
+   "a becsapott ajtó hatás lép fel",
+   "a sztereotípiája erősödik meg"
+  ],
+  "answer": "nem változik az attitűdje, mert az arousalt nem a tettének tulajdonítja",
+  "explanation": "Ha az arousalnak más magyarázata van, a folyamat felfüggesztődik.",
+  "source": "Jegyzet 9.10 · Ea7, dia 44",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-034",
+  "chapter": 9,
+  "section": "9.11",
+  "type": "feleletvalasztos",
+  "question": "Kemény beavató után valaki sokkal jobbnak tartja a klubot, mint a könnyen felvett tagok. A disszonancia-csökkentés melyik módja ez?",
+  "options": [
+   "az erőfeszítés igazolása",
+   "a döntés utáni leértékelés",
+   "beoltás",
+   "énmegerősítés"
+  ],
+  "answer": "az erőfeszítés igazolása",
+  "explanation": "„Megszenvedtem érte, úgyhogy szeretem.”",
+  "source": "Jegyzet 9.11 · Ea7, dia 48",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-035",
+  "chapter": 9,
+  "section": "9.11",
+  "type": "feleletvalasztos",
+  "question": "Egy cégvezető a veszteséges projektbe újabb pénzt öl, hogy ne kelljen beismernie a rossz döntést. Minek a példája ez?",
+  "options": [
+   "eszkalálódó elkötelezettség",
+   "becsapott ajtó",
+   "értékelő kondicionálás",
+   "puszta kitettség"
+  ],
+  "answer": "eszkalálódó elkötelezettség",
+  "explanation": "A döntés igazolása újabb rossz döntésekhez vezet.",
+  "source": "Jegyzet 9.11 · Ea7, dia 49",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-036",
+  "chapter": 9,
+  "section": "9.11",
+  "type": "feleletvalasztos",
+  "question": "Buktál egy vizsgán, és azt mondod: „Úgyis értelmetlen tárgy.” Mit teszel a diasor szerint?",
+  "options": [
+   "az attitűd megváltoztatásával csökkentem a disszonanciát",
+   "szisztematikusan feldolgozom a kudarcot",
+   "beoltom magam a következő vizsgára",
+   "ajtóba tett lábat alkalmazok magamon"
+  ],
+  "answer": "az attitűd megváltoztatásával csökkentem a disszonanciát",
+  "explanation": "A magas önértékelés és a kudarc közti feszültséget a tárgy leértékelése oldja.",
+  "source": "Jegyzet 9.11 · Ea7, dia 47",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-037",
+  "chapter": 9,
+  "section": "9.11",
+  "type": "feleletvalasztos",
+  "question": "Mikor NAGYOBB az attitűdváltozás az attitűddel ellentétes cselekvés után?",
+  "options": [
+   "ha a külső indoklás elégtelen, és az okot csak magunkban kereshetjük",
+   "ha nagy jutalmat kaptunk érte",
+   "ha súlyos büntetéssel kényszerítettek rá",
+   "ha nem volt időnk végiggondolni"
+  ],
+  "answer": "ha a külső indoklás elégtelen, és az okot csak magunkban kereshetjük",
+  "explanation": "Minél kisebb a külső ok, annál nagyobb a belső változás.",
+  "source": "Jegyzet 9.11 · Ea7, dia 51",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-038",
+  "chapter": 9,
+  "section": "9.11",
+  "type": "relacio",
+  "question": "Relációanalízis, 58. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A nagyon nagy jutalommal elért viselkedés vált ki a legnagyobb belső attitűdváltozást a gyerekeknél.",
+   "Ha a külső ok elegendő magyarázat, az attitűdnek nem kell a viselkedéshez igazodnia."
+  ],
+  "answer": "D",
+  "explanation": "Az első hamis: kis külső nyomás mellett változik inkább az attitűd; a második igaz.",
+  "source": "Jegyzet 9.11 · Ea7, dia 52",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-039",
+  "chapter": 9,
+  "section": "9.11",
+  "type": "rovid-valasz",
+  "question": "Az őrök a kegyetlen bánásmódot utólag azzal magyarázzák, hogy a rabok megérdemlik. Hogy hívja a diasor az ilyen, racionális formájú, de lényegében irracionális igazolást?",
+  "answer": [
+   "racionalizáció",
+   "racionalizálás"
+  ],
+  "explanation": "Racionalizáció: a tett utólagos igazolása.",
+  "source": "Jegyzet 9.11 · Ea7, dia 46",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-040",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "rovid-valasz",
+  "question": "Egy vásárló azt mondja: „Ami drága, az biztos jó.” Hogy hívják az ilyen ökölszabályt a meggyőzésben (egy szó)?",
+  "answer": [
+   "heurisztika",
+   "heurisztikák",
+   "ár-heurisztika",
+   "árheurisztika"
+  ],
+  "explanation": "A heurisztika rövidített út a döntéshez.",
+  "source": "Jegyzet 9.6 · Ea7, dia 21 és 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-9-041",
+  "chapter": 9,
+  "section": "9.6",
+  "type": "kifejtos",
+  "question": "Hasonlítsd össze a felületes és az alapos feldolgozást! Mikor melyik valószínű, és mi következik a meggyőzőre nézve?",
+  "points": 20,
+  "answer": [
+   "Felületes (heurisztikus): gyors, kevés kapacitás, ökölszabályok; sekély, mulandó változás",
+   "Alapos (szisztematikus): lassú, koncentrációt igényel; erős, tartós változás",
+   "Feltétel az alaposhoz: motiváció (pontosság, érintettség, ellentmondás)",
+   "És kapacitás (képesség, tudás, idő, figyelem)",
+   "Gyenge érv alapos feldolgozásnál visszaüthet; felületesnél az erős érv sem jut el"
+  ],
+  "explanation": "Két út, két feltétel, egy következmény.",
+  "source": "Jegyzet 9.6 · Ea7, dia 21–35",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-042",
+  "chapter": 9,
+  "section": "9.10",
+  "type": "kifejtos",
+  "question": "Mutasd be a kognitív disszonancia elméletét a kialakulás lépéseivel és a csökkentés módjaival!",
+  "points": 20,
+  "answer": [
+   "Festinger 1957: az összhang hiánya feszültséget kelt, amit csökkenteni akarunk",
+   "Lépések: negatív következmény felismerése, személyes felelősség, arousal, az arousal tettnek tulajdonítása",
+   "Csökkentés: racionalizáció vagy attitűdváltás",
+   "Erőfeszítés és döntés igazolása",
+   "Minél kisebb a külső ok, annál nagyobb a változás"
+  ],
+  "explanation": "Elmélet, lépések, redukció és egy példa.",
+  "source": "Jegyzet 9.10 · Ea7, dia 43–51",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-043",
+  "chapter": 9,
+  "section": "9.4",
+  "type": "relacio",
+  "question": "Relációanalízis, 59. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Ha az egyensúly-modellben a három előjel szorzata negatív, a helyzet egyensúlyi.",
+   "Az instabil helyzet csak úgy oldható fel, ha mindhárom előjel megváltozik."
+  ],
+  "answer": "E",
+  "explanation": "A negatív szorzat instabil; egyetlen előjel megváltoztatása is elég.",
+  "source": "Jegyzet 9.4 · Ea7, dia 12–13",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-044",
+  "chapter": 9,
+  "section": "9.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 60. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A meggyőzés egyik célja lehet egy új attitűd kialakítása.",
+   "Az attitűdnek kognitív, affektív és konatív aspektusa van."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de a három aspektus nem indoka annak, hogy a meggyőzés új attitűdöt célozhat.",
+  "source": "Jegyzet 9.5 · Ea7, dia 3 és 17",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-9-045",
+  "chapter": 9,
+  "section": "9.9",
+  "type": "relacio",
+  "question": "Relációanalízis, 61. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Festinger és Carlsmith kísérletében a 20 dollárt kapók szerették meg jobban a feladatot.",
+   "Bem önészlelés-elmélete szerint a saját viselkedésünkhöz privilegizált, másokétól eltérő hozzáférésünk van."
+  ],
+  "answer": "E",
+  "explanation": "Az 1 dollárosok szerették meg jobban; Bem szerint nincs privilegizált hozzáférésünk.",
+  "source": "Jegyzet 9.9 · Ea7, dia 40–41",
+  "official": false,
+  "difficulty": 3
+ }
+]

@@ -66,7 +66,7 @@ export default function Subject({ subject }) {
         <div className="chips">
           {subject.chapters.map((c) => (
             <button key={c.n} className="chip" aria-pressed={chapters.includes(c.n)} onClick={() => setChapters(toggle(chapters, c.n))}>
-              {c.n}. {c.title}
+              {c.no ?? c.n}. {c.title}
             </button>
           ))}
         </div>
@@ -134,7 +134,7 @@ export default function Subject({ subject }) {
               {weak.map((c) => (
                 <li key={c.n}>
                   <a className="card weak-row glow" href={`${href(subject.path, 'gyakorlas')}?ch=${c.n}`}>
-                    <b>{c.n}.</b>
+                    <b>{c.no ?? c.n}.</b>
                     <span className="weak-name">{c.title}<small>{Math.round(c.rate * 100)}% helyes, {c.seen} megválaszolt kérdésből</small></span>
                     <i style={{ '--p': c.rate }} aria-hidden="true" />
                     <span className="weak-go">Gyakorold<ArrowUpRight size={18} aria-hidden="true" /></span>

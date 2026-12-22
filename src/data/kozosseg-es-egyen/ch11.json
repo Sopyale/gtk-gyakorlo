@@ -1,0 +1,406 @@
+[
+ {
+  "id": "ke2-11-001",
+  "chapter": 11,
+  "section": "11.1",
+  "type": "feleletvalasztos",
+  "question": "Mivel kezdődik a hatékony time management a diasor szerint?",
+  "options": [
+   "önmegfigyeléssel",
+   "határidőnapló vásárlásával",
+   "a legkönnyebb feladattal",
+   "a pihenés elhagyásával"
+  ],
+  "answer": "önmegfigyeléssel",
+  "explanation": "Előbb látni kell, mire megy el az idő (időtérkép).",
+  "source": "Jegyzet 11.1 · Gy3, dia 2–3",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-11-002",
+  "chapter": 11,
+  "section": "11.1",
+  "type": "feleletvalasztos",
+  "question": "Az időtérkép végén miből vonjuk le a lekötött órák összegét?",
+  "options": [
+   "168 órából",
+   "24 órából",
+   "100 órából",
+   "40 órából"
+  ],
+  "answer": "168 órából",
+  "explanation": "Egy hét 7 × 24 = 168 óra.",
+  "source": "Jegyzet 11.1 · Gy3, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-003",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik tipikus külső időrabló?",
+  "options": [
+   "előre nem látható félbeszakítás",
+   "a döntések halogatása",
+   "a nemet mondás képtelensége",
+   "a feladatok át nem ruházása"
+  ],
+  "answer": "előre nem látható félbeszakítás",
+  "explanation": "A többi belső: a saját döntésünk, szokásunk.",
+  "source": "Jegyzet 11.2 · Gy3, dia 14–15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-004",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM belső időrabló?",
+  "options": [
+   "rosszul előkészített, elhúzódó megbeszélés",
+   "a munka időigényének rossz becslése",
+   "félbehagyás a lelkesedés elfogytával",
+   "túl sokat akarunk egyszerre"
+  ],
+  "answer": "rosszul előkészített, elhúzódó megbeszélés",
+  "explanation": "A rossz megbeszélés kívülről jön.",
+  "source": "Jegyzet 11.2 · Gy3, dia 14–15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-005",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "feleletvalasztos",
+  "question": "Az időrablók-kérdőívben hogyan pontozzuk a válaszokat?",
+  "options": [
+   "Mindig 0, Gyakran 1, Néha 2, Ritkán 3",
+   "Mindig 3, Gyakran 2, Néha 1, Ritkán 0",
+   "Mindig 1, Ritkán 0",
+   "Igen 5, Nem 0"
+  ],
+  "answer": "Mindig 0, Gyakran 1, Néha 2, Ritkán 3",
+  "explanation": "A magasabb pont jobb időbeosztást jelent, ezért ér a „Mindig” 0 pontot.",
+  "source": "Jegyzet 11.2 · Gy3, dia 6–11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-006",
+  "chapter": 11,
+  "section": "11.2",
+  "type": "relacio",
+  "question": "Relációanalízis, 65. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az időrablók-kérdőíven a magas pontszám jobb időgazdálkodást jelez.",
+   "A zavaró helyzeteket leíró állításoknál a „Ritkán” válasz ér több pontot."
+  ],
+  "answer": "A",
+  "explanation": "Aki ritkán tapasztalja a zavaró helyzeteket, több pontot kap.",
+  "source": "Jegyzet 11.2 · Gy3, dia 6–13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-007",
+  "chapter": 11,
+  "section": "11.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik tanács szerepel a diasor stratégiái között?",
+  "options": [
+   "kezdjük a legrosszabb feladattal",
+   "a legnehezebbet hagyjuk a végére",
+   "ne tartsunk szünetet, mert megszakítja a rögzülést",
+   "több órás, tagolatlan blokkokban tanuljunk"
+  ],
+  "answer": "kezdjük a legrosszabb feladattal",
+  "explanation": "A dia 30–60 perces blokkokat és rövid szüneteket javasol; a szünetben rögzül az anyag.",
+  "source": "Jegyzet 11.3 · Gy3, dia 17–19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-008",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "feleletvalasztos",
+  "question": "A heti prioritásos listán mit jelöl a „B” betű?",
+  "options": [
+   "meg kellene tenni",
+   "muszáj megtenni",
+   "jó lenne megtenni",
+   "már elkészült"
+  ],
+  "answer": "meg kellene tenni",
+  "explanation": "A: muszáj, B: kellene, C: jó lenne.",
+  "source": "Jegyzet 11.4 · Gy3, dia 23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-009",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik eszközbe valók a félév ZH-időpontjai és beadandó-határidői?",
+  "options": [
+   "szemeszter kalendárium",
+   "időrablók-kérdőív",
+   "pacsirta–bagoly kérdőív",
+   "Pareto-diagram"
+  ],
+  "answer": "szemeszter kalendárium",
+  "explanation": "A szemeszter kalendárium a féléves határidőket mutatja, szem előtt tartva.",
+  "source": "Jegyzet 11.4 · Gy3, dia 21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-010",
+  "chapter": 11,
+  "section": "11.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM a három időtervező eszköz egyike?",
+  "options": [
+   "mind map",
+   "szemeszter kalendárium",
+   "heti feladatok prioritásos listája",
+   "heti beosztás"
+  ],
+  "answer": "mind map",
+  "explanation": "A mind map a 2. gyakorlat jegyzetelési eszköze.",
+  "source": "Jegyzet 11.4 · Gy3, dia 20–28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-011",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik állítás követi a Pareto-elvet?",
+  "options": [
+   "az ügyfelek 20%-ától származik a forgalom 80%-a",
+   "az ügyfelek 80%-ától származik a forgalom 20%-a",
+   "a ráfordított idő 50%-a adja az eredmény 50%-át",
+   "az erőfeszítés 100%-a kell az eredmény 80%-ához"
+  ],
+  "answer": "az ügyfelek 20%-ától származik a forgalom 80%-a",
+  "explanation": "Kevés ok (20%) okozza a hatás nagy részét (80%).",
+  "source": "Jegyzet 11.5 · Gy3, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-012",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 66. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A Pareto-elv szerint eredményeink 80%-át a ráfordítás 20%-a határozza meg.",
+   "Ezért érdemes priorizálni, és a fontos keveset előre venni."
+  ],
+  "answer": "B",
+  "explanation": "Az első az elv, a második is igaz tanács, de nem az az oka, hogy az elv fennáll.",
+  "source": "Jegyzet 11.5 · Gy3, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-013",
+  "chapter": 11,
+  "section": "11.6",
+  "type": "feleletvalasztos",
+  "question": "A pacsirta–bagoly kérdőíven valaki 19 pontot ért el. Melyik csoportba tartozik?",
+  "options": [
+   "egyértelműen reggeli pacsirta",
+   "egyértelműen éjjeli bagoly",
+   "se nem pacsirta, se nem bagoly",
+   "a pontszám nem értelmezhető"
+  ],
+  "answer": "egyértelműen reggeli pacsirta",
+  "explanation": "21–17 pacsirta, 16–11 köztes, 10–5 bagoly.",
+  "source": "Jegyzet 11.6 · Gy3, dia 32",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-014",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "A diasor szerint az egyetemisták hány százaléka halogat?",
+  "options": [
+   "70–90%",
+   "10–20%",
+   "30–40%",
+   "100%"
+  ],
+  "answer": "70–90%",
+  "explanation": "70–90%.",
+  "source": "Jegyzet 11.7 · Gy3, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-015",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM a halogatók tipikus téves hiedelme?",
+  "options": [
+   "a szükséges idő túlbecslése",
+   "a hátralévő idő túlbecslése",
+   "a jövőbeni motivációs állapot túlbecslése",
+   "az érzelmi állapottól való túlzott függés"
+  ],
+  "answer": "a szükséges idő túlbecslése",
+  "explanation": "A halogató a szükséges időt éppen alábecsüli.",
+  "source": "Jegyzet 11.7 · Gy3, dia 35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-016",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "Mit mutat a stressz és a teljesítőképesség kapcsolatát ábrázoló görbe?",
+  "options": [
+   "fordított U: közepes stressznél a legjobb a teljesítmény",
+   "egyenes vonal: minél több a stressz, annál jobb",
+   "egyenes csökkenés: minden stressz ront",
+   "a teljesítmény független a stressztől"
+  ],
+  "answer": "fordított U: közepes stressznél a legjobb a teljesítmény",
+  "explanation": "Túl kevés stressz unalom, túl sok kimerülés.",
+  "source": "Jegyzet 11.7 · Gy3, dia 40",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-11-017",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "A halogatás elleni stratégiák szerint időnk hány százalékát érdemes betáblázni?",
+  "options": [
+   "50–60%",
+   "100%",
+   "80–90%",
+   "10–20%"
+  ],
+  "answer": "50–60%",
+  "explanation": "Maradjon tartalék a váratlan dolgokra.",
+  "source": "Jegyzet 11.7 · Gy3, dia 42",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-018",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "rovid-valasz",
+  "question": "Eszter minden este csak akkor ül le tanulni, ha már nagyon szorít az idő, addig rendet rak és sorozatot néz. Hogy hívja a diasor ezt az időeltolást (egy szó)?",
+  "answer": [
+   "halogatás",
+   "prokrasztináció"
+  ],
+  "explanation": "A leggyakoribb időeltolás a halogatás.",
+  "source": "Jegyzet 11.7 · Gy3, dia 33–34",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-019",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik a halogatás két fő oka a diasor összefoglalója szerint?",
+  "options": [
+   "a lelkiismeretesség hiánya, illetve az elkerülés (félelem a bukástól)",
+   "a rossz látás és a zaj",
+   "a magas intelligencia és az unalom",
+   "a túl sok pihenés és a jó időbeosztás"
+  ],
+  "answer": "a lelkiismeretesség hiánya, illetve az elkerülés (félelem a bukástól)",
+  "explanation": "A 38. dia önszervezés hiányának és elkerülésnek nevezi a két okot.",
+  "source": "Jegyzet 11.7 · Gy3, dia 38 és 46",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-11-020",
+  "chapter": 11,
+  "section": "11.8",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM az optimális fizikai tanulási környezet jellemzője a diasor szerint?",
+  "options": [
+   "nagyon meleg szoba",
+   "állandó, zavartalan hely",
+   "megfelelő megvilágítás",
+   "jó oxigénellátottság"
+  ],
+  "answer": "nagyon meleg szoba",
+  "explanation": "A hőmérséklet legyen kényelmes, nem túl meleg.",
+  "source": "Jegyzet 11.8 · Gy3, dia 44",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-11-021",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "kifejtos",
+  "question": "Mi a halogatás, mik az okai és következményei, és milyen stratégiákkal lehet tenni ellene?",
+  "points": 20,
+  "answer": [
+   "Feladatok elkezdésének, befejezésének halogatása; az egyetemisták 70–90%-ánál",
+   "Okok: önszervezés hiánya, illetve elkerülés (bukástól való félelem, perfekcionizmus)",
+   "Következmény: rosszabb teljesítmény, szorongás, stressz",
+   "Stratégiák: idő kimérése, tervezés az idő 50–60%-ára, részekre bontás, jutalmazás",
+   "Környezet alakítása, támogató társaság, negatív belső párbeszéd átírása"
+  ],
+  "explanation": "Ok, következmény, legalább három stratégia.",
+  "source": "Jegyzet 11.7 · Gy3, dia 33–46",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-11-022",
+  "chapter": 11,
+  "section": "11.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 67. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az egyetemisták többsége halogat.",
+   "A diasor szerint időnknek csak 50–60%-át érdemes betáblázni."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de a halogatás gyakorisága nem indoka a tartalékidőnek.",
+  "source": "Jegyzet 11.7 · Gy3, dia 33 és 42",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-11-023",
+  "chapter": 11,
+  "section": "11.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 68. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A Pareto-elv szerint a ráfordítás 80%-a hozza az eredmények 20%-át, és ez a fontos rész.",
+   "Az elv azt javasolja, hogy minden feladatra egyforma időt szánjunk."
+  ],
+  "answer": "E",
+  "explanation": "A fontos arány 20% ráfordítás → 80% eredmény, ezért priorizálni kell.",
+  "source": "Jegyzet 11.5 · Gy3, dia 24",
+  "official": false,
+  "difficulty": 3
+ }
+]

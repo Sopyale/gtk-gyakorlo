@@ -1,0 +1,1064 @@
+[
+ {
+  "id": "ke-3-001",
+  "chapter": 3,
+  "section": "3.1",
+  "type": "kifejtos",
+  "question": "Mutasd be a Milgram-kísérletet: háttér, eljárás, eredmény, és mely tényezők befolyásolják az engedelmességet!",
+  "points": 20,
+  "answer": [
+   "Háttér: az Eichmann-per (1961)",
+   "„Tanár” és beépített „tanuló”, 15 V-onként növekvő áramütés, memóriakísérlet fedősztorival",
+   "Alapkísérlet: 65% ment el 450 V-ig",
+   "Tényezők: közelség és távolság, felügyelet, fokozatos elfajulás, ideológia",
+   "Tanulság: a helyzet ereje"
+  ],
+  "explanation": "Háttér, eljárás, eredmény, tényezők.",
+  "source": "Jegyzet 2. fejezet · Ea2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-002",
+  "chapter": 3,
+  "section": "3.2",
+  "type": "feleletvalasztos",
+  "question": "Mit figyelt meg Norman Triplett (1898)?",
+  "options": [
+   "úszók és biciklisták jobban teljesítenek, ha ellenfeleikkel versenyeznek, mint ha egyedül edzenek",
+   "csótányok gyorsabban futnak egyedül",
+   "az emberek egyedül kevesebbet hibáznak névírásnál",
+   "a nővérek 95%-a engedelmeskedik a telefonos utasításnak"
+  ],
+  "answer": "úszók és biciklisták jobban teljesítenek, ha ellenfeleikkel versenyeznek, mint ha egyedül edzenek",
+  "explanation": "Triplett, 1898: úszók és biciklisták versenyhelyzetben jobban teljesítenek. „Mások jelenléte javítja a teljesítményt?!”",
+  "source": "Jegyzet 2.2 · 2. EA, dia 3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-003",
+  "chapter": 3,
+  "section": "3.2",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott Henry Allport (1924) kísérlete?",
+  "options": [
+   "a személyek egyedül kevesebbet hibáznak (névírás, illetve a név betűi visszafelé, számokkal váltva)",
+   "a személyek mások jelenlétében mindig jobban teljesítenek",
+   "a csótányok bonyolult labirintusban is jobban futnak társaikkal",
+   "a konformitás 3 beépített személynél nő meg"
+  ],
+  "answer": "a személyek egyedül kevesebbet hibáznak (névírás, illetve a név betűi visszafelé, számokkal váltva)",
+  "explanation": "H. Allport (1924): számítógépbe írt név / visszafelé, számokkal váltva – kísérletvezető jelenlétében vagy egyedül; egyedül kevesebbet hibáztak.",
+  "source": "Jegyzet 2.2 · 2. EA, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-004",
+  "chapter": 3,
+  "section": "3.2",
+  "type": "feleletvalasztos",
+  "question": "Zajonc szerint milyen cselekvések javulnak közönség előtt?",
+  "options": [
+   "a gyakorlott vagy ösztönös válaszokból állók (pl. biciklizés, horgászorsó tekerése)",
+   "a bonyolult, újonnan tanult válaszokból állók (pl. együtt vizsgázás)",
+   "minden cselekvés javul",
+   "csak a szellemi feladatok"
+  ],
+  "answer": "a gyakorlott vagy ösztönös válaszokból állók (pl. biciklizés, horgászorsó tekerése)",
+  "explanation": "Zajonc: a gyakorlott/ösztönös válaszok közönség előtt javulnak, a bonyolult vagy újonnan tanult válaszok romlanak.",
+  "source": "Jegyzet 2.2 · 2. EA, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-005",
+  "chapter": 3,
+  "section": "3.3",
+  "type": "feleletvalasztos",
+  "question": "Mi a helyes sorrend Zajonc motivációs-drive elméletében?",
+  "options": [
+   "mások jelenléte → magas arousal → magas drive → nő a domináns válasz valószínűsége",
+   "mások jelenléte → beszűkült figyelem → magas drive → romlás",
+   "magas drive → mások jelenléte → arousal → domináns válasz",
+   "mások jelenléte → alacsony arousal → domináns válasz csökken"
+  ],
+  "answer": "mások jelenléte → magas arousal → magas drive → nő a domináns válasz valószínűsége",
+  "explanation": "Zajonc (1965): mások jelenléte → magas arousal (~éberség) → magas drive (késztetés) → nő a domináns válasz valószínűsége.",
+  "source": "Jegyzet 2.3 · 2. EA, dia 6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-006",
+  "chapter": 3,
+  "section": "3.3",
+  "type": "feleletvalasztos",
+  "question": "Baron figyelemelmélete szerint miért romlik a teljesítmény nehéz feladatnál?",
+  "options": [
+   "a társak magukra vonják a figyelem egy részét, és a beszűkült figyelem nem elég a jó megoldáshoz",
+   "mert a domináns válasz a rossz",
+   "mert csökken az arousal",
+   "mert félünk az értékeléstől"
+  ],
+  "answer": "a társak magukra vonják a figyelem egy részét, és a beszűkült figyelem nem elég a jó megoldáshoz",
+  "explanation": "Baron (1978): magas arousal, de a társak elvonják a figyelem egy részét; a beszűkült figyelmi kapacitás csak alaposan begyakorolt feladatoknál elég.",
+  "source": "Jegyzet 2.3 · 2. EA, dia 6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-007",
+  "chapter": 3,
+  "section": "3.3",
+  "type": "relacio",
+  "question": "Relációanalízis, 14. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Nehéz, új feladatnál mások jelenlétében romlik a teljesítmény.",
+   "Zajonc szerint ilyenkor a domináns válasz a rossz."
+  ],
+  "answer": "A",
+  "explanation": "Zajonc elmélete épp ezzel magyarázza a romlást: mások jelenléte a domináns válasz valószínűségét növeli, ami nehéz feladatnál a rossz.",
+  "source": "Jegyzet 2.3 · 2. EA, dia 6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-008",
+  "chapter": 3,
+  "section": "3.3",
+  "type": "relacio",
+  "question": "Relációanalízis, 15. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Könnyű feladatnál mások jelenléte javíthatja a teljesítményt.",
+   "Baron szerint a társak jelenléte csökkenti az arousalt."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: Baron szerint is magas arousal lép fel, csak a társak elvonják a figyelem egy részét.",
+  "source": "Jegyzet 2.3 · 2. EA, dia 6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-009",
+  "chapter": 3,
+  "section": "3.4",
+  "type": "feleletvalasztos",
+  "question": "Mi volt a feladat Asch (1951) kísérletében?",
+  "options": [
+   "vonalak hosszúságának megítélése – melyik egyezik az alapvonallal",
+   "áramütések adása egy „tanulónak”",
+   "esszék írása Castróról",
+   "nevek visszafelé írása"
+  ],
+  "answer": "vonalak hosszúságának megítélése – melyik egyezik az alapvonallal",
+  "explanation": "Asch: 18 képpárnál kellett eldönteni, a három vonal közül melyik egyezik az alapvonallal; csoportos látásvizsgálatnak álcázták.",
+  "source": "Jegyzet 2.4 · 2. EA, dia 8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-010",
+  "chapter": 3,
+  "section": "3.4",
+  "type": "feleletvalasztos",
+  "question": "Az Asch-kísérletben a 18 képpárból hányszor adtak a beavatottak összehangoltan rossz választ?",
+  "options": [
+   "12-szer",
+   "6-szor",
+   "18-szor",
+   "3-szor"
+  ],
+  "answer": "12-szer",
+  "explanation": "A kísérletbe beavatottak a 18-ból 12-szer összehangoltan rossz választ adtak.",
+  "source": "Jegyzet 2.4 · 2. EA, dia 8",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-011",
+  "chapter": 3,
+  "section": "3.4",
+  "type": "feleletvalasztos",
+  "question": "Hány beépített személynél nő meg jelentősen a konformitás a grafikon szerint?",
+  "options": [
+   "3 beépített embernél (további személyek már nem növelik jelentősen)",
+   "1 beépített embernél",
+   "15 beépített embernél",
+   "a konformitás lineárisan nő a létszámmal"
+  ],
+  "answer": "3 beépített embernél (további személyek már nem növelik jelentősen)",
+  "explanation": "1–2 beépített személy esetén alacsony a konformitás, 3-nál megnő, a további beépített személyek nem növelik jelentősen.",
+  "source": "Jegyzet 2.4 · 2. EA, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-012",
+  "chapter": 3,
+  "section": "3.5",
+  "type": "feleletvalasztos",
+  "question": "Mi a konformitás?",
+  "options": [
+   "gondolataink, érzéseink és viselkedésünk igazodása az észlelt csoportnormához",
+   "engedelmeskedés a törvényes hatalommal felruházott személynek",
+   "a kedvesség viszonzása",
+   "mások viselkedésének okaira való következtetés"
+  ],
+  "answer": "gondolataink, érzéseink és viselkedésünk igazodása az észlelt csoportnormához",
+  "explanation": "Konformitás: igazodás az észlelt csoportnormához.",
+  "source": "Jegyzet 2.5 · 2. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-013",
+  "chapter": 3,
+  "section": "3.5",
+  "type": "feleletvalasztos",
+  "question": "Mi a csoportnorma?",
+  "options": [
+   "általánosan elfogadott gondolkodás-, érzés- vagy cselekvésmód, amelyet a csoport tagjai helyesnek és követendőnek tekintenek",
+   "a csoport vezetőjének írásos utasítása",
+   "a csoporttagok átlagos teljesítménye",
+   "a csoport tagjainak száma"
+  ],
+  "answer": "általánosan elfogadott gondolkodás-, érzés- vagy cselekvésmód, amelyet a csoport tagjai helyesnek és követendőnek tekintenek",
+  "explanation": "Csoportnorma: a tagok által egyezően helyesnek és követendőnek tartott gondolkodás-, érzés- vagy cselekvésmód.",
+  "source": "Jegyzet 2.5 · 2. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-014",
+  "chapter": 3,
+  "section": "3.6",
+  "type": "feleletvalasztos",
+  "question": "Mi a konformitás kettős funkciója?",
+  "options": [
+   "ellenőrzés és kapcsolattartás",
+   "manipuláció és megfigyelés",
+   "behódolás és azonosulás",
+   "facilitáció és inhibíció"
+  ],
+  "answer": "ellenőrzés és kapcsolattartás",
+  "explanation": "„A konformitás kettős funkciója: ellenőrzés és kapcsolattartás.” (A behódolás és azonosulás a formái.)",
+  "source": "Jegyzet 2.6 · 2. EA, dia 12",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-015",
+  "chapter": 3,
+  "section": "3.7",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a konformitás gyakorlati felhasználásának példája a dián?",
+  "options": [
+   "ingyenes termékminták a sales-ben",
+   "tévésorozatba alákevert nevetés",
+   "utcai zenész poharába előre bekészített pénz",
+   "„Minden háziasszony ezt választja”"
+  ],
+  "answer": "ingyenes termékminták a sales-ben",
+  "explanation": "Az ingyenes termékminta a viszonyosság normájának felhasználása (2.4). A konformitás további példái: csokis keksz kísérlet, önsegítő csoportok, „már csak kevés maradt belőle”.",
+  "source": "Jegyzet 2.7, 2.8 · 2. EA, dia 13, 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-016",
+  "chapter": 3,
+  "section": "3.7",
+  "type": "feleletvalasztos",
+  "question": "Mit mutatott a csokis keksz kísérlet?",
+  "options": [
+   "finomabbnak találjuk azt a kekszet, amelyből tudomásunk szerint mások többet fogyasztottak",
+   "a drágább kekszet finomabbnak találjuk",
+   "egyedül több kekszet eszünk",
+   "a keksz íze nem függ a társas helyzettől"
+  ],
+  "answer": "finomabbnak találjuk azt a kekszet, amelyből tudomásunk szerint mások többet fogyasztottak",
+  "explanation": "A konformitás gyakorlati példája a dián (szerzőt a dia nem ad meg).",
+  "source": "Jegyzet 2.7 · 2. EA, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-017",
+  "chapter": 3,
+  "section": "3.1",
+  "type": "feleletvalasztos",
+  "question": "A dia szerint mi az ember fő „iránytűje”, szemben az állatokéval?",
+  "options": [
+   "a többi ember viselkedése (az állatoké az érzékszerveik élessége)",
+   "az érzékszervei élessége",
+   "a saját korábbi tapasztalata",
+   "a nyelv"
+  ],
+  "answer": "a többi ember viselkedése (az állatoké az érzékszerveik élessége)",
+  "explanation": "Az ember egyik legfontosabb evolúciós különlegessége, hogy számára a saját tapasztalat másodrangú a fajtársak tapasztalatához képest; az ember természetes közege a többi ember.",
+  "source": "Jegyzet 2.1, 2.6 · 2. EA, dia 14–15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-018",
+  "chapter": 3,
+  "section": "3.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik film szerepel a konformitás példájaként a dián?",
+  "options": [
+   "Zelig – Az emberi kaméleon (1983, Woody Allen)",
+   "Memento",
+   "A Bourne-rejtély",
+   "Le Jeu de mort"
+  ],
+  "answer": "Zelig – Az emberi kaméleon (1983, Woody Allen)",
+  "explanation": "Zelig: „Biztonságos… olyannak lenni, mint a többiek.” – „Azt akarom, hogy kedveljenek.” (A Memento és a Bourne-rejtély az emlékezet témájához, a Le Jeu de mort az engedelmességhez tartozik.)",
+  "source": "Jegyzet 2.6 · 2. EA, dia 16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-019",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "feleletvalasztos",
+  "question": "Mi a becsapott ajtó módszer?",
+  "options": [
+   "túl nagy kérés – visszautasítás – engedmény: kisebb kérés",
+   "elköteleződés után kiderülnek a rejtett költségek",
+   "ingyenóra az új fitneszklubban",
+   "egy beépített társ fellázad"
+  ],
+  "answer": "túl nagy kérés – visszautasítás – engedmény: kisebb kérés",
+  "explanation": "Becsapott ajtó: először túl nagy kérés, utána engedményként a kisebb; a viszonyosság normáján alapul.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-020",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "feleletvalasztos",
+  "question": "Mi az alacsony labda módszer?",
+  "options": [
+   "tartjuk magunkat az elköteleződéshez akkor is, ha a feltételek már nem olyan kedvezőek, a rejtett költségek kiderülnek",
+   "először túl nagy kérés, majd kisebb",
+   "előre bekészített pénz a zenész poharában",
+   "ingyenes termékminták osztása"
+  ],
+  "answer": "tartjuk magunkat az elköteleződéshez akkor is, ha a feltételek már nem olyan kedvezőek, a rejtett költségek kiderülnek",
+  "explanation": "Alacsony labda: az elkötelezettség normáján alapul.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-021",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "feleletvalasztos",
+  "question": "Melyik normán alapul a csúcsmodell módszer és az árleszállítás a dia táblázatában?",
+  "options": [
+   "viszonyosság",
+   "elkötelezettség",
+   "engedelmeskedés",
+   "konformitás"
+  ],
+  "answer": "viszonyosság",
+  "explanation": "A viszonyosság gyakorlati felhasználásai: ingyenes termékminták, ingyenóra, árleszállítás, csúcsmodell módszer, becsapott ajtó.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-022",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Mi volt a Milgram-kísérlet társadalmi háttere?",
+  "options": [
+   "az 1961-es Eichmann-per",
+   "a vietnámi háború",
+   "az Asch-kísérlet kritikája",
+   "a Le Jeu de mort című film"
+  ],
+  "answer": "az 1961-es Eichmann-per",
+  "explanation": "1961: Eichmann-per. Kérdés: képes-e adott körülmények között egy átlagember is ilyen tettekre?",
+  "source": "Jegyzet 2.9 · 2. EA, dia 20–21",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-023",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Kitől származik „A gonosz banalitása” kifejezés?",
+  "options": [
+   "Hannah Arendt",
+   "Stanley Milgram",
+   "Jerry Burger",
+   "Solomon Asch"
+  ],
+  "answer": "Hannah Arendt",
+  "explanation": "Hannah Arendt: „A gonosz banalitása” – az Eichmann-perrel kapcsolatban.",
+  "source": "Jegyzet 2.9 · 2. EA, dia 20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-024",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Mi volt a Milgram-kísérlet fedősztorija?",
+  "options": [
+   "„memóriakísérlet”: jobban tanulnak-e az emberek büntetés hatására?",
+   "csoportos látásvizsgálat",
+   "tévés vetélkedő",
+   "kvízjáték"
+  ],
+  "answer": "„memóriakísérlet”: jobban tanulnak-e az emberek büntetés hatására?",
+  "explanation": "Fedősztori: memóriakísérlet; valódi cél: az engedelmesség vizsgálata. (A látásvizsgálat Asché, a tévés vetélkedő a Le Jeu de mort-é, a kvízjáték Ross és mtsai.)",
+  "source": "Jegyzet 2.9 · 2. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-025",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Hol és mikor zajlott Milgram kísérlete a dia szerint?",
+  "options": [
+   "1963, Yale",
+   "1951, Harvard",
+   "1973, Stanford",
+   "2009, Santa Clara"
+  ],
+  "answer": "1963, Yale",
+  "explanation": "Milgram (1963, Yale).",
+  "source": "Jegyzet 2.9 · 2. EA, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-026",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Mennyi pénzt ígért a hirdetés egy órányi időért?",
+  "options": [
+   "4 dollárt",
+   "50 dollárt",
+   "10 dollárt",
+   "semmit"
+  ],
+  "answer": "4 dollárt",
+  "explanation": "„4 dollár egy órányi időért” – a jelentkezés implicit megállapodás az együttműködésről. (Az 50 $ Burger 2009-es replikációjánál volt.)",
+  "source": "Jegyzet 2.9 · 2. EA, dia 22 · 3. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-027",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Hány volttal nőtt az áramütés minden újabb hibás válasznál?",
+  "options": [
+   "15 V-tal",
+   "10 V-tal",
+   "25 V-tal",
+   "50 V-tal"
+  ],
+  "answer": "15 V-tal",
+  "explanation": "Minden újabb hibánál 15 V-tal növelték, 450 V-ig.",
+  "source": "Jegyzet 2.9 · 2. EA, dia 24–25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-028",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Ki volt a „tanuló” a Milgram-kísérletben?",
+  "options": [
+   "beépített ember",
+   "a kísérleti alany",
+   "a kísérletvezető",
+   "egy véletlenszerűen kiválasztott másik jelentkező"
+  ],
+  "answer": "beépített ember",
+  "explanation": "A kísérleti alany a „tanár”; a „tanuló” valójában beépített ember.",
+  "source": "Jegyzet 2.9 · 2. EA, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-029",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Az eredeti Milgram-kísérletben a résztvevők hány százaléka ment el a végsőkig, 450 voltig?",
+  "options": [
+   "65%",
+   "25%",
+   "82%",
+   "95%"
+  ],
+  "answer": "65%",
+  "explanation": "A résztvevők 65%-a (26/40). A 82% a Le Jeu de mort eredménye, a 95% a nővér-kísérleté.",
+  "source": "Jegyzet 2.9, 2.10 · 2. EA, dia 26, 29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-030",
+  "chapter": 3,
+  "section": "3.11",
+  "type": "feleletvalasztos",
+  "question": "A dia szerint miért válnak az alanyok „gyilkosokká”?",
+  "options": [
+   "mert a körülmények úgy vannak elrendezve, hogy engedelmeskedjenek",
+   "mert nem tudják, hogy az áramütés halálos",
+   "mert nem gondolják, hogy embert ölni rossz",
+   "mert agresszív a személyiségük"
+  ],
+  "answer": "mert a körülmények úgy vannak elrendezve, hogy engedelmeskedjenek",
+  "explanation": "„…nem azért…, hanem mert a körülmények úgy vannak elrendezve, hogy engedelmeskedjenek.”",
+  "source": "Jegyzet 2.11 · 2. EA, dia 27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-031",
+  "chapter": 3,
+  "section": "3.10",
+  "type": "feleletvalasztos",
+  "question": "Melyik variációban volt a LEGMAGASABB az engedelmesség?",
+  "options": [
+   "beépített tanár adja az áramütést, a kísérleti alany csak alfeladatokat végez (37/40)",
+   "a tanuló ugyanabban a szobában van",
+   "nők a tanárok",
+   "hallható a tanuló tiltakozása"
+  ],
+  "answer": "beépített tanár adja az áramütést, a kísérleti alany csak alfeladatokat végez (37/40)",
+  "explanation": "37/40 – a fizikai távolság (áttétel) növeli az engedelmességet. Figyelem: a 31. dia ezt 93%-nak írja (37/40 = 92,5%, kerekítés lehet).",
+  "source": "Jegyzet 2.10, 2.11 · 2. EA, dia 29, 31",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-032",
+  "chapter": 3,
+  "section": "3.10",
+  "type": "feleletvalasztos",
+  "question": "Melyik variációban volt a LEGALACSONYABB az engedelmesség?",
+  "options": [
+   "a tanár szabadon választhatja meg az áramütés erősségét (1/40)",
+   "két beépített társtanár fellázad (4/40)",
+   "telefonos utasítás (9/40)",
+   "a tanár tartja a tanuló kezét az elektródán (12/40)"
+  ],
+  "answer": "a tanár szabadon választhatja meg az áramütés erősségét (1/40)",
+  "explanation": "1/40 – ha senki nem utasítja, szinte senki nem ad erős áramütést.",
+  "source": "Jegyzet 2.10 · 2. EA, dia 29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-033",
+  "chapter": 3,
+  "section": "3.11",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM az engedelmesség négy tényezője közül való a dia szerint?",
+  "options": [
+   "a tanuló életkora",
+   "fizikai közelség és távolság",
+   "felügyelet",
+   "a helyzet fokozatos elfajulása"
+  ],
+  "answer": "a tanuló életkora",
+  "explanation": "A négy tényező: fizikai közelség/távolság, felügyelet, a helyzet fokozatos elfajulása, ideológiai igazolás.",
+  "source": "Jegyzet 2.11 · 2. EA, dia 30–35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-034",
+  "chapter": 3,
+  "section": "3.11",
+  "type": "feleletvalasztos",
+  "question": "Mi volt az ideológia Milgram kísérletében?",
+  "options": [
+   "a tudomány fontosságába vetett hit",
+   "a nemzetbiztonság",
+   "a felsőbbrendűség",
+   "a demokrácia"
+  ],
+  "answer": "a tudomány fontosságába vetett hit",
+  "explanation": "Milgramnál a tudomány fontosságába vetett hit (ha nem a Yale-en tartják, csökken az engedelmesség). A dián a náci ideológia a felsőbbrendűség, Vietnámban a nemzetbiztonság, Irakban a demokrácia példája.",
+  "source": "Jegyzet 2.11 · 2. EA, dia 35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-035",
+  "chapter": 3,
+  "section": "3.11",
+  "type": "feleletvalasztos",
+  "question": "A „helyzet fokozatos elfajulása” tényező szerint miért nehéz kiszállni?",
+  "options": [
+   "a kilépéshez be kéne ismerni, hogy eleve hibáztak, és a kilépő megszegi az udvariasság normáját",
+   "mert a tanuló kéri, hogy folytassák",
+   "mert a kísérletvezető fenyeget",
+   "mert a kilépők nem kapják meg a pénzt"
+  ],
+  "answer": "a kilépéshez be kéne ismerni, hogy eleve hibáztak, és a kilépő megszegi az udvariasság normáját",
+  "explanation": "Csapdába esnek: a vezető csak azt kéri, folytassák; a kilépéshez be kéne ismerni a hibát; a kilépés azzal vádolja a tekintélyt, hogy erkölcstelen.",
+  "source": "Jegyzet 2.11 · 2. EA, dia 33–34",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-036",
+  "chapter": 3,
+  "section": "3.11",
+  "type": "feleletvalasztos",
+  "question": "Mi a hierarchikus szervezetek legfontosabb képessége a dia szerint?",
+  "options": [
+   "a döntések – és így a felelősség – koncentrációja",
+   "a tagok konformitásának csökkentése",
+   "a felügyelet megszüntetése",
+   "a viszonyosság normájának erősítése"
+  ],
+  "answer": "a döntések – és így a felelősség – koncentrációja",
+  "explanation": "Ez hatékony a belső együttműködésre, de leveszi a felelősséget az „alattvalók” válláról.",
+  "source": "Jegyzet 2.11 · 2. EA, dia 35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-037",
+  "chapter": 3,
+  "section": "3.12",
+  "type": "feleletvalasztos",
+  "question": "Mi volt a Le Jeu de mort (2010)?",
+  "options": [
+   "a France 2 dokumentumfilmje a Milgram-kísérlet megismétléséről, tévés vetélkedőnek álcázva",
+   "Asch kísérletének francia replikációja",
+   "Burger etikus replikációja",
+   "egy nővér-kísérlet"
+  ],
+  "answer": "a France 2 dokumentumfilmje a Milgram-kísérlet megismétléséről, tévés vetélkedőnek álcázva",
+  "explanation": "A 80 résztvevő 82%-a elment az utolsó kapcsolóig; a közönség 200 tagja is kísérleti alany volt.",
+  "source": "Jegyzet 2.12 · 2. EA, dia 36–37",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-038",
+  "chapter": 3,
+  "section": "3.12",
+  "type": "feleletvalasztos",
+  "question": "A Le Jeu de mort-ban a résztvevők hány százaléka ment el az utolsó kapcsolóig?",
+  "options": [
+   "82%",
+   "65%",
+   "70%",
+   "95%"
+  ],
+  "answer": "82%",
+  "explanation": "80 résztvevő 82%-a. (Milgram: 65%, Burger: 70%, nővérek: 95%.)",
+  "source": "Jegyzet 2.12 · 2. EA, dia 36–37",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-039",
+  "chapter": 3,
+  "section": "3.12",
+  "type": "feleletvalasztos",
+  "question": "A nővér-kísérletben a nővérek hány százaléka készítette elő a túl nagy adag gyógyszert?",
+  "options": [
+   "95%",
+   "65%",
+   "50%",
+   "25%"
+  ],
+  "answer": "95%",
+  "explanation": "95% – pedig túl nagy adag (20 mg, a dobozon max. 10 mg), telefonos utasítás és ismeretlen személy; a szer placebo volt.",
+  "source": "Jegyzet 2.12 · 2. EA, dia 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-040",
+  "chapter": 3,
+  "section": "3.12",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik szabályt NEM sértette az „orvos” utasítása a nővér-kísérletben?",
+  "options": [
+   "a gyógyszert placebóként kellett beadni",
+   "túl nagy adag (20 mg, a dobozon napi max. 10 mg)",
+   "telefonos utasítás nem megengedett",
+   "ismeretlen személy utasít"
+  ],
+  "answer": "a gyógyszert placebóként kellett beadni",
+  "explanation": "A három sértett szabály: túl nagy adag, telefonos utasítás, ismeretlen személy. Hogy a szer placebo, azt a nővérek nem tudták – ez a kísérlet biztonsági megoldása.",
+  "source": "Jegyzet 2.12 · 2. EA, dia 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-041",
+  "chapter": 3,
+  "section": "3.11",
+  "type": "relacio",
+  "question": "Relációanalízis, 16. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Ha a kísérletvezető telefonon utasít, csökken az engedelmesség.",
+   "A felügyelet az engedelmesség egyik tényezője."
+  ],
+  "answer": "A",
+  "explanation": "A dia a felügyelet tényezőjét éppen ezzel a változattal mutatja be.",
+  "source": "Jegyzet 2.11 · 2. EA, dia 32",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-042",
+  "chapter": 3,
+  "section": "3.10",
+  "type": "relacio",
+  "question": "Relációanalízis, 17. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Ha a tanuló ugyanabban a szobában van, csökken az engedelmesség.",
+   "Ilyenkor a tanár szabadon választhatja meg az áramütés erősségét."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz (16/40, fizikai közelség); a második hamis – a szabad választás egy másik variáció (1/40).",
+  "source": "Jegyzet 2.10, 2.11 · 2. EA, dia 29, 31",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-043",
+  "chapter": 3,
+  "section": "3.4",
+  "type": "relacio",
+  "question": "Relációanalízis, 18. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Asch kísérletében a résztvevők háromnegyede legalább egyszer konform volt.",
+   "A kísérletet börtönkörnyezetben végezték."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: csoportos látásvizsgálatnak álcázott vonalbecslés volt.",
+  "source": "Jegyzet 2.4 · 2. EA, dia 8–9",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-044",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "relacio",
+  "question": "Relációanalízis, 19. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az alacsony labda módszer az elkötelezettség normáján alapul.",
+   "Az emberek hajlamosak betartani az ígéreteiket."
+  ],
+  "answer": "A",
+  "explanation": "Elkötelezettség normája = betartjuk az ígéreteinket; ezért tartjuk magunkat az elköteleződéshez akkor is, ha romlanak a feltételek.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 17–18",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-045",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "relacio",
+  "question": "Relációanalízis, 20. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A becsapott ajtó módszer az elkötelezettség normáján alapul.",
+   "Az első, túl nagy kérés visszautasítása után a kisebb kérés engedménynek tűnik."
+  ],
+  "answer": "D",
+  "explanation": "Az első hamis: a becsapott ajtó a viszonyosság normáján alapul. A második igaz (túl nagy kérés – visszautasítás – engedmény: kisebb kérés).",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-046",
+  "chapter": 3,
+  "section": "3.2",
+  "type": "rovid-valasz",
+  "question": "Egy kerékpáros jóval gyorsabban teker, amikor a versenyen ellenfelei mellett halad, mint amikor egyedül edz. Melyik jelenség ez?",
+  "answer": [
+   "társas facilitáció",
+   "társas serkentés",
+   "facilitáció"
+  ],
+  "explanation": "Mások jelenléte javítja a teljesítményt (vö. Triplett, 1898: úszók és biciklisták).",
+  "source": "Jegyzet 2.2 · 2. EA, dia 3–4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-047",
+  "chapter": 3,
+  "section": "3.2",
+  "type": "rovid-valasz",
+  "question": "Bálint otthon hibátlanul játssza el a nemrég megtanult, nehéz zongoradarabot, de a vizsgakoncerten, a közönség előtt sorra hibázik. Melyik jelenség ez?",
+  "answer": [
+   "társas inhibíció",
+   "társas gátlás",
+   "inhibíció"
+  ],
+  "explanation": "Mások jelenlétében több hibát követünk el – bonyolult, újonnan tanult válaszoknál (Zajonc); bénító lámpaláz.",
+  "source": "Jegyzet 2.2, 2.3 · 2. EA, dia 4–6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-048",
+  "chapter": 3,
+  "section": "3.5",
+  "type": "rovid-valasz",
+  "question": "Egy értekezleten mindenki egyetért a főnök javaslatával. Péter is rábólint, holott magában továbbra is úgy gondolja, hogy a javaslat rossz. A konformitás melyik formája ez?",
+  "answer": [
+   "behódolás",
+   "nyilvános konformitás"
+  ],
+  "explanation": "Behódolás (nyilvános konformitás): engedelmeskedés a magánvélemény fenntartása mellett.",
+  "source": "Jegyzet 2.5 · 2. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-049",
+  "chapter": 3,
+  "section": "3.5",
+  "type": "rovid-valasz",
+  "question": "Lili annyira rajong kedvenc énekesnőjéért, hogy minden közéleti kérdésben átveszi és őszintén magáénak vallja annak véleményét. A konformitás melyik formája ez?",
+  "answer": [
+   "azonosulás",
+   "személyes konformitás"
+  ],
+  "explanation": "Azonosulás (személyes konformitás): elismert személy vagy csoport véleményének követése.",
+  "source": "Jegyzet 2.5 · 2. EA, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-050",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "rovid-valasz",
+  "question": "Egy alapítvány önkéntese először arra kér, vállalj két évig heti nyolc óra önkéntes munkát. Amikor nemet mondasz, azt kéri, hogy legalább egyszer segíts a hétvégi gyűjtésen – erre igent mondasz. Hogy hívják ezt a módszert?",
+  "answer": [
+   "becsapott ajtó módszer",
+   "becsapott ajtó"
+  ],
+  "explanation": "Túl nagy kérés – visszautasítás – engedmény: kisebb kérés; a viszonyosság normáján alapul.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-051",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "rovid-valasz",
+  "question": "Márk kiválasztott egy autót egy kedvező áron, és kezet fogott az eladóval. Az aláírásnál kiderül, hogy a téli gumi és a regisztráció külön kerül pénzbe, ráadásul az ár is magasabb lett. Márk mégis megveszi az autót. Hogy hívják ezt a módszert?",
+  "answer": [
+   "alacsony labda módszer",
+   "alacsony labda"
+  ],
+  "explanation": "Tartjuk magunkat az elköteleződéshez akkor is, ha a feltételek romlanak, a rejtett költségek kiderülnek; az elkötelezettség normáján alapul.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-052",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "rovid-valasz",
+  "question": "Egy kórházi nővér telefonon utasítást kap egy általa nem ismert „orvostól”, hogy adjon be egy betegnek a megengedettnél kétszer nagyobb adagot egy gyógyszerből; az orvos azt mondja, később aláírja a rendelést. A nővér előkészíti a gyógyszert. Melyik normát követi?",
+  "answer": [
+   "engedelmeskedés",
+   "engedelmesség",
+   "engedelmeskedés normája",
+   "engedelmesség normája"
+  ],
+  "explanation": "Az engedelmeskedés normája: megtesszük, amit a törvényes hatalommal felruházott személy elvár (a nővér-kísérlet: 95%).",
+  "source": "Jegyzet 2.8, 2.12 · 2. EA, dia 17, 38",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-053",
+  "chapter": 3,
+  "section": "3.7",
+  "type": "rovid-valasz",
+  "question": "Egy kávézóban az eladó a nap elején néhány bankjegyet tesz a borravalós üvegbe. Megfigyeli, hogy így a vendégek gyakrabban adnak borravalót. Melyik jelenséget használja ki?",
+  "answer": [
+   "konformitás",
+   "konformitást",
+   "csoportnorma"
+  ],
+  "explanation": "A konformitás gyakorlati felhasználása: az utcai zenész poharába előre bekészített pénz miatt hajlamosabbak vagyunk mi is adni.",
+  "source": "Jegyzet 2.7 · 2. EA, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-054",
+  "chapter": 3,
+  "section": "3.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 21. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Triplett szerint a versenyzők egyedül jobban teljesítenek, mint ellenfelek mellett.",
+   "Zajonc szerint közönség előtt a még be nem gyakorolt, nehéz válaszok javulnak."
+  ],
+  "answer": "E",
+  "explanation": "Ellenfelek mellett jobb a teljesítmény; a gyakorlott válaszok javulnak.",
+  "source": "Jegyzet 2. fejezet · Ea2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-055",
+  "chapter": 3,
+  "section": "3.1",
+  "type": "feleletvalasztos",
+  "question": "Az alábbiak közül mikor hatnak ránk a társas folyamatok a jegyzet (és a dia) szerint?",
+  "options": [
+   "akkor is, amikor egyedül vagyunk",
+   "csak mások fizikai jelenlétében",
+   "csak ha a csoport nyomást gyakorol",
+   "csak gyermekkorban"
+  ],
+  "answer": "akkor is, amikor egyedül vagyunk",
+  "explanation": "Gondolatainkat, érzéseinket, cselekedeteinket egyedül is befolyásolják: nyelv, média, csoportjaink.",
+  "source": "Jegyzet 2.1 · 2. EA, dia 2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-056",
+  "chapter": 3,
+  "section": "3.2",
+  "type": "rovid-valasz",
+  "question": "Melyik állatokkal végzett kísérlet mutatta, hogy a társak jelenléte bonyolult labirintusban rontja, egyszerűben segíti a teljesítményt?",
+  "answer": [
+   "csótányok",
+   "csótány",
+   "a csótányos kísérlet"
+  ],
+  "explanation": "Egyszerű feladatnál serkentés, bonyolultnál gátlás; a hangyás példa a homokásásról szól.",
+  "source": "Jegyzet 2.2 · 2. EA, dia 5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-057",
+  "chapter": 3,
+  "section": "3.6",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM ok a konformitásra a dia szerint?",
+  "options": [
+   "a csoportnak való ellenszegülés öröme",
+   "a hit, hogy a csoportnak igaza van",
+   "a vágy az elfogadásra és támogatásra",
+   "a máshoz tartozás érzése"
+  ],
+  "answer": "a csoportnak való ellenszegülés öröme",
+  "explanation": "A konszenzus csökkenti a hibázás lehetőségét, a norma a tartozás érzetét adja.",
+  "source": "Jegyzet 2.6 · 2. EA, dia 12",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-058",
+  "chapter": 3,
+  "section": "3.8",
+  "type": "feleletvalasztos",
+  "question": "Az ingyenóra egy új fitneszklubban melyik normára épít?",
+  "options": [
+   "viszonyosság",
+   "elkötelezettség",
+   "engedelmeskedés",
+   "társas facilitáció"
+  ],
+  "answer": "viszonyosság",
+  "explanation": "A kapott szívességet viszonozni akarjuk; ide tartozik az ingyenes termékminta is.",
+  "source": "Jegyzet 2.8 · 2. EA, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-3-059",
+  "chapter": 3,
+  "section": "3.10",
+  "type": "feleletvalasztos",
+  "question": "Hogyan változott az engedelmesség Milgramnál, amikor nők voltak a „tanárok”?",
+  "options": [
+   "nem változott: ugyanúgy 40-ből 26-an mentek végig",
+   "jelentősen csökkent",
+   "jelentősen nőtt",
+   "senki sem ment el 450 voltig"
+  ],
+  "answer": "nem változott: ugyanúgy 40-ből 26-an mentek végig",
+  "explanation": "Alapkísérlet és női tanárok: egyaránt 26/40 (65%).",
+  "source": "Jegyzet 2.10 · 2. EA, dia 29",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-060",
+  "chapter": 3,
+  "section": "3.10",
+  "type": "feleletvalasztos",
+  "question": "Melyik körülmény mellett mentek a végsőkig 40-ből mindössze 4-en?",
+  "options": [
+   "két társ fellázadt",
+   "a kísérletvezető telefonon utasított",
+   "a tanuló szívbetegséget említett",
+   "a tanár csak alfeladatot végzett"
+  ],
+  "answer": "két társ fellázadt",
+  "explanation": "A lázadó társak példája segíti a kiszállást: itt a konformitás az engedelmesség ellen dolgozik. Telefonnál 9/40.",
+  "source": "Jegyzet 2.10 · 2. EA, dia 29",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-3-061",
+  "chapter": 3,
+  "section": "3.9",
+  "type": "feleletvalasztos",
+  "question": "Mit mond a „tanuló” a dia menetrendje szerint 150 volt körül, ami miatt különösen aggasztó a folytatás?",
+  "options": [
+   "engedjék ki, hiszen megmondta, hogy szívbeteg",
+   "kéri, hogy emeljék gyorsabban a feszültséget",
+   "azt mondja, semmit sem érez",
+   "azt kéri, cseréljenek szerepet"
+  ],
+  "answer": "engedjék ki, hiszen megmondta, hogy szívbeteg",
+  "explanation": "150 V-nál jön a szívbetegségre hivatkozó kiszállási kérés, 300 V-nál a teljes válaszmegtagadás.",
+  "source": "Jegyzet 2.9 · 2. EA, dia 25",
+  "official": false,
+  "difficulty": 2
+ }
+]

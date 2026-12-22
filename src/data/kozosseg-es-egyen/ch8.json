@@ -1,0 +1,789 @@
+[
+ {
+  "id": "ke2-8-001",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Egy társas csoport tagjaira vonatkozó pozitív vagy negatív értékelés a dia szerint:",
+  "options": [
+   "előítélet",
+   "sztereotípia",
+   "diszkrimináció",
+   "attribúció"
+  ],
+  "answer": "előítélet",
+  "explanation": "Az előítélet értékelés; a sztereotípia benyomás (jellemzők társítása), a diszkrimináció viselkedés.",
+  "source": "Jegyzet 8.1 · Ea6, dia 2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-8-002",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Egy albérlet tulajdonosa a külföldi hallgatónak azt mondja, hogy a lakás már elkelt, pedig még kiadó, csak külföldinek nem akarja adni. Ez elsősorban:",
+  "options": [
+   "diszkrimináció",
+   "sztereotípia",
+   "előítélet",
+   "kategorizációs előny"
+  ],
+  "answer": "diszkrimináció",
+  "explanation": "Itt konkrét viselkedés irányul egy csoport tagjára, ez a diszkrimináció.",
+  "source": "Jegyzet 8.1 · Ea6, dia 2–3",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-003",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Melyik állítás igaz az előítéletre és a diszkriminációra a diasor meghatározása szerint?",
+  "options": [
+   "Mindkettő lehet pozitív irányú is.",
+   "Mindkettő csak negatív lehet.",
+   "Az előítélet lehet pozitív, a diszkrimináció nem.",
+   "A diszkrimináció értékelés, az előítélet viselkedés."
+  ],
+  "answer": "Mindkettő lehet pozitív irányú is.",
+  "explanation": "A meghatározás mindkettőnél „pozitív vagy negatív”. Az előítélet az értékelés, a diszkrimináció a viselkedés.",
+  "source": "Jegyzet 8.1 · Ea6, dia 2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-004",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "feleletvalasztos",
+  "question": "Mi jellemzi a „jéghideg” előítéletet a „forró” előítélettel szemben?",
+  "options": [
+   "csendesebb, alattomosabb formában jelenik meg",
+   "indulatos és erőszakos, például pogromokban",
+   "mindig pozitív tartalmú",
+   "csak automatikus, mérni nem lehet"
+  ],
+  "answer": "csendesebb, alattomosabb formában jelenik meg",
+  "explanation": "A forró előítélet indulatos, erőszakos; a jéghideg csendesebb, alattomosabb („nem érnek annyit”).",
+  "source": "Jegyzet 8.1 · Ea6, dia 2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-005",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 45. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A sztereotípia egy csoportról alkotott benyomás, amely jellemzőket és érzelmeket kapcsol a csoporthoz.",
+   "A diszkrimináció egy csoport tagjaival szembeni viselkedés."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de két külön fogalom meghatározása, az egyik nem magyarázza a másikat.",
+  "source": "Jegyzet 8.1 · Ea6, dia 2",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-006",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "feleletvalasztos",
+  "question": "Kik magyarázták 1950-ben az előítéletet egy személyiségtípussal, és melyik mérőeszközt alkották meg hozzá?",
+  "options": [
+   "Adorno és munkatársai – F-skála",
+   "Allport – kontaktus-skála",
+   "Lippmann – attitűdskála",
+   "Sherif – implicit asszociációs teszt"
+  ],
+  "answer": "Adorno és munkatársai – F-skála",
+  "explanation": "Adorno és mtsai (1950) az autoriter személyiséget tették felelőssé, mérésére az F-skála szolgál.",
+  "source": "Jegyzet 8.2 · Ea6, dia 5",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-8-007",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM az autoriter személyiség jellemzője a diasor szerint?",
+  "options": [
+   "nyitottság az új, szokatlan értékekre",
+   "ellenséges az alacsonyabb státuszúakkal",
+   "tiszteli a tekintélyfigurákat és aláveti magát nekik",
+   "szilárdan kitart a véleménye mellett"
+  ],
+  "answer": "nyitottság az új, szokatlan értékekre",
+  "explanation": "Az autoriter személyiség konvencionális, a hagyományos értékekben hisz.",
+  "source": "Jegyzet 8.2 · Ea6, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-008",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM szerepel Adorno elméletének kritikái között?",
+  "options": [
+   "a kérdőíve reakcióidőt mért, ezért megbízhatatlan",
+   "a szigorú szülők gyermekei nem mindig lesznek autoriterek",
+   "az előítéletesség nem jár együtt autoriter személyiséggel",
+   "nem magyarázza, miért az egyik csoporttal szemben lesz valaki előítéletes, a másikkal nem"
+  ],
+  "answer": "a kérdőíve reakcióidőt mért, ezért megbízhatatlan",
+  "explanation": "A három kritika: a nevelés nem végzetszerű, nincs szoros együttjárás, és a célcsoport kiválasztása megmagyarázatlan.",
+  "source": "Jegyzet 8.2 · Ea6, dia 6",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-009",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik állítás fejezi ki a modern elképzelést az előítéletről?",
+  "options": [
+   "A sztereotípia-használat a véges kognitív kapacitás normális, elkerülhetetlen következménye.",
+   "Az előítélet deviancia, amely a patológiás személyiségszerkezetből fakad.",
+   "Az előítélet kizárólag a média hatására alakul ki.",
+   "Kellő odafigyeléssel minden sztereotípia végleg megszüntethető."
+  ],
+  "answer": "A sztereotípia-használat a véges kognitív kapacitás normális, elkerülhetetlen következménye.",
+  "explanation": "A modern nézet szerint az előítélet nem deviancia; a kategorizáció leegyszerűsít és gyorsít, ára a torzítás. A deviancia-magyarázat Adornóé.",
+  "source": "Jegyzet 8.2 · Ea6, dia 6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-010",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "relacio",
+  "question": "Relációanalízis, 46. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A modern elképzelés szerint az előítélet nem deviancia.",
+   "A kategóriahasználat az információfeldolgozás velejárója, amely a véges kapacitás miatt mindenkinél megjelenik."
+  ],
+  "answer": "A",
+  "explanation": "Mindkettő igaz, és a második indokolja az elsőt.",
+  "source": "Jegyzet 8.2 · Ea6, dia 6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-011",
+  "chapter": 8,
+  "section": "8.2",
+  "type": "relacio",
+  "question": "Relációanalízis, 47. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Adorno elmélete megnyugtató, mert az előítéletet mások problémájának mutatja.",
+   "Az autoriter személyiség elmélete szerint mindenki egyformán hajlik az előítéletre."
+  ],
+  "answer": "C",
+  "explanation": "Adorno szerint egy személyiségtípus előítéletes, nem mindenki.",
+  "source": "Jegyzet 8.2 · Ea6, dia 5–6",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-012",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "question": "Mi a kategorizálás és a kategória-alapú válasz lényege?",
+  "options": [
+   "az embert csoportba soroljuk, és a kategória bármely tagjával felcserélhetőként reagálunk rá",
+   "az ember minden egyedi tulajdonságát számba vesszük, mielőtt reagálunk",
+   "csak a személyes tapasztalat alapján ítélünk",
+   "a saját viselkedésünkből következtetünk az attitűdünkre"
+  ],
+  "answer": "az embert csoportba soroljuk, és a kategória bármely tagjával felcserélhetőként reagálunk rá",
+  "explanation": "A személyt a kategóriája tagjaként kezeljük, az egyedi tulajdonságait figyelmen kívül hagyjuk.",
+  "source": "Jegyzet 8.3 · Ea6, dia 7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-013",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "feleletvalasztos",
+  "question": "Mi a kategorizáció „ára” a diasor szerint?",
+  "options": [
+   "a csoport tagjait hasonlóbbnak mutatja, mint amilyenek valójában",
+   "lassítja az információfeldolgozást",
+   "megakadályozza, hogy segítséget kérjünk",
+   "a saját csoportunkat negatívabban látjuk"
+  ],
+  "answer": "a csoport tagjait hasonlóbbnak mutatja, mint amilyenek valójában",
+  "explanation": "A haszna a megspórolt fáradság, az ára a tagok közötti különbségek elmosása.",
+  "source": "Jegyzet 8.3 · Ea6, dia 7",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-014",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "Ki használta először a mai értelemben a „sztereotípia” szót (1922, „fejünkben lévő képek”)?",
+  "options": [
+   "Walter Lippmann",
+   "Gordon Allport",
+   "Theodor Adorno",
+   "Muzafer Sherif"
+  ],
+  "answer": "Walter Lippmann",
+  "explanation": "Lippmann, Public Opinion (1922).",
+  "source": "Jegyzet 8.4 · Ea6, dia 9",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-8-015",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "„Az idősek mind kedvesek és türelmesek.” Mit mond a kurzus az ilyen pozitív sztereotípiáról?",
+  "options": [
+   "ennek is lehetnek negatív következményei",
+   "ártalmatlan, mert pozitív",
+   "nem számít sztereotípiának",
+   "csak akkor ártalmas, ha igaz"
+  ],
+  "answer": "ennek is lehetnek negatív következményei",
+  "explanation": "A pozitív sztereotípiának is lehetnek negatív következményei (pl. jóindulatú szexizmus).",
+  "source": "Jegyzet 8.4 · Ea6, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-016",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik kutatási eredmény szerepel a nemi sztereotípiák igazságmagvánál?",
+  "options": [
+   "vezetőként a nők inkább demokratikusak, a férfiak inkább autokratikusak",
+   "a férfiak nem verbális érzékenysége jobb, mint a nőké",
+   "a férfiak befolyásolhatóbbak a csoport által, mint a nők",
+   "a nők agresszívabbak, főleg a fizikai agresszióban"
+  ],
+  "answer": "vezetőként a nők inkább demokratikusak, a férfiak inkább autokratikusak",
+  "explanation": "A másik három a dián szereplő eredmény megfordítása.",
+  "source": "Jegyzet 8.4 · Ea6, dia 12",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-017",
+  "chapter": 8,
+  "section": "8.4",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM szerepel azok között a gondok között, amelyek akkor is fennállnak, ha a sztereotípia pontos?",
+  "options": [
+   "a sztereotípia néhány napon belül magától eltűnik",
+   "a kis különbségek felnagyítása, „karikatúra”",
+   "a kategória tulajdonságainak alkalmazása minden egyénre",
+   "visszahatás az egyénre"
+  ],
+  "answer": "a sztereotípia néhány napon belül magától eltűnik",
+  "explanation": "A sztereotípiák éppen nehezen változnak.",
+  "source": "Jegyzet 8.4 · Ea6, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-018",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "feleletvalasztos",
+  "question": "Egy kisváros lakója mindössze két külföldi motorost látott, mindkettő gyorshajtott, ezért azt hiszi, hogy a külföldiek szabálytalankodnak. Melyik sztereotípiaforrás ez?",
+  "options": [
+   "illuzórikus korreláció",
+   "társas tanulás a médiából",
+   "társas szerepek által alakított interakció",
+   "kontraszthatás"
+  ],
+  "answer": "illuzórikus korreláció",
+  "explanation": "Vélt kapcsolat két ritka, feltűnő dolog (kisebbségi csoport, szabálytalan viselkedés) között.",
+  "source": "Jegyzet 8.5 · Ea6, dia 14 és 17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-019",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "feleletvalasztos",
+  "question": "Egy gyerek azért gondolja, hogy a nők nem értenek az autókhoz, mert a nagyapja ezt sokszor mondta neki. Melyik forrás ez?",
+  "options": [
+   "társas tanulás: megtanulás másoktól",
+   "szélsőségekre irányuló figyelem",
+   "illuzórikus korreláció",
+   "személyes érzelmek az interakcióban"
+  ],
+  "answer": "társas tanulás: megtanulás másoktól",
+  "explanation": "Nem saját tapasztalatból, hanem mástól veszi át: társas tanulás.",
+  "source": "Jegyzet 8.5 · Ea6, dia 16–17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-020",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "feleletvalasztos",
+  "question": "Valaki azt látja, hogy egy bevándorló csoport többsége rosszul fizetett, nehéz fizikai munkát végez, ezért „természeténél fogva” igénytelennek tartja őket. Mi alakította elsősorban a sztereotípiát?",
+  "options": [
+   "a társas szerepek: a viselkedést a helyzet hozza, mégis a csoport tulajdonságának látszik",
+   "a kontaktus-hipotézis",
+   "a puszta észlelés hatása",
+   "a kognitív disszonancia csökkentése"
+  ],
+  "answer": "a társas szerepek: a viselkedést a helyzet hozza, mégis a csoport tulajdonságának látszik",
+  "explanation": "Társas szerep → viselkedés → sztereotípia; a gazdaságilag alacsony helyzetű csoportokat ilyen jelzőkkel illették.",
+  "source": "Jegyzet 8.5 · Ea6, dia 15",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-021",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM tartozik a sztereotípiák hat forrása közé?",
+  "options": [
+   "a mozaik módszer",
+   "szélsőségekre irányuló figyelem",
+   "társas szerepek által alakított interakciók",
+   "tanulás a médiából"
+  ],
+  "answer": "a mozaik módszer",
+  "explanation": "A mozaik módszer az előítélet csökkentésének eszköze.",
+  "source": "Jegyzet 8.5 · Ea6, dia 17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-022",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 48. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A sztereotípia szolgálhat az egyenlőtlenség igazolására.",
+   "Az igazságos világba vetett hit alapján hajlamosak vagyunk azt gondolni, hogy a hátrányos helyzetűek okkal kerültek oda."
+  ],
+  "answer": "A",
+  "explanation": "A dia szerint a sztereotípia az egyenlőtlenség igazolása, mögötte az igazságos világba vetett hit áll.",
+  "source": "Jegyzet 8.5 · Ea6, dia 16",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-023",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "question": "Melyik helyzetben NEM jellemző, hogy inkább sztereotípiákra hagyatkozunk?",
+  "options": [
+   "ráérünk, kipihentek vagyunk, és egyszerű a helyzet",
+   "kevés az időnk",
+   "hatalmi pozícióban vagyunk",
+   "erős érzelmi állapotban vagyunk"
+  ],
+  "answer": "ráérünk, kipihentek vagyunk, és egyszerű a helyzet",
+  "explanation": "Sztereotípiát főleg idő- és kapacitáshiány, bonyolult helyzet, hatalom és érzelmek esetén használunk.",
+  "source": "Jegyzet 8.6 · Ea6, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-024",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "feleletvalasztos",
+  "question": "Az „Előnytelen napszakokban több etnikai sztereotípia” ábrán mikor sztereotipizáltak inkább az esti típusúak („baglyok”)?",
+  "options": [
+   "reggel 9 órakor",
+   "este",
+   "délután",
+   "minden időpontban egyformán"
+  ],
+  "answer": "reggel 9 órakor",
+  "explanation": "A baglyok számára a reggel a mélypont; a pacsirták délután és este sztereotipizáltak inkább.",
+  "source": "Jegyzet 8.6 · Ea6, dia 20",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-025",
+  "chapter": 8,
+  "section": "8.6",
+  "type": "relacio",
+  "question": "Relációanalízis, 49. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Fáradtan hajlamosabbak vagyunk sztereotípiákat használni.",
+   "A fáradtság csökkenti a rendelkezésre álló kognitív kapacitást."
+  ],
+  "answer": "A",
+  "explanation": "Kevesebb kapacitás mellett a gyors, kategória-alapú válasz kerül előtérbe.",
+  "source": "Jegyzet 8.6 · Ea6, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-026",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Ki fogalmazta meg 1954-ben a kontaktus-hipotézist?",
+  "options": [
+   "Allport",
+   "Aronson",
+   "Sherif",
+   "Adorno"
+  ],
+  "answer": "Allport",
+  "explanation": "Allport (1954): „Találkozzanak gyakrabban!”",
+  "source": "Jegyzet 8.7 · Ea6, dia 24",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-8-027",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM feltétele annak, hogy a csoportok közti kontaktus csökkentse az előítéletet?",
+  "options": [
+   "a felek eltérő státuszból, alá-fölérendeltségben találkozzanak",
+   "legyenek közös céljaik",
+   "a másik csoport tipikus tagjaival találkozzanak",
+   "a találkozás kimenetele legyen pozitív"
+  ],
+  "answer": "a felek eltérő státuszból, alá-fölérendeltségben találkozzanak",
+  "explanation": "Egyenlő pozícióból, státuszból kell találkozni.",
+  "source": "Jegyzet 8.7 · Ea6, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-028",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Sherif fiútáborában mi számolta fel a versengést és az előítéletességet?",
+  "options": [
+   "a közös, fölérendelt célok okozta egymásrautaltság",
+   "a csoportok teljes elkülönítése",
+   "a nevelők büntetése",
+   "egy implicit asszociációs teszt"
+  ],
+  "answer": "a közös, fölérendelt célok okozta egymásrautaltság",
+  "explanation": "Sherif (1953): fölérendelt cél, egymásrautaltság.",
+  "source": "Jegyzet 8.7 · Ea6, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-029",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Egy tanár ötfős vegyes csoportokat alakít: mindenki a tananyag más részét kapja, és csak egymást tanítva tudják az egészet megtanulni. Melyik módszer ez?",
+  "options": [
+   "mozaik módszer (Aronson)",
+   "kontaktus nélküli kooperáció (Adorno)",
+   "előfeszítés",
+   "ajtóba tett láb technika"
+  ],
+  "answer": "mozaik módszer (Aronson)",
+  "explanation": "A jigsaw classroom pozitív egymásrautaltságra és együttműködésre épül.",
+  "source": "Jegyzet 8.7 · Ea6, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-030",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "A postásos történetben mit ismertek fel inkább a mozaik módszerrel tanuló gyerekek?",
+  "options": [
+   "hogy a postás nem tud az apa elutazásáról, ezért nem érti a sírást",
+   "hogy a postás hozta a fiú apját",
+   "hogy a repülő eltört",
+   "hogy a fiú azért sír, mert nem szereti a játékot"
+  ],
+  "answer": "hogy a postás nem tud az apa elutazásáról, ezért nem érti a sírást",
+  "explanation": "Jobban átlátták a másik nézőpontját: a postásnak nincs meg ugyanaz az információja.",
+  "source": "Jegyzet 8.7 · Ea6, dia 26",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-031",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Péter szerint a lányok nem jók matekból. Kolléganője kiváló matematikus, mire Péter: „Ő kivétel, nem is úgy gondolkodik, mint egy nő.” Melyik védekező mechanizmus ez leginkább?",
+  "options": [
+   "kontraszthatás",
+   "kontaktus-hipotézis",
+   "illuzórikus korreláció",
+   "centrális feldolgozás"
+  ],
+  "answer": "kontraszthatás",
+  "explanation": "Az elvárástól eltérő személyt nem tekintjük „igazi” csoporttagnak, így a sztereotípia megmarad.",
+  "source": "Jegyzet 8.7 · Ea6, dia 28",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-032",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Valaki a „feketék” kategórián belül külön csoportnak látja az atlétákat és az üzletembereket, így az eredeti sztereotípiát nem kell feladnia. Ez:",
+  "options": [
+   "alkategóriák kialakítása",
+   "inkonzisztens információ elutasíthatatlansága",
+   "mozaik módszer",
+   "beoltás"
+  ],
+  "answer": "alkategóriák kialakítása",
+  "explanation": "Az alcsoportok létrehozása a sztereotípia egyik védőmechanizmusa.",
+  "source": "Jegyzet 8.7 · Ea6, dia 28",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-033",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "feleletvalasztos",
+  "question": "Mikor valószínűbb, hogy a sztereotípia megváltozik?",
+  "options": [
+   "ha tipikus csoporttagoktól sok, a sztereotípiával ellentétes információt kapunk",
+   "ha egyetlen különc csoporttagot ismerünk meg",
+   "ha az ellentmondó esetre külön magyarázatot találunk",
+   "ha az ellentmondó személyt atipikusnak tekintjük"
+  ],
+  "answer": "ha tipikus csoporttagoktól sok, a sztereotípiával ellentétes információt kapunk",
+  "explanation": "Egyetlen vagy atipikus ellenpélda kimagyarázható; a sok és tipikus már nem.",
+  "source": "Jegyzet 8.7 · Ea6, dia 29–30",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-034",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 50. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A puszta kontaktus nem mindig elég az előítéletek csökkentéséhez.",
+   "A sztereotípiák a személyes tapasztalattal szemben is ellenállóak lehetnek, mert védő mechanizmusok óvják őket."
+  ],
+  "answer": "A",
+  "explanation": "Az ellentmondó tapasztalatot kimagyarázzuk, altípusba soroljuk vagy kivételnek látjuk.",
+  "source": "Jegyzet 8.7 · Ea6, dia 27–28",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-035",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "feleletvalasztos",
+  "question": "Melyik NEM tartozik az automatikus asszociációk négy mintázata közé?",
+  "options": [
+   "a külső csoport tudatos, nyílt elutasítása",
+   "a saját csoport felértékelése",
+   "sztereotípiatársítás",
+   "kategorizációs előny"
+  ],
+  "answer": "a külső csoport tudatos, nyílt elutasítása",
+  "explanation": "A négy mintázat automatikus: saját csoport felértékelése, sztereotípiatársítás, a másság hátrányos megkülönböztetése, kategorizációs előny.",
+  "source": "Jegyzet 8.8 · Ea6, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-036",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "feleletvalasztos",
+  "question": "Mit mér az implicit asszociációs teszt (IAT)?",
+  "options": [
+   "a reakcióidőből következtet a nem tudatos asszociációk erősségére",
+   "a kérdőívre adott, átgondolt válaszokat",
+   "a vérnyomás változását",
+   "a csoportban mutatott viselkedést"
+  ],
+  "answer": "a reakcióidőből következtet a nem tudatos asszociációk erősségére",
+  "explanation": "Minél szorosabb két fogalom asszociációja, annál gyorsabb a válasz.",
+  "source": "Jegyzet 8.8 · Ea6, dia 34–35",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-037",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "rovid-valasz",
+  "question": "Egy kísérletben arc-képeket villantanak fel, majd a résztvevőnek minél gyorsabban fel kell olvasnia az „okos” vagy „buta” szót. Hogy hívják ezt a technikát, amellyel az automatikus asszociációkat vizsgálják?",
+  "answer": [
+   "előfeszítés",
+   "előfeszítéses technika",
+   "priming"
+  ],
+  "explanation": "A kép az előfeszítő inger, a szó olvasásának gyorsasága árulkodik a társításról.",
+  "source": "Jegyzet 8.8 · Ea6, dia 34",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-038",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "relacio",
+  "question": "Relációanalízis, 51. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Aki tudatos szinten előítélet-mentesnek tartja magát, annál nem lehetnek automatikus előítéletek.",
+   "Az automatikus folyamatok szándék, erőfeszítés és kontroll nélkül jelennek meg."
+  ],
+  "answer": "D",
+  "explanation": "Az első hamis: nem tudatos szinten létezhet előítélet; a második igaz.",
+  "source": "Jegyzet 8.8 · Ea6, dia 32–33",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-039",
+  "chapter": 8,
+  "section": "8.1",
+  "type": "rovid-valasz",
+  "question": "Egy felvételiztető azt gondolja: „a vidékiek félénkek”. Hogy hívja a kurzus az ilyen, egy csoporthoz jellemzőket társító benyomást?",
+  "answer": [
+   "sztereotípia",
+   "sztereotípiák"
+  ],
+  "explanation": "Gondolat, benyomás a csoportról: sztereotípia.",
+  "source": "Jegyzet 8.1 · Ea6, dia 2",
+  "official": false,
+  "difficulty": 1
+ },
+ {
+  "id": "ke2-8-040",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "rovid-valasz",
+  "question": "Egy reklámokban felnőtt fiatal szerint a konyha a nők terepe, mert „a tévében mindig ők főznek”. Milyen forrásból származik a sztereotípiája (2 szó)?",
+  "answer": [
+   "társas tanulás",
+   "tanulás a médiából",
+   "média",
+   "médiából tanulás"
+  ],
+  "explanation": "A média a társas tanulás egyik csatornája.",
+  "source": "Jegyzet 8.5 · Ea6, dia 16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke2-8-041",
+  "chapter": 8,
+  "section": "8.5",
+  "type": "kifejtos",
+  "question": "Honnan származnak a sztereotípiák? Sorold fel a forrásokat, adj példát, és magyarázd meg, miért tartósak!",
+  "points": 20,
+  "answer": [
+   "Személyes tapasztalat: szélsőségekre, kiugró jellemzőkre irányuló figyelem",
+   "Illuzórikus korreláció",
+   "Társas szerepek alakította interakciók",
+   "Érzelmek az interakciókban",
+   "Társas tanulás: másoktól és a médiából",
+   "Igazolják a csoport szokásos szerepeit, ezért nehezen változnak"
+  ],
+  "explanation": "Négy személyes és két társas tanulásos forrás.",
+  "source": "Jegyzet 8.5 · Ea6, dia 14–17",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-042",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "kifejtos",
+  "question": "Hogyan csökkenthetők az előítéletek, és miért nem mindig sikerül?",
+  "points": 20,
+  "answer": [
+   "Allport (1954): kontaktus egyenlő státuszban, közös céllal, együttműködéssel",
+   "Sherif: közös, fölérendelt célok",
+   "Aronson: mozaik módszer, pozitív egymásrautaltság",
+   "A sztereotípia védő mechanizmusai: kimagyarázás, alkategória, kontraszthatás",
+   "Változást a sok, ismétlődő, tipikus tagoktól jövő ellentmondó információ hozhat"
+  ],
+  "explanation": "Kell módszer, feltétel és korlát is.",
+  "source": "Jegyzet 8.7 · Ea6, dia 23–30",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-043",
+  "chapter": 8,
+  "section": "8.3",
+  "type": "relacio",
+  "question": "Relációanalízis, 52. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A kategorizáció megkímél attól, hogy minden ember összes egyedi tulajdonságát számba vegyük.",
+   "A kategorizálás alapja lehet a nem vagy a kor is."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de a lehetséges kategóriaalapok nem magyarázzák a megtakarítást.",
+  "source": "Jegyzet 8.3 · Ea6, dia 7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-044",
+  "chapter": 8,
+  "section": "8.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 53. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A mozaik módszer a csoportok közötti versengés fokozásával csökkenti az előítéletet.",
+   "A kontaktus-hipotézis szerint a találkozás alá-fölérendelt helyzetben a leghatásosabb."
+  ],
+  "answer": "E",
+  "explanation": "A mozaik módszer együttműködésre épít; Allport egyenlő státuszt kíván meg.",
+  "source": "Jegyzet 8.7 · Ea6, dia 24–25",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke2-8-045",
+  "chapter": 8,
+  "section": "8.8",
+  "type": "relacio",
+  "question": "Relációanalízis, 54. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az IAT a reakcióidőt méri.",
+   "Az automatikus preferenciák a diasor szerint változtathatók."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de a változtathatóságból nem következik a mérés módja.",
+  "source": "Jegyzet 8.8 · Ea6, dia 34–37",
+  "official": false,
+  "difficulty": 3
+ }
+]

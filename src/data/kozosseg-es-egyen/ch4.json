@@ -1,0 +1,789 @@
+[
+ {
+  "id": "ke-4-001",
+  "chapter": 4,
+  "section": "4.1",
+  "type": "kifejtos",
+  "question": "Miért felejtünk, és hogyan fejleszthető a rövid és a hosszú távú emlékezet?",
+  "points": 20,
+  "answer": [
+   "RTM: 7 ± 2 egység, akusztikus kód, felejtés kiszorítással",
+   "Tömbösítés: a tömb mérete növelhető",
+   "HTM: jelentés alapú kód",
+   "Fejlesztés: szervezés, sok kapcsolat, kontextus, képzelet, előhívás gyakorlása",
+   "Saját példa"
+  ],
+  "explanation": "RTM és HTM külön, fejlesztéssel.",
+  "source": "Jegyzet 3. fejezet · Gy1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-002",
+  "chapter": 4,
+  "section": "4.1",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM külső motivációs tényező a dia szerint?",
+  "options": [
+   "tudásvágy",
+   "szülői, tanári elvárás",
+   "kortárscsoport hatása",
+   "anyagi ösztönzők, karrierelvárás"
+  ],
+  "answer": "tudásvágy",
+  "explanation": "A tudásvágy belső tényező. Belső tényezők a dián: becsvágy, elismertség, önmegvalósítás, tudásvágy, az intellektuális kiteljesedés öröme.",
+  "source": "Jegyzet 3.1 · 1. GY, dia 4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-003",
+  "chapter": 4,
+  "section": "4.1",
+  "type": "feleletvalasztos",
+  "question": "A dia szerint melyik csoportba tartozik a becsvágy és az elismertség?",
+  "options": [
+   "a belső motivációs tényezők közé",
+   "a külső motivációs tényezők közé",
+   "egyikbe sem",
+   "a tanulási stratégiák közé"
+  ],
+  "answer": "a belső motivációs tényezők közé",
+  "explanation": "A dia a becsvágyat és az elismertséget a belső tényezők közé sorolja – vizsgán így érdemes visszaadni.",
+  "source": "Jegyzet 3.1 · 1. GY, dia 4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-004",
+  "chapter": 4,
+  "section": "4.2",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM az eredményes tanulás öt eleme közül való a dia ábráján?",
+  "options": [
+   "gyorsolvasás",
+   "motiváció",
+   "szervezés / önszervezés",
+   "stílus és környezet"
+  ],
+  "answer": "gyorsolvasás",
+  "explanation": "Az öt elem: motiváció, szervezés/önszervezés, stílus és környezet, alapkészségek, tanulási módszerek/stratégiák.",
+  "source": "Jegyzet 3.2 · 1. GY, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-005",
+  "chapter": 4,
+  "section": "4.3",
+  "type": "feleletvalasztos",
+  "question": "Mi az emlékezet a dia meghatározása szerint?",
+  "options": [
+   "olyan megismerési folyamat, amely az információ tárolását és előhívását teszi lehetővé",
+   "az információ akusztikus ismételgetése",
+   "a 7 ± 2 egység tárolása",
+   "a tanulás motivációja"
+  ],
+  "answer": "olyan megismerési folyamat, amely az információ tárolását és előhívását teszi lehetővé",
+  "explanation": "Emlékezet: megismerési folyamat, amely az információ tárolását és előhívását teszi lehetővé.",
+  "source": "Jegyzet 3.3 · 1. GY, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-006",
+  "chapter": 4,
+  "section": "4.3",
+  "type": "feleletvalasztos",
+  "question": "Mi az emlékezet három szakaszának helyes sorrendje?",
+  "options": [
+   "kódolás → tárolás → előhívás",
+   "tárolás → kódolás → előhívás",
+   "előhívás → kódolás → tárolás",
+   "kódolás → előhívás → tárolás"
+  ],
+  "answer": "kódolás → tárolás → előhívás",
+  "explanation": "A legegyszerűbb emlékezeti működés is e három szakaszra bontható: kódolás (elhelyezés), tárolás (megőrzés), előhívás (visszanyerés).",
+  "source": "Jegyzet 3.3 · 1. GY, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-007",
+  "chapter": 4,
+  "section": "4.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik filmet hozza a dia példának arra, hogy súlyos amnéziában az RTM működik, de az emléknyom nem jut át a HTM-be?",
+  "options": [
+   "Memento",
+   "A Bourne-rejtély",
+   "Zelig",
+   "Le Jeu de mort"
+  ],
+  "answer": "Memento",
+  "explanation": "Memento: RTM–HTM. A Bourne-rejtély: amnéziában a motoros készségek (implicit memória) megmaradnak.",
+  "source": "Jegyzet 3.3 · 1. GY, dia 12",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-008",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Milyen a rövid távú memória kódolása főként?",
+  "options": [
+   "akusztikus",
+   "jelentés alapú",
+   "képi",
+   "szaglási"
+  ],
+  "answer": "akusztikus",
+  "explanation": "RTM: főként akusztikus (ismételgetjük a telefonszámot). HTM: főként jelentés alapú.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-009",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Mássalhangzólista (RLBKSJ) tanulásakor miért mondunk könnyen T-t B helyett?",
+  "options": [
+   "hasonló a hangzásuk („é”), és mindkettő elülső zárhang – az RTM akusztikusan kódol",
+   "mert vizuálisan hasonlítanak",
+   "mert a jelentésük hasonló",
+   "mert a T gyakoribb betű"
+  ],
+  "answer": "hasonló a hangzásuk („é”), és mindkettő elülső zárhang – az RTM akusztikusan kódol",
+  "explanation": "Az akusztikus kódolás jele; ezért nehezebb megjegyezni az akusztikusan hasonló betűk sorát (TBCGV).",
+  "source": "Jegyzet 3.4 · 1. GY, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-010",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Mi az eidetikus emlékezet?",
+  "options": [
+   "fényképszerű vizuális emlékezés – utólag, a képet már nem látva is ellenőrizni tudnak rajta egy részletet",
+   "a motoros készségek emlékezete",
+   "a tények tárolása",
+   "a jelentés alapú kódolás"
+  ],
+  "answer": "fényképszerű vizuális emlékezés – utólag, a képet már nem látva is ellenőrizni tudnak rajta egy részletet",
+  "explanation": "A vizuális kódolás az RTM-ben kevésbé fontos, hamar elhalványul, de van, akinél fényképszerűen működik.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-011",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Mekkora az RTM kapacitása a dia szerint?",
+  "options": [
+   "7 ± 2, azaz 5–9 egység",
+   "3 ± 1 egység",
+   "15–20 egység",
+   "gyakorlatilag korlátlan"
+  ],
+  "answer": "7 ± 2, azaz 5–9 egység",
+  "explanation": "Korlátozott kapacitás: 7 ± 2 = 5–9 egység. Az új egység kiszorítja a legrégebbit.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-012",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Kinek tulajdonítja a dia az RTM 7 ± 2-es kapacitásának kimutatását (1885)?",
+  "options": [
+   "Hermann Ebbinghaus",
+   "William James",
+   "Robert Zajonc",
+   "Atkinson"
+  ],
+  "answer": "Hermann Ebbinghaus",
+  "explanation": "A dia szerint Hermann Ebbinghaus már 1885-ben kimutatta.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 15",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-013",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Miért fér bele az RTM-be a „LETTELZÖVDÜSEYLÉVÍZS” betűsor?",
+  "options": [
+   "tömbösítés: ha felismerjük, hogy a „szívélyes üdvözlettel” visszafelé, csak 2 egység",
+   "mert 20 betű is belefér az RTM-be",
+   "mert akusztikusan könnyű",
+   "mert vizuálisan kódoljuk"
+  ],
+  "answer": "tömbösítés: ha felismerjük, hogy a „szívélyes üdvözlettel” visszafelé, csak 2 egység",
+  "explanation": "Tömbösítés: a HTM-ben lévő ismeretekre támaszkodva nagyobb egységeket képzünk (hasonlóan: 1526-1848-1956).",
+  "source": "Jegyzet 3.4 · 1. GY, dia 16–17",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-014",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Mi a felejtés oka az RTM-ben?",
+  "options": [
+   "kiszorítás a korlátozott kapacitású tárból",
+   "az információ elvesztése vagy a felidézés hibája",
+   "a jelentés alapú kódolás",
+   "az állapotfüggő tanulás"
+  ],
+  "answer": "kiszorítás a korlátozott kapacitású tárból",
+  "explanation": "RTM: kiszorítás. HTM: az információ elvesztése vagy a felidézés hibája.",
+  "source": "Jegyzet 3.4, 3.6 · 1. GY, dia 18, 20",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-015",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "feleletvalasztos",
+  "question": "Miért nevezik az RTM-et „munkamemóriának”?",
+  "options": [
+   "mert a gondolkodás mentális munkatere (pl. számolásnál)",
+   "mert munka közben tanulunk vele",
+   "mert a munkahelyi készségeket tárolja",
+   "mert csak tanulás közben működik"
+  ],
+  "answer": "mert a gondolkodás mentális munkatere (pl. számolásnál)",
+  "explanation": "Példa: nehezebb 35-öt 8-cal szorozni, ha közben egy telefonszámot is észben kell tartani.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-016",
+  "chapter": 4,
+  "section": "4.5",
+  "type": "feleletvalasztos",
+  "question": "40 elem visszamondásakor melyikekre emlékszünk a legkevésbé?",
+  "options": [
+   "a középsőkre",
+   "az utolsókra",
+   "az első néhányra",
+   "mindegyikre egyformán"
+  ],
+  "answer": "a középsőkre",
+  "explanation": "Az utolsókra jól (még az RTM-ben vannak), az első néhányra is (ismételgetés miatt), a középsőkre kevésbé.",
+  "source": "Jegyzet 3.5 · 1. GY, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-017",
+  "chapter": 4,
+  "section": "4.6",
+  "type": "feleletvalasztos",
+  "question": "Milyen a hosszú távú memória jellemző reprezentációja?",
+  "options": [
+   "a tételek jelentésén alapul",
+   "akusztikus",
+   "képi",
+   "motoros"
+  ],
+  "answer": "a tételek jelentésén alapul",
+  "explanation": "A HTM-ben a jelentés az előnyben részesített kódolási mód (de nem kizárólagos: van akusztikus és képi kódolás is).",
+  "source": "Jegyzet 3.6 · 1. GY, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-018",
+  "chapter": 4,
+  "section": "4.6",
+  "type": "feleletvalasztos",
+  "question": "Egy óra múlva visszamondva a „A szerző hosszú levelet intézett a bizottsághoz” mondatot így idézzük fel: „A bizottság hosszú levelet kapott a szerzőtől.” Mit mutat ez?",
+  "options": [
+   "a HTM jelentés alapon kódol",
+   "az RTM akusztikusan kódol",
+   "az eidetikus emlékezetet",
+   "a kiszorításos felejtést"
+  ],
+  "answer": "a HTM jelentés alapon kódol",
+  "explanation": "Jelentés alapú hibázás (ugyanígy: sebesség helyett gyorsaságot mondunk).",
+  "source": "Jegyzet 3.6 · 1. GY, dia 22",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-019",
+  "chapter": 4,
+  "section": "4.6",
+  "type": "feleletvalasztos",
+  "question": "Mit mutat az ásványok → fémek / kőzetek hierarchikus ábrája (Atkinson)?",
+  "options": [
+   "a hierarchikus szervezés javítja az előhívást",
+   "az RTM kapacitása 7 ± 2",
+   "az akusztikus kódolás fontosságát",
+   "a regresszió káros hatását"
+  ],
+  "answer": "a hierarchikus szervezés javítja az előhívást",
+  "explanation": "Kódolás és előhívás kölcsönhatása: a jól rendszerezett információt könnyebb előhívni.",
+  "source": "Jegyzet 3.6 · 1. GY, dia 23",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-020",
+  "chapter": 4,
+  "section": "4.6",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM tipikus változás, amikor saját szavainkkal írunk le egy elhangzott történetet?",
+  "options": [
+   "szó szerinti, változtatás nélküli visszaadás",
+   "kihagyás, sűrítés, racionalizáció",
+   "az események sorrendjének megváltoztatása",
+   "ismert sémák szerinti újrafogalmazás"
+  ],
+  "answer": "szó szerinti, változtatás nélküli visszaadás",
+  "explanation": "A dia további változásai: a szereplők szándékának megfogalmazása, a részletek átalakítása, népmesei elemek használata.",
+  "source": "Jegyzet 3.6 · 1. GY, dia 21, 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-021",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM az emlékezet fejlesztésének öt eszköze közül való?",
+  "options": [
+   "szubvokalizáció",
+   "tömbösítés",
+   "a képzelet használata a kódolás során",
+   "az előhívás gyakorlása"
+  ],
+  "answer": "szubvokalizáció",
+  "explanation": "Az öt eszköz: tömbösítés, szervezés, a képzelet használata a kódolás során, feldolgozás mélysége, előhívás gyakorlása. A szubvokalizáció rossz olvasási szokás (2. GY).",
+  "source": "Jegyzet 3.7 · 1. GY, dia 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-022",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "feleletvalasztos",
+  "question": "Hogyan fejleszthető az RTM a dia szerint?",
+  "options": [
+   "a tömbök számát nem tudjuk változtatni, a méretét igen",
+   "a tömbök számát növelni tudjuk",
+   "sehogy",
+   "csak ismételgetéssel"
+  ],
+  "answer": "a tömbök számát nem tudjuk változtatni, a méretét igen",
+  "explanation": "Tömbösítés: pl. számjegyeket évszámokká alakítani.",
+  "source": "Jegyzet 3.7 · 1. GY, dia 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-023",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "feleletvalasztos",
+  "question": "Hány számjegyig növelte RTM-kapacitását a hosszútávfutó, aki futási időkbe kódolta a számjegyeket?",
+  "options": [
+   "80 számjegyig",
+   "9 számjegyig",
+   "20 számjegyig",
+   "200 számjegyig"
+  ],
+  "answer": "80 számjegyig",
+  "explanation": "80 számjegyig – de másfél évig dolgozott rajta heti 3–5 órában.",
+  "source": "Jegyzet 3.7 · 1. GY, dia 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-024",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM szerepel a dián a HTM fejlesztésénél?",
+  "options": [
+   "a tömbök számának növelése",
+   "feldolgozás mélysége: szervezés → hierarchikus elraktározás",
+   "minél több kapcsolat a megjegyzendő egységek között",
+   "kontextus; állapotfüggő tanulás"
+  ],
+  "answer": "a tömbök számának növelése",
+  "explanation": "A tömbök számát nem lehet változtatni (és ez az RTM témája). A HTM-nél: kódolás és előhívás kapcsolata, feldolgozás mélysége, kapcsolatok, kontextus, állapotfüggő tanulás.",
+  "source": "Jegyzet 3.7 · 1. GY, dia 26–27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-025",
+  "chapter": 4,
+  "section": "4.8",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM egyszerűbb tanulási stratégia a dia szerint?",
+  "options": [
+   "jegyzetelés",
+   "a szöveg hangos olvasása",
+   "magnófelvétel készítése és visszajátszása",
+   "kulcsfogalmak kiírása, definíciója"
+  ],
+  "answer": "jegyzetelés",
+  "explanation": "A jegyzetelés az összetett stratégiák között szerepel.",
+  "source": "Jegyzet 3.8 · 1. GY, dia 28–29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-026",
+  "chapter": 4,
+  "section": "4.8",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM összetett tanulási stratégia a dia szerint?",
+  "options": [
+   "néma olvasás",
+   "összefoglalás",
+   "ábrakészítés",
+   "az anyag elmondása jegyzet, vázlat alapján"
+  ],
+  "answer": "néma olvasás",
+  "explanation": "A néma olvasás az egyszerűbb stratégiák közé tartozik.",
+  "source": "Jegyzet 3.8 · 1. GY, dia 28–29",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-027",
+  "chapter": 4,
+  "section": "4.9",
+  "type": "feleletvalasztos",
+  "question": "Mi a PQ4R négy R-je?",
+  "options": [
+   "Read, Reflect, Recite, Review",
+   "Read, Recall, Recite, Review",
+   "Read, Repeat, Remember, Review",
+   "Recall, Reflect, Recite, Revise"
+  ],
+  "answer": "Read, Reflect, Recite, Review",
+  "explanation": "PQ4R: Preview, Question, Read, Reflect, Recite, Review.",
+  "source": "Jegyzet 3.9 · 1. GY, dia 32",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-028",
+  "chapter": 4,
+  "section": "4.9",
+  "type": "feleletvalasztos",
+  "question": "A MURDER módszerben mit jelent a „Digest”?",
+  "options": [
+   "emésztés: elmélyítés, módosítás",
+   "kiterjesztés: régi–új ismeret, saját tapasztalat",
+   "kedv: célok keresése, relaxáció",
+   "felidézés: aláhúzás, kulcsfogalmak, mind map"
+  ],
+  "answer": "emésztés: elmélyítés, módosítás",
+  "explanation": "Digest → emésztés: elmélyítés, módosítás.",
+  "source": "Jegyzet 3.9 · 1. GY, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-029",
+  "chapter": 4,
+  "section": "4.9",
+  "type": "feleletvalasztos",
+  "question": "A MURDER melyik lépéséhez tartozik a „célok keresése, relaxáció, pozitív énbeszéd; csend, háttérzene, önjutalmazás”?",
+  "options": [
+   "Mood – kedv",
+   "Understand – megértés",
+   "Expand – kiterjesztés",
+   "Review – áttekintés"
+  ],
+  "answer": "Mood – kedv",
+  "explanation": "Mood → kedv.",
+  "source": "Jegyzet 3.9 · 1. GY, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-030",
+  "chapter": 4,
+  "section": "4.9",
+  "type": "feleletvalasztos",
+  "question": "A MURDER melyik lépése: „régi–új ismeret, saját tapasztalat, »hasznom«”?",
+  "options": [
+   "Expand – kiterjesztés",
+   "Digest – emésztés",
+   "Recall – felidézés",
+   "Mood – kedv"
+  ],
+  "answer": "Expand – kiterjesztés",
+  "explanation": "Expand → kiterjesztés.",
+  "source": "Jegyzet 3.9 · 1. GY, dia 33",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-031",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "feleletvalasztos",
+  "question": "Mit jelent a HOMES betűszó a mnemotechnika-dián?",
+  "options": [
+   "Huron, Ontario, Michigan, Erie, Superior",
+   "a PQRST lépéseit",
+   "a self szintjeit",
+   "a mind map szabályait"
+  ],
+  "answer": "Huron, Ontario, Michigan, Erie, Superior",
+  "explanation": "A HOMES kezdőbetűi a dia képén: Huron, Ontario, Michigan, Erie, Superior (angol nyelvű példa, a dia nem fűz hozzá magyarázatot).",
+  "source": "Jegyzet 3.7 · 1. GY, dia 30",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-032",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "feleletvalasztos",
+  "question": "Melyik mnemotechnikai példa szerepel a violinkulcs mellett?",
+  "options": [
+   "„Every Good Boy Does Fine” és F-A-C-E (alulról felfelé olvasandó)",
+   "HOMES",
+   "Candlestick",
+   "MURDER"
+  ],
+  "answer": "„Every Good Boy Does Fine” és F-A-C-E (alulról felfelé olvasandó)",
+  "explanation": "A dia képén a violinkulcs mellett az „Every Good Boy Does Fine” mondat és az F-A-C-E betűsor, „read upwards”.",
+  "source": "Jegyzet 3.7 · 1. GY, dia 30",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-033",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "relacio",
+  "question": "Relációanalízis, 22. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az RTM-ben a felejtés oka főként a kiszorítás.",
+   "Az RTM kapacitása korlátozott (7 ± 2 egység)."
+  ],
+  "answer": "A",
+  "explanation": "A korlátozott kapacitású tárból az új egység kiszorítja a legrégebbit.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 15, 18",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-034",
+  "chapter": 4,
+  "section": "4.5",
+  "type": "relacio",
+  "question": "Relációanalízis, 23. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "40 elem visszamondásakor az utolsókra jól emlékszünk.",
+   "Azokat ismételgettük a legtöbbet."
+  ],
+  "answer": "C",
+  "explanation": "Az első rész igaz; a második hamis: az utolsók azért maradnak meg, mert még az RTM-ben vannak; az ismételgetés az első néhány elemet segíti.",
+  "source": "Jegyzet 3.5 · 1. GY, dia 19",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-035",
+  "chapter": 4,
+  "section": "4.3",
+  "type": "relacio",
+  "question": "Relációanalízis, 24. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Amnéziában a motoros készségek nem vesznek el.",
+   "Az explicit és az implicit emlékezetet máshol tárolhatjuk."
+  ],
+  "answer": "A",
+  "explanation": "A dia épp ezzel indokolja (A Bourne-rejtély példája).",
+  "source": "Jegyzet 3.3 · 1. GY, dia 12",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-036",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "relacio",
+  "question": "Relációanalízis, 25. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az RTM kódolása főként jelentés alapú.",
+   "Az RTM kapacitása gyakorlatilag korlátlan."
+  ],
+  "answer": "E",
+  "explanation": "Mindkettő hamis: az RTM főként akusztikusan kódol (a jelentés alapú kódolás a HTM-re jellemző), kapacitása 7 ± 2 egység.",
+  "source": "Jegyzet 3.4, 3.6 · 1. GY, dia 14–15, 22",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-037",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "rovid-valasz",
+  "question": "Kata egy hosszú számsort úgy jegyez meg, hogy négyes csoportokra bontja, és mindegyikben egy ismert történelmi évszámot lát (pl. 1526, 1848, 1956). Melyik technikát használja?",
+  "answer": [
+   "tömbösítés"
+  ],
+  "explanation": "Tömbösítés: a tömbök számát nem, de a méretét tudjuk növelni, a HTM-ben lévő ismeretekre támaszkodva.",
+  "source": "Jegyzet 3.4, 3.7 · 1. GY, dia 17, 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-038",
+  "chapter": 4,
+  "section": "4.3",
+  "type": "rovid-valasz",
+  "question": "Egy baleset után emlékezetkiesésben szenvedő férfi nem emlékszik sem a nevére, sem a múltjára, de gond nélkül biciklizik és úszik. Melyik memóriatípus maradt ép?",
+  "answer": [
+   "implicit memória",
+   "implicit emlékezet",
+   "implicit"
+  ],
+  "explanation": "Implicit memória: készségek, explicit szabályismeret nélkül; amnéziában a motoros készségek nem vesznek el.",
+  "source": "Jegyzet 3.3 · 1. GY, dia 12",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-039",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "rovid-valasz",
+  "question": "Zoli egyszer ránéz egy bonyolult ábrára, majd később, a képet már nem látva, pontosan meg tudja mondani, milyen színű volt a bal alsó sarokban lévő kis négyzet. Hogy hívják ezt a fajta emlékezetet?",
+  "answer": [
+   "eidetikus emlékezet",
+   "eidetikus"
+  ],
+  "explanation": "Eidetikus emlékezet: fényképszerű vizuális emlékezés.",
+  "source": "Jegyzet 3.4 · 1. GY, dia 14",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-040",
+  "chapter": 4,
+  "section": "4.4",
+  "type": "rovid-valasz",
+  "question": "Fejben próbálsz kiszámolni egy szorzást, miközben egy frissen hallott telefonszámot is észben kell tartanod – és mindkettő nehezebben megy. Az RTM melyik szerepe (1 szó) magyarázza ezt?",
+  "answer": [
+   "munkamemória",
+   "munkamemoria"
+  ],
+  "explanation": "Az RTM a gondolkodás mentális munkatere, „munkamemória” (35 × 8 telefonszámmal).",
+  "source": "Jegyzet 3.4 · 1. GY, dia 18",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-041",
+  "chapter": 4,
+  "section": "4.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 26. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A hosszú távú memória kódolása jelentés alapú.",
+   "A rövid távú memória kapacitása 7 ± 2 egység."
+  ],
+  "answer": "B",
+  "explanation": "Mindkettő igaz, de az egyik nem magyarázza a másikat.",
+  "source": "Jegyzet 3. fejezet · Gy1",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-042",
+  "chapter": 4,
+  "section": "4.2",
+  "type": "feleletvalasztos",
+  "question": "A tanulási szokások kérdőívében melyik „igen” válasz utal inkább gyengeségre?",
+  "options": [
+   "vizsga előtt éjszakába nyúlóan tanul",
+   "előre átfutja a fejezetet és az összefoglalót",
+   "saját szavaival összefoglalja az anyagot",
+   "együtt tartja a jegyzeteit"
+  ],
+  "answer": "vizsga előtt éjszakába nyúlóan tanul",
+  "explanation": "Az éjszakázás, a magolás és a mindent egyszerre akarás gyengeség (a színek jelentését a dia nem mondja ki, ez a tartalomból következik).",
+  "source": "Jegyzet 3.2 · 1. GY, dia 6–9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-4-043",
+  "chapter": 4,
+  "section": "4.6",
+  "type": "feleletvalasztos",
+  "question": "Mi lehet a felejtés oka a hosszú távú memóriában?",
+  "options": [
+   "az információ elvesztése vagy a felidézés hibája",
+   "kizárólag az, hogy a 7 ± 2 egység betelt",
+   "az akusztikus kódolás hiánya",
+   "az, hogy a HTM csak néhány percig tárol"
+  ],
+  "answer": "az információ elvesztése vagy a felidézés hibája",
+  "explanation": "A HTM-nél a kódolás és az előhívás kölcsönhatása a döntő; a kiszorítás az RTM jellemzője.",
+  "source": "Jegyzet 3.6 · 1. GY, dia 20",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-044",
+  "chapter": 4,
+  "section": "4.7",
+  "type": "rovid-valasz",
+  "question": "Mi a neve annak a tanulásnak, amikor a felidézés akkor sikeresebb, ha ugyanolyan testi-lelki állapotban vagyunk, mint a tanuláskor?",
+  "answer": [
+   "állapotfüggő tanulás",
+   "állapotfüggő",
+   "állapotfüggő emlékezet"
+  ],
+  "explanation": "A kontextus (környezet) és az állapot is segíti az előhívást.",
+  "source": "Jegyzet 3.7 · 1. GY, dia 27",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-4-045",
+  "chapter": 4,
+  "section": "4.9",
+  "type": "feleletvalasztos",
+  "question": "Melyik lépés van meg a PQ4R-ben, de hiányzik a PQRST-ből?",
+  "options": [
+   "Reflect (átgondolás)",
+   "Preview (áttekintés)",
+   "Question (kérdés)",
+   "Read (olvasás)"
+  ],
+  "answer": "Reflect (átgondolás)",
+  "explanation": "PQ4R: Preview, Question, Read, Reflect, Recite, Review; a PQRST-ben Self recitation és Test van, átgondolás nincs.",
+  "source": "Jegyzet 3.9 · 1. GY, dia 31–32",
+  "official": false,
+  "difficulty": 2
+ }
+]

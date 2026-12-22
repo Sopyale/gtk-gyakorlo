@@ -458,13 +458,106 @@
     "active": true,
     "chapters": [
       {
+        "n": 2,
+        "title": "A társas én",
+        "short": "Társas én"
+      },
+      {
+        "n": 3,
+        "title": "Egyén társas környezetben",
+        "short": "Társas környezet"
+      },
+      {
+        "n": 4,
+        "title": "Tanulási stratégiák, emlékezet",
+        "short": "Tanulás, emlékezet"
+      },
+      {
+        "n": 5,
+        "title": "Olvasás, jegyzetelés, mind map",
+        "short": "Olvasás, jegyzetelés"
+      },
+      {
+        "n": 6,
+        "title": "Etika és módszerek",
+        "short": "Etika és módszerek"
+      },
+      {
+        "n": 7,
+        "title": "Személyészlelés és attribúció",
+        "short": "Személyészlelés"
+      },
+      {
         "n": 1,
         "title": "A nem verbális kommunikáció",
         "short": "Nem verbális kommunikáció"
+      },
+      {
+        "n": 8,
+        "title": "Csoportok észlelése, sztereotípiák",
+        "short": "Sztereotípiák"
+      },
+      {
+        "n": 9,
+        "title": "Attitűdök, attitűdváltozás, meggyőzés",
+        "short": "Attitűdök"
+      },
+      {
+        "n": 10,
+        "title": "Összefoglalás, ismétlés",
+        "short": "Összefoglalás"
+      },
+      {
+        "n": 11,
+        "title": "Time management",
+        "short": "Time management"
+      },
+      {
+        "n": 12,
+        "title": "Asszertív kommunikáció",
+        "short": "Asszertivitás"
       }
     ],
-    "sources": "A 2. ZH jegyzete alapján",
+    "sources": "A vizsgajegyzet alapján",
     "exams": [
+      {
+        "id": "vizsga",
+        "name": "Vizsga",
+        "active": true,
+        "renumber": true,
+        "chapters": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          1,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "mock": {
+          "minutes": 50,
+          "points": 100,
+          "mix": {
+            "feleletvalasztos": {
+              "n": 32,
+              "points": 64
+            },
+            "relacio": {
+              "n": 8,
+              "points": 16
+            },
+            "kifejtos": {
+              "n": 1,
+              "points": 20
+            }
+          }
+        }
+      },
       {
         "id": "zh2",
         "name": "2. ZH",
@@ -480,7 +573,8 @@
             "relacio": 4,
             "rovid-valasz": 5
           }
-        }
+        },
+        "sources": "A 2. ZH jegyzete alapján"
       }
     ]
   },

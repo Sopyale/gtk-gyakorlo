@@ -113,12 +113,12 @@ export default function Mock({ subject }) {
           <h1>{fmt(ok)} / {fmt(max)} pont</h1><p className="lede">{left ? 'Beadtad a ZH-t.' : 'Lejárt az idő.'}</p>
           <div className="cta"><button className="btn pri" onClick={() => setPhase('intro')}>Új ZH-szimuláció</button>
             <Share text={[`${subject.title}, ZH-szimuláció: ${fmt(ok)} / ${fmt(max)} pont (${max ? Math.round((ok / max) * 100) : 0}%)`,
-              ...chapters.map((c) => `${c.n}. ${c.short}: ${c.ok} / ${c.all}`), location.href.split('#')[0]].join('\n')} /></div></div>
+              ...chapters.map((c) => `${c.no ?? c.n}. ${c.short}: ${c.ok} / ${c.all}`), location.href.split('#')[0]].join('\n')} /></div></div>
       </div>
       <h2 className="sub">{mock?.perChapter ? 'Feladattípusonként' : 'Fejezetenként'}</h2>
       <ul className="breakdown">
         {chapters.map((c) => (
-          <li key={c.n}><span>{c.n}. {c.short}</span><i><b style={{ width: `${(c.ok / c.all) * 100}%` }} /></i><span>{c.ok} / {c.all}</span></li>
+          <li key={c.n}><span>{c.no ?? c.n}. {c.short}</span><i><b style={{ width: `${(c.ok / c.all) * 100}%` }} /></i><span>{c.ok} / {c.all}</span></li>
         ))}
       </ul>
       <h2 className="sub">Kérdésenként</h2>

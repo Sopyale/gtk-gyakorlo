@@ -1,0 +1,623 @@
+[
+ {
+  "id": "ke-5-001",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "kifejtos",
+  "question": "Milyen olvasási fajtákat és rossz olvasási szokásokat ismersz, és hogyan segít a mind map a szöveg feldolgozásában?",
+  "points": 20,
+  "answer": [
+   "Olvasási fajták (pl. kiragadás, fürkészés, böngészés, kritikus olvasás)",
+   "Rossz szokások: regresszió, vokalizáció, szubvokalizáció, ujjal kísérés",
+   "Legalább háromszori, különböző fajtájú olvasás",
+   "Mind map: központi kép, vonalakra egy-egy kulcsszó, képi és verbális elemek",
+   "Kapcsolatokat tár fel, gyorsan elsajátítható"
+  ],
+  "explanation": "Olvasás, hibák, mind map.",
+  "source": "Jegyzet 4. fejezet · Gy2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-002",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "feleletvalasztos",
+  "question": "Mi a szubvokalizáció?",
+  "options": [
+   "a szavak gondolatban való kimondása olvasás közben",
+   "hangos olvasás, ajkak mozgatása",
+   "visszatérés a már elolvasottra",
+   "a szöveg kísérése ujjal"
+  ],
+  "answer": "a szavak gondolatban való kimondása olvasás közben",
+  "explanation": "Vokalizáció = hangos olvasás, mormolás; szubvokalizáció = a szavak gondolatban való kimondása.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 3–5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-003",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "feleletvalasztos",
+  "question": "Mi a regresszió olvasásnál?",
+  "options": [
+   "visszatérés a már elolvasottakra – rossz szokás, a koncentráció hiánya",
+   "az olvasási sebesség növelése",
+   "a vezérgondolat kiragadása",
+   "az ismeretlen szavak kikeresése"
+  ],
+  "answer": "visszatérés a már elolvasottakra – rossz szokás, a koncentráció hiánya",
+  "explanation": "Regresszió: visszatérés a már elolvasottakra; a dián mellette „(100 szó 15X)” áll, amit a dia nem magyaráz.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-004",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "feleletvalasztos",
+  "question": "Mihez igazodjon az olvasási sebesség a dia szerint?",
+  "options": [
+   "a szöveg nehézségi fokához és az olvasó szándékához",
+   "mindig a lehető leggyorsabb legyen",
+   "mindig azonos legyen",
+   "a beszéd sebességéhez"
+  ],
+  "answer": "a szöveg nehézségi fokához és az olvasó szándékához",
+  "explanation": "„Minél lassabb, annál nehezebb az értelmezés!” Cél: élményszerzés – információszerzés – tudásszerzés.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-005",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "feleletvalasztos",
+  "question": "Mi a javasolt megoldás az érthetetlen, ismeretlen szavakra?",
+  "options": [
+   "szótárhasználat, a szójelentések végigolvasása, a szókincs fejlesztése",
+   "átugrani őket",
+   "hangosan kimondani őket",
+   "ujjal megjelölni őket"
+  ],
+  "answer": "szótárhasználat, a szójelentések végigolvasása, a szókincs fejlesztése",
+  "explanation": "Így szerepel a 8. problémánál.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-006",
+  "chapter": 5,
+  "section": "5.2",
+  "type": "feleletvalasztos",
+  "question": "Mit mutat a hitel–kölcsön szöveg (b) változata?",
+  "options": [
+   "a kiemelt kulcsszavakból kiolvasható a szöveg lényege",
+   "a hangos olvasás előnyeit",
+   "a gyorsolvasás módszerét",
+   "a mind map 16 törvényét"
+  ],
+  "answer": "a kiemelt kulcsszavakból kiolvasható a szöveg lényege",
+  "explanation": "A (b) változat ugyanazt a szöveget mutatja kiemelésekkel (hitel, rendelkezésre tartás, adós, díj / kölcsön, pénzösszeg, visszafizetés, kamat).",
+  "source": "Jegyzet 4.2 · 2. GY, dia 8–9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-007",
+  "chapter": 5,
+  "section": "5.2",
+  "type": "feleletvalasztos",
+  "question": "A dia példaszövege szerint mire köteles az adós a kölcsönszerződés alapján?",
+  "options": [
+   "a pénzösszeg későbbi visszafizetésére és kamat fizetésére",
+   "díj fizetésére a hitelkeret rendelkezésre tartásáért",
+   "kezesség vállalására",
+   "semmire"
+  ],
+  "answer": "a pénzösszeg későbbi visszafizetésére és kamat fizetésére",
+  "explanation": "Kölcsönszerződés: a hitelező pénzösszeg fizetésére, az adós visszafizetésre és kamat fizetésére köteles. (Hitelszerződésnél az adós díj fizetésére köteles.)",
+  "source": "Jegyzet 4.2 · 2. GY, dia 8–9",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-008",
+  "chapter": 5,
+  "section": "5.3",
+  "type": "feleletvalasztos",
+  "question": "Hányszor olvassunk el egy szöveget a tanulás szándékával a dia szerint?",
+  "options": [
+   "LEGALÁBB 3-szor (különböző fajtájú olvasással)",
+   "egyszer, de nagyon lassan",
+   "pontosan kétszer",
+   "legalább 7-szer"
+  ],
+  "answer": "LEGALÁBB 3-szor (különböző fajtájú olvasással)",
+  "explanation": "„Olvasás a tanulás szándékával: eltérő technikák lehetségesek – LEGALÁBB 3 olvasás!”",
+  "source": "Jegyzet 4.3, 4.5 · 2. GY, dia 10, 15–16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-009",
+  "chapter": 5,
+  "section": "5.3",
+  "type": "feleletvalasztos",
+  "question": "Melyik olvasási fajta „a tanulás első fázisa”?",
+  "options": [
+   "kiragadás",
+   "átfutás",
+   "böngészés",
+   "kritikus olvasás"
+  ],
+  "answer": "kiragadás",
+  "explanation": "Kiragadás: lényegkeresés, vezérgondolat kiragadása, a tanulás első fázisa.",
+  "source": "Jegyzet 4.3 · 2. GY, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-010",
+  "chapter": 5,
+  "section": "5.4",
+  "type": "feleletvalasztos",
+  "question": "Mi a gyorsolvasás a dia szerint?",
+  "options": [
+   "olvasási sebesség > 250 szó/perc",
+   "olvasási sebesség > 100 szó/perc",
+   "olvasási sebesség > 500 szó/perc",
+   "a szavak egyenkénti, gyors olvasása"
+  ],
+  "answer": "olvasási sebesség > 250 szó/perc",
+  "explanation": "Gyorsolvasás: > 250 szó/perc; egy egész szócsoportot olvasunk el egyszerre.",
+  "source": "Jegyzet 4.4 · 2. GY, dia 11",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-011",
+  "chapter": 5,
+  "section": "5.4",
+  "type": "feleletvalasztos",
+  "question": "Mit kell fejleszteni a fixációnál a gyorsolvasáshoz?",
+  "options": [
+   "az egy fixációval egyszerre átfogott betűszámot (perifériás látás, vizuális és motorikus képességek)",
+   "a vokalizációt",
+   "a regressziók számát",
+   "az ujjal kísérés pontosságát"
+  ],
+  "answer": "az egy fixációval egyszerre átfogott betűszámot (perifériás látás, vizuális és motorikus képességek)",
+  "explanation": "Fixáció: a perifériás látás, a vizuális és motorikus képességek fejlesztése, az egy fixációval átfogott betűszám növelése.",
+  "source": "Jegyzet 4.4 · 2. GY, dia 12",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-012",
+  "chapter": 5,
+  "section": "5.4",
+  "type": "feleletvalasztos",
+  "question": "Miért olvasható a szöveg, amelyben a szavak belső betűi össze vannak keverve?",
+  "options": [
+   "mert nem minden betűt olvasunk el, hanem a szót egészében látjuk",
+   "mert a szubvokalizáció kijavítja",
+   "mert lassan olvassuk",
+   "mert a HTM akusztikusan kódol"
+  ],
+  "answer": "mert nem minden betűt olvasunk el, hanem a szót egészében látjuk",
+  "explanation": "Csak az első és utolsó betű van a helyén, mégis olvasható – a szót egészében látjuk.",
+  "source": "Jegyzet 4.4 · 2. GY, dia 13",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-013",
+  "chapter": 5,
+  "section": "5.5",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM szerepel az olvasott szöveg elsajátításának módszerei között?",
+  "options": [
+   "hangos olvasás, mormolás",
+   "aláhúzások a szövegben; kulcsfogalmak kiírása",
+   "fogalmak közötti kapcsolatok keresése (alá-fölérendelés, ok-okozat, ellentét, időrend, téri rend)",
+   "a lényeget kiemelő összefoglaló saját szavakkal"
+  ],
+  "answer": "hangos olvasás, mormolás",
+  "explanation": "A hangos olvasás (vokalizáció) rossz olvasási szokás.",
+  "source": "Jegyzet 4.5 · 2. GY, dia 15–16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-014",
+  "chapter": 5,
+  "section": "5.5",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a fogalmak közötti kapcsolatok típusa a dián?",
+  "options": [
+   "gyakoriság",
+   "alá-fölérendelés",
+   "ok-okozat",
+   "időrend"
+  ],
+  "answer": "gyakoriság",
+  "explanation": "A dia listája: alá-fölérendelés, ok-okozat, ellentét, időrend, téri rend.",
+  "source": "Jegyzet 4.5 · 2. GY, dia 15–16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-015",
+  "chapter": 5,
+  "section": "5.5",
+  "type": "feleletvalasztos",
+  "question": "Mi tartozik a „Hatékony tanulás olvasással” összegzésbe?",
+  "options": [
+   "olvasási hibák javítása, gyorsítás, legalább háromszori különböző fajtájú olvasás, szövegelsajátítási módszerek",
+   "csak a gyorsolvasás",
+   "hangos olvasás és ismételgetés",
+   "egyszeri, alapos olvasás"
+  ],
+  "answer": "olvasási hibák javítása, gyorsítás, legalább háromszori különböző fajtájú olvasás, szövegelsajátítási módszerek",
+  "explanation": "Négy elem: (1) olvasási hibák felismerése, javítása; (2) gyorsítás; (3) legalább 3 különböző fajtájú olvasás; (4) a szövegelsajátítási módszerek.",
+  "source": "Jegyzet 4.5 · 2. GY, dia 15–16",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-016",
+  "chapter": 5,
+  "section": "5.6",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM a mind map jellemzője / előnye a dia szerint?",
+  "options": [
+   "csak verbális elemeket tartalmaz, ezért pontosabb",
+   "nagy, összetett kép; gyors, könnyen elsajátítható",
+   "képi és verbális/logikai elemeket is tartalmaz",
+   "kapcsolatokat tárhat fel egymástól távol eső gondolatok között"
+  ],
+  "answer": "csak verbális elemeket tartalmaz, ezért pontosabb",
+  "explanation": "A mind map épp azért segíti a tanulást, mert képi és verbális/logikai elemeket is tartalmaz.",
+  "source": "Jegyzet 4.6 · 2. GY, dia 19",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-017",
+  "chapter": 5,
+  "section": "5.7",
+  "type": "feleletvalasztos",
+  "question": "Legfeljebb hány fokos ferdeségben írjunk a mind map vonalaira?",
+  "options": [
+   "45 fok",
+   "30 fok",
+   "60 fok",
+   "90 fok"
+  ],
+  "answer": "45 fok",
+  "explanation": "Kevéssé ferdén legyenek a szavak, ábrák (max. 45 fok), hogy ne kelljen silabizálni.",
+  "source": "Jegyzet 4.7 · 2. GY, dia 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-018",
+  "chapter": 5,
+  "section": "5.6",
+  "type": "feleletvalasztos",
+  "question": "Milyen betűket használjunk a mind map-en?",
+  "options": [
+   "nyomtatott betűket, vonalra írva",
+   "folyóírást",
+   "csak nagybetűs rövidítéseket",
+   "bármilyet, nincs szabály"
+  ],
+  "answer": "nyomtatott betűket, vonalra írva",
+  "explanation": "Nyomtatott betűket használjunk, vonalra írva → kép.",
+  "source": "Jegyzet 4.6, 4.7 · 2. GY, dia 20, 26",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-019",
+  "chapter": 5,
+  "section": "5.6",
+  "type": "feleletvalasztos",
+  "question": "Mit hordoz a mind map központi képe?",
+  "options": [
+   "a fő témát",
+   "a legkevésbé fontos információt",
+   "a forrásjegyzéket",
+   "a dátumot"
+  ],
+  "answer": "a fő témát",
+  "explanation": "Központi kép hordozza a fő témát; a nagyobb ágak a központba kapcsolódnak.",
+  "source": "Jegyzet 4.6, 4.7 · 2. GY, dia 20, 25",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-020",
+  "chapter": 5,
+  "section": "5.7",
+  "type": "feleletvalasztos",
+  "question": "Hányadik lépés az inkubációs szakasz (szünet) a fogalomtérkép-készítésben?",
+  "options": [
+   "5.",
+   "2.",
+   "7.",
+   "8."
+  ],
+  "answer": "5.",
+  "explanation": "1. előkészületek, 2. térkép, 3. kapcsolódási pontok, szabad asszociáció, 4. áttekintés, 5. inkubáció (szünet), 6. újabb áttekintés, 7. második térkép (lineáris sorrend), 8. megvalósítás, értékelő összegzés.",
+  "source": "Jegyzet 4.7 · 2. GY, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-021",
+  "chapter": 5,
+  "section": "5.7",
+  "type": "feleletvalasztos",
+  "question": "Mi a fogalomtérkép-készítés 7. lépése?",
+  "options": [
+   "második térkép, a gondolatok / események lineáris sorba rendezve",
+   "inkubációs szakasz",
+   "előkészületek",
+   "kapcsolódási pontok, szabad asszociáció"
+  ],
+  "answer": "második térkép, a gondolatok / események lineáris sorba rendezve",
+  "explanation": "A 7. lépés a második, lineárisan rendezett térkép.",
+  "source": "Jegyzet 4.7 · 2. GY, dia 24",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-022",
+  "chapter": 5,
+  "section": "5.7",
+  "type": "feleletvalasztos",
+  "question": "Mikor érdemes számokat alkalmazni a mind map-en?",
+  "options": [
+   "ha sorba kell rendezni a témákat",
+   "soha",
+   "minden ágon kötelező",
+   "csak a központi képen"
+  ],
+  "answer": "ha sorba kell rendezni a témákat",
+  "explanation": "16. törvény: számokat is lehet alkalmazni, ha sorba kell rendezni a témákat.",
+  "source": "Jegyzet 4.7 · 2. GY, dia 27",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-023",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 27. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "Az ujjal kísérés rossz olvasási szokás.",
+   "Gátolja a teljes oldal átfogását."
+  ],
+  "answer": "A",
+  "explanation": "A dia épp ezzel indokolja.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 4",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-024",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 28. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A szubvokalizáció rossz olvasási szokás.",
+   "A sorváltáskor keresgélést okozza."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: a szubvokalizáció az eredeti szavakhoz köt; a sorváltási keresgélés külön probléma (a gyakorlatlanság jele).",
+  "source": "Jegyzet 4.1 · 2. GY, dia 4–5",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-025",
+  "chapter": 5,
+  "section": "5.7",
+  "type": "relacio",
+  "question": "Relációanalízis, 29. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A mind map-en egy vonalra egy kulcsszó kerüljön.",
+   "A mind map-et álló (függőleges) lapon kell elkészíteni."
+  ],
+  "answer": "C",
+  "explanation": "Az első igaz; a második hamis: fektetett lap.",
+  "source": "Jegyzet 4.7 · 2. GY, dia 25–26",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-026",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 30. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A gyorsolvasás olvasási sebessége 100 szó/perc alatti.",
+   "A regresszió a koncentráció hiányának jele."
+  ],
+  "answer": "D",
+  "explanation": "Az első hamis (> 250 szó/perc); a második igaz.",
+  "source": "Jegyzet 4.1, 4.4 · 2. GY, dia 5, 11",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-027",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "rovid-valasz",
+  "question": "Zsófi olvasás közben folyton visszaugrik az előző sorokra, mert nem biztos benne, hogy jól értette őket, így egy oldal elolvasása nagyon sokáig tart. Hogy hívják ezt a rossz olvasási szokást?",
+  "answer": [
+   "regresszió"
+  ],
+  "explanation": "Regresszió: visszatérés a már elolvasottakra – a koncentráció hiánya.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-028",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "rovid-valasz",
+  "question": "Levente csendes könyvtárban olvas, de közben halkan mormol, és mozog a szája. Hogy hívják ezt a rossz olvasási szokást?",
+  "answer": [
+   "vokalizáció",
+   "hangos olvasás"
+  ],
+  "explanation": "Vokalizáció: hangos olvasás, ajkak mozgatása, mormolás – lelassít.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 3–4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-029",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "rovid-valasz",
+  "question": "Nóra hangtalanul olvas, de minden szót „hall” a fejében, mintha gondolatban kimondaná. Hogy hívják ezt?",
+  "answer": [
+   "szubvokalizáció"
+  ],
+  "explanation": "Szubvokalizáció: a szavak gondolatban való kimondása; az eredeti szavakhoz köt.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 3–4",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-030",
+  "chapter": 5,
+  "section": "5.3",
+  "type": "rovid-valasz",
+  "question": "A vizsga előtt egy 200 oldalas könyvben keresed meg, melyik évben jelent meg egy bizonyos kísérlet – csak ezt az egy adatot keresed ki, a többit átugrod. Melyik olvasási fajta ez?",
+  "answer": [
+   "fürkészés"
+  ],
+  "explanation": "Fürkészés: az információ lokalizálása, kikeresés, szelektív olvasás. (Böngészés = keresgélés egy témában, pl. a neten.)",
+  "source": "Jegyzet 4.3 · 2. GY, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-031",
+  "chapter": 5,
+  "section": "5.3",
+  "type": "rovid-valasz",
+  "question": "Egy szakdolgozat bírálójaként mérlegeled a szerző állításait, és összeveted őket azzal, amit már tudsz a témáról. Melyik olvasási fajta ez?",
+  "answer": [
+   "kritikus olvasás",
+   "kritikus"
+  ],
+  "explanation": "Kritikus olvasás: mérlegelés, összevetés az előzetes ismeretekkel.",
+  "source": "Jegyzet 4.3 · 2. GY, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-032",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "relacio",
+  "question": "Relációanalízis, 31. tétel: mi a két állítás viszonya?",
+  "statements": [
+   "A szubvokalizáció a szöveg hangos felolvasása.",
+   "A mind map-en egy vonalra teljes mondatokat érdemes írni."
+  ],
+  "answer": "E",
+  "explanation": "A szubvokalizáció gondolatban történik; egy vonalra egy kulcsszó kerül.",
+  "source": "Jegyzet 4. fejezet · Gy2",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-033",
+  "chapter": 5,
+  "section": "5.1",
+  "type": "feleletvalasztos",
+  "question": "Mi a baj azzal, ha valaki szavanként olvas?",
+  "options": [
+   "a haladás és a megállás (szakkádok és fixációk) váltakozása nem megfelelő",
+   "túl sokszor tér vissza az előző bekezdésre",
+   "nem tudja használni a szótárt",
+   "nem tud jegyzetelni közben"
+  ],
+  "answer": "a haladás és a megállás (szakkádok és fixációk) váltakozása nem megfelelő",
+  "explanation": "A szem ugrása a szakkád, a megállás a fixáció; szócsoportokban olvasva kevesebb megállás kell.",
+  "source": "Jegyzet 4.1 · 2. GY, dia 4–5",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-034",
+  "chapter": 5,
+  "section": "5.2",
+  "type": "feleletvalasztos",
+  "question": "Melyik jellemző szerepel a Rand-kutatócsoport jó olvasójánál?",
+  "options": [
+   "különböző szövegeket különböző célokból is el tud olvasni",
+   "minden szöveget azonos sebességgel olvas",
+   "mindig hangosan olvas, hogy megértse",
+   "csak egyféle olvasási stratégiát használ"
+  ],
+  "answer": "különböző szövegeket különböző célokból is el tud olvasni",
+  "explanation": "A Rand-lista: pozitív hozzáállás, folyékonyság, előzetes tudás, kritikai értékelés, többféle stratégia és cél.",
+  "source": "Jegyzet 4.2 · 2. GY, dia 7",
+  "official": false,
+  "difficulty": 3
+ },
+ {
+  "id": "ke-5-035",
+  "chapter": 5,
+  "section": "5.3",
+  "type": "feleletvalasztos",
+  "question": "Az interneten egy témában nézelődsz, konkrét adatot még nem keresel. Melyik olvasási fajta ez?",
+  "options": [
+   "böngészés",
+   "fürkészés",
+   "kiragadás",
+   "kritikus olvasás"
+  ],
+  "answer": "böngészés",
+  "explanation": "Fürkészéskor egy meghatározott információt keresünk meg, kiragadáskor a vezérgondolatot.",
+  "source": "Jegyzet 4.3 · 2. GY, dia 10",
+  "official": false,
+  "difficulty": 2
+ },
+ {
+  "id": "ke-5-036",
+  "chapter": 5,
+  "section": "5.7",
+  "type": "feleletvalasztos",
+  "question": "Kakukktojás – melyik NEM törvénye a mind map készítésének?",
+  "options": [
+   "minden vonalra teljes mondat kerüljön",
+   "a központi vonalak legyenek vastagabbak",
+   "határokkal körül lehet venni a nagyobb ágakat",
+   "legyen minél több kép és szín"
+  ],
+  "answer": "minden vonalra teljes mondat kerüljön",
+  "explanation": "Egy vonalra egy kulcsszó kerül, ez hagyja nyitva a további asszociációkat.",
+  "source": "Jegyzet 4.7 · 2. GY, dia 25–27",
+  "official": false,
+  "difficulty": 2
+ }
+]

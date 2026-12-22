@@ -245,5 +245,2835 @@
     "veleszületett"
    ]
   ]
+ },
+ {
+  "term": "Sztereotípia",
+  "definition": "benyomás egy csoportról, amely azt meghatározott jellemzőkkel és érzelmekkel kapcsolja össze.",
+  "section": "8.1",
+  "star": true,
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "jellemző"
+   ],
+   [
+    "érzelem"
+   ]
+  ]
+ },
+ {
+  "term": "Előítélet",
+  "definition": "társas csoportra, tagjaira vonatkozó pozitív vagy negatív értékelés; forró (indulatos) vagy jéghideg (alattomosabb).",
+  "section": "8.1",
+  "star": true,
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "pozitív",
+    "negatív"
+   ],
+   [
+    "értékelés"
+   ]
+  ]
+ },
+ {
+  "term": "Diszkrimináció",
+  "definition": "társas csoportra, tagjaira irányuló pozitív vagy negatív viselkedés.",
+  "section": "8.1",
+  "star": true,
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "pozitív",
+    "negatív"
+   ],
+   [
+    "viselkedés"
+   ]
+  ]
+ },
+ {
+  "term": "Autoriter személyiség",
+  "definition": "Adorno és mtsai (1950): az előítélet személyiségtípus eredménye; F-skála.",
+  "section": "8.2",
+  "star": true,
+  "concepts": [
+   [
+    "Adorno"
+   ],
+   [
+    "személyiségtípus"
+   ],
+   [
+    "F-skála"
+   ]
+  ]
+ },
+ {
+  "term": "Kategorizálás",
+  "definition": "embereket csoportokba sorolunk, és a személyre mint kategóriája felcserélhető tagjára reagálunk.",
+  "section": "8.3",
+  "star": true,
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "felcserélhető"
+   ],
+   [
+    "kategória"
+   ]
+  ]
+ },
+ {
+  "term": "Illuzórikus korreláció",
+  "definition": "vélt kapcsolat két nem összefüggő – ritka, jellegzetes – tulajdonság közt.",
+  "section": "8.5",
+  "star": true,
+  "concepts": [
+   [
+    "vélt kapcsolat"
+   ],
+   [
+    "nem összefüggő"
+   ],
+   [
+    "ritka"
+   ]
+  ]
+ },
+ {
+  "term": "Kontaktus-hipotézis",
+  "definition": "Allport (1954): egyenlő státuszú, együttműködő, gyakori, pozitív találkozás csökkenti az előítéletet.",
+  "section": "8.7",
+  "star": true,
+  "concepts": [
+   [
+    "Allport"
+   ],
+   [
+    "egyenlő státusz"
+   ],
+   [
+    "együttműködő"
+   ],
+   [
+    "pozitív"
+   ]
+  ]
+ },
+ {
+  "term": "Mozaik módszer",
+  "definition": "Aronson (1971), jigsaw classroom: pozitív egymásrautaltság, verseny helyett kooperáció.",
+  "section": "8.7",
+  "star": true,
+  "concepts": [
+   [
+    "Aronson"
+   ],
+   [
+    "egymásrautaltság"
+   ],
+   [
+    "kooperáció"
+   ]
+  ]
+ },
+ {
+  "term": "IAT",
+  "definition": "implicit asszociációs teszt: reakcióidő-méréssel tárja fel a nem tudatos attitűdöt.",
+  "section": "8.8",
+  "star": true,
+  "concepts": [
+   [
+    "implicit"
+   ],
+   [
+    "reakcióidő"
+   ],
+   [
+    "nem tudatos"
+   ]
+  ]
+ },
+ {
+  "term": "Alkategória",
+  "definition": "védő mechanizmus: az ellentmondó tagokat altípusba soroljuk (feketék: atléták, üzletemberek, gettólakók).",
+  "section": "8.7",
+  "concepts": [
+   [
+    "ellentmondó"
+   ],
+   [
+    "altípus"
+   ]
+  ]
+ },
+ {
+  "term": "Automatikus asszociációk négy mintázata",
+  "definition": "saját csoport felértékelése · sztereotípiatársítás · másság hátrányos megkülönböztetése · kategorizációs előny.",
+  "section": "8.8",
+  "concepts": [
+   [
+    "saját csoport"
+   ],
+   [
+    "sztereotípia"
+   ],
+   [
+    "hátrányos"
+   ],
+   [
+    "kategorizáció"
+   ]
+  ]
+ },
+ {
+  "term": "Igazságos világba vetett hit",
+  "definition": "a sztereotípia az egyenlőtlenséget igazolja („kevésbé motiváltak”).",
+  "section": "8.5",
+  "concepts": [
+   [
+    "sztereotípia"
+   ],
+   [
+    "egyenlőtlenség"
+   ],
+   [
+    "igazol"
+   ]
+  ]
+ },
+ {
+  "term": "Jóindulatú szexizmus",
+  "definition": "pozitív sztereotípia negatív következménnyel („a nők kedvesebbek”).",
+  "section": "8.4",
+  "concepts": [
+   [
+    "pozitív sztereotípia"
+   ],
+   [
+    "negatív következmény"
+   ]
+  ]
+ },
+ {
+  "term": "Kimagyarázás",
+  "definition": "védő mechanizmus: az inkonzisztens információra más magyarázatot találunk.",
+  "section": "8.7",
+  "concepts": [
+   [
+    "inkonzisztens"
+   ],
+   [
+    "más magyarázat"
+   ]
+  ]
+ },
+ {
+  "term": "Kontraszthatás",
+  "definition": "az elvárástól eltérő tag még különbözőbbnek tűnik → „nem igazi” csoporttag.",
+  "section": "8.7",
+  "concepts": [
+   [
+    "eltérő"
+   ],
+   [
+    "különbözőbb",
+    "nem igazi"
+   ]
+  ]
+ },
+ {
+  "term": "Lippmann (1922)",
+  "definition": "a sztereotípia szó első mai értelmű használata: „fejünkben lévő képek”.",
+  "section": "8.4",
+  "concepts": [
+   [
+    "Lippmann",
+    "sztereotípia szó"
+   ],
+   [
+    "fejünkben",
+    "képek"
+   ]
+  ]
+ },
+ {
+  "term": "Sherif (1953)",
+  "definition": "fiútábor: közös, fölérendelt célok, egymásrautaltság.",
+  "section": "8.7",
+  "concepts": [
+   [
+    "fiútábor"
+   ],
+   [
+    "közös",
+    "fölérendelt"
+   ],
+   [
+    "egymásrautaltság"
+   ]
+  ]
+ },
+ {
+  "term": "Attitűd",
+  "definition": "pozitív vagy negatív viszonyulás tárgyak, személyek, csoportok, helyzetek iránt; iránya és intenzitása van.",
+  "section": "9.1",
+  "star": true,
+  "concepts": [
+   [
+    "pozitív",
+    "negatív"
+   ],
+   [
+    "viszonyulás"
+   ],
+   [
+    "intenzitás"
+   ]
+  ]
+ },
+ {
+  "term": "Kognitív · affektív · konatív aspektus",
+  "definition": "ismeretek, hiedelmek · kedvelés, nem kedvelés · viselkedési szándékok, cselekvési tendenciák.",
+  "section": "9.1",
+  "star": true,
+  "concepts": [
+   [
+    "ismeret",
+    "hiedelem"
+   ],
+   [
+    "kedvelés"
+   ],
+   [
+    "viselkedési szándék",
+    "cselekvési"
+   ]
+  ]
+ },
+ {
+  "term": "Felületes (heurisztikus) feldolgozás",
+  "definition": "gyors, kevés kapacitás, sekély és mulandó attitűdváltozás; „irracionális”.",
+  "section": "9.6",
+  "star": true,
+  "concepts": [
+   [
+    "gyors"
+   ],
+   [
+    "sekély"
+   ],
+   [
+    "mulandó"
+   ]
+  ]
+ },
+ {
+  "term": "Szisztematikus (alapos) feldolgozás",
+  "definition": "lassú, sok kapacitás, erős és tartós attitűdváltozás; „racionális”.",
+  "section": "9.6",
+  "star": true,
+  "concepts": [
+   [
+    "lassú"
+   ],
+   [
+    "sok kapacitás"
+   ],
+   [
+    "tartós"
+   ]
+  ]
+ },
+ {
+  "term": "Ajtóba tett láb",
+  "definition": "kis kérés, majd nagy kérés; lépésenkénti elköteleződés (1966, petíció → tábla).",
+  "section": "9.8",
+  "star": true,
+  "concepts": [
+   [
+    "kis kérés"
+   ],
+   [
+    "nagy kérés"
+   ],
+   [
+    "elköteleződés"
+   ]
+  ]
+ },
+ {
+  "term": "Kognitív disszonancia",
+  "definition": "Festinger (1957): attitűd és cselekedet összeférhetetlenségének felismerése, ha erkölcsi vagy önbecsülést érintő relevanciája van.",
+  "section": "9.10",
+  "star": true,
+  "concepts": [
+   [
+    "Festinger"
+   ],
+   [
+    "attitűd"
+   ],
+   [
+    "cselekedet"
+   ],
+   [
+    "összeférhetetlen"
+   ]
+  ]
+ },
+ {
+  "term": "Racionalizáció",
+  "definition": "racionális formájú, de lényegében irracionális magyarázat, amely a disszonanciát redukálja.",
+  "section": "9.11",
+  "star": true,
+  "concepts": [
+   [
+    "racionális"
+   ],
+   [
+    "irracionális"
+   ],
+   [
+    "disszonancia"
+   ]
+  ]
+ },
+ {
+  "term": "Beoltás, inoculation",
+  "definition": "McGuire: előzetes támadás, hogy jobban védjük az álláspontunkat.",
+  "section": "9.7",
+  "concepts": [
+   [
+    "McGuire"
+   ],
+   [
+    "előzetes támadás"
+   ],
+   [
+    "védjük"
+   ]
+  ]
+ },
+ {
+  "term": "Bumerángeffektus",
+  "definition": "a manipuláció visszaüt, ha a befogadó szisztematikus feldolgozást választ.",
+  "section": "9.7",
+  "concepts": [
+   [
+    "manipuláció"
+   ],
+   [
+    "visszaüt"
+   ],
+   [
+    "szisztematikus"
+   ]
+  ]
+ },
+ {
+  "term": "Egyensúly-modell",
+  "definition": "S–T1–T2 előjeleinek szorzata: + egyensúly, − instabil.",
+  "section": "9.4",
+  "concepts": [
+   [
+    "előjel"
+   ],
+   [
+    "szorzat"
+   ],
+   [
+    "egyensúly"
+   ]
+  ]
+ },
+ {
+  "term": "Értékelő kondicionálás",
+  "definition": "az attitűdtárgyat pozitív/negatív kontextusba helyezzük (zene, híresség, illat).",
+  "section": "9.5",
+  "concepts": [
+   [
+    "attitűdtárgy"
+   ],
+   [
+    "pozitív",
+    "negatív"
+   ],
+   [
+    "kontextus"
+   ]
+  ]
+ },
+ {
+  "term": "Eszkalálódó elkötelezettség",
+  "definition": "rossz döntés → disszonancia → redukció → további rossz döntések.",
+  "section": "9.11",
+  "concepts": [
+   [
+    "rossz döntés"
+   ],
+   [
+    "disszonancia"
+   ],
+   [
+    "további"
+   ]
+  ]
+ },
+ {
+  "term": "Heurisztika",
+  "definition": "ökölszabály a döntésekhez: ismerősségi, vonzerő, szakértői, üzenethosszúság, objektivitás; vásárlásnál ár („ami drága, az jó”), „amit sokan szeretnek, az jó”, „mindig a legjobbat kell venni”.",
+  "section": "9.6",
+  "concepts": [
+   [
+    "ökölszabály"
+   ],
+   [
+    "döntés"
+   ]
+  ]
+ },
+ {
+  "term": "Megfigyelői paradoxon",
+  "definition": "az emberek igyekeznek jó képet mutatni magukról.",
+  "section": "9.2",
+  "concepts": [
+   [
+    "jó képet"
+   ],
+   [
+    "magunkról"
+   ]
+  ]
+ },
+ {
+  "term": "Önészlelés elmélete",
+  "definition": "Daryl Bem (1972): saját viselkedésünket ugyanúgy magyarázzuk, mint másokét.",
+  "section": "9.9",
+  "concepts": [
+   [
+    "Bem"
+   ],
+   [
+    "saját viselkedés"
+   ],
+   [
+    "másokét"
+   ]
+  ]
+ },
+ {
+  "term": "Unalmas kísérlet",
+  "definition": "Festinger, Carlsmith (1959): az 1 dolláros csoport szerette meg jobban a feladatot.",
+  "section": "9.9",
+  "concepts": [
+   [
+    "Festinger",
+    "Carlsmith"
+   ],
+   [
+    "dolláros",
+    "dollár"
+   ],
+   [
+    "szerette",
+    "megszeret"
+   ]
+  ]
+ },
+ {
+  "term": "Becsapott ajtó",
+  "definition": "túl nagy kérés – visszautasítás – kisebb kérés; a viszonyosság normájára épül.",
+  "section": "10.4",
+  "star": true,
+  "concepts": [
+   [
+    "túl nagy kérés"
+   ],
+   [
+    "visszautasít"
+   ],
+   [
+    "kisebb kérés"
+   ],
+   [
+    "viszonyosság"
+   ]
+  ]
+ },
+ {
+  "term": "Alacsony labda / „kidöntött láb”",
+  "definition": "kitartunk az elköteleződés mellett, akkor is, ha a feltételek romlanak, rejtett költségek derülnek ki.",
+  "section": "10.4",
+  "star": true,
+  "concepts": [
+   [
+    "elköteleződés"
+   ],
+   [
+    "feltételek romlanak"
+   ],
+   [
+    "rejtett költség"
+   ]
+  ]
+ },
+ {
+  "term": "Holdudvarhatás",
+  "definition": "egy pozitív vonás kihat az összbenyomásra (a dián „glória effektus” is; a ZH-n holdudvarhatásként kérdezik).",
+  "section": "10.5",
+  "star": true,
+  "concepts": [
+   [
+    "pozitív vonás"
+   ],
+   [
+    "összbenyomás"
+   ]
+  ]
+ },
+ {
+  "term": "Centrális ↔ perifériás út",
+  "definition": "továbbgondolás, magas erőfeszítés ↔ nincs továbbgondolás, alacsony erőfeszítés.",
+  "section": "10.7",
+  "star": true,
+  "concepts": [
+   [
+    "magas erőfeszítés"
+   ],
+   [
+    "alacsony erőfeszítés"
+   ],
+   [
+    "továbbgondolás"
+   ]
+  ]
+ },
+ {
+  "term": "Hiány elve",
+  "definition": "a ritkábban elérhető lehetőséget jobban megbecsüljük; jobban motivál a veszteség elkerülése.",
+  "section": "10.6",
+  "concepts": [
+   [
+    "ritkán",
+    "ritkább"
+   ],
+   [
+    "megbecsül"
+   ],
+   [
+    "veszteség"
+   ]
+  ]
+ },
+ {
+  "term": "Kölcsönös vonzalom",
+  "definition": "azokat szeretjük, akik szeretnek minket (önértékelés-függő).",
+  "section": "10.5",
+  "concepts": [
+   [
+    "szeretjük"
+   ],
+   [
+    "szeretnek minket"
+   ]
+  ]
+ },
+ {
+  "term": "Normák",
+  "definition": "viszonyosság · elkötelezettség · engedelmeskedés; nem kényszerből, automatikusan követjük őket.",
+  "section": "10.4",
+  "concepts": [
+   [
+    "viszonyosság"
+   ],
+   [
+    "elkötelezettség"
+   ],
+   [
+    "engedelmeskedés"
+   ],
+   [
+    "automatikus"
+   ]
+  ]
+ },
+ {
+  "term": "Puszta észlelés hatása",
+  "definition": "amivel sokszor találkozunk, szeretjük (tükörkép ↔ oldalhelyes arckép).",
+  "section": "10.5",
+  "concepts": [
+   [
+    "sokszor",
+    "gyakran"
+   ],
+   [
+    "találkoz"
+   ],
+   [
+    "szeretjük"
+   ]
+  ]
+ },
+ {
+  "term": "Időrablók",
+  "definition": "külső (félbeszakítás, tűzoltás, fecsegők) és belső (halogatás, nemet mondás hiánya) tényezők.",
+  "section": "11.2",
+  "star": true,
+  "concepts": [
+   [
+    "külső"
+   ],
+   [
+    "belső"
+   ],
+   [
+    "halogatás",
+    "félbeszakítás"
+   ]
+  ]
+ },
+ {
+  "term": "Pareto-elv",
+  "definition": "az eredmények 80%-át a ráfordítás 20%-a határozza meg.",
+  "section": "11.5",
+  "star": true,
+  "concepts": [
+   [
+    "80%"
+   ],
+   [
+    "20%"
+   ]
+  ]
+ },
+ {
+  "term": "Halogatás",
+  "definition": "az egyetemisták 70–90%-a halogat; okai: önszervezés hiánya, elkerülés.",
+  "section": "11.7",
+  "star": true,
+  "concepts": [
+   [
+    "egyetemisták"
+   ],
+   [
+    "70–90",
+    "halogat"
+   ],
+   [
+    "önszervezés",
+    "elkerülés"
+   ]
+  ]
+ },
+ {
+  "term": "A/B/C prioritás",
+  "definition": "muszáj · meg kellene · jó lenne megtenni; csoporton belül rangsor (A1 … C3).",
+  "section": "11.4",
+  "concepts": [
+   [
+    "muszáj"
+   ],
+   [
+    "meg kellene"
+   ],
+   [
+    "jó lenne"
+   ]
+  ]
+ },
+ {
+  "term": "Időtérkép",
+  "definition": "168 óra mínusz a lekötött órák = a tanulásra fordítható idő.",
+  "section": "11.1",
+  "concepts": [
+   [
+    "168 óra"
+   ],
+   [
+    "lekötött"
+   ],
+   [
+    "tanulásra"
+   ]
+  ]
+ },
+ {
+  "term": "Pacsirta – bagoly",
+  "definition": "Metzig és Schuster (2003); kérdőív: 21–17 pacsirta, 16–11 köztes, 10–5 bagoly.",
+  "section": "11.6",
+  "concepts": [
+   [
+    "Metzig",
+    "Schuster"
+   ],
+   [
+    "kérdőív"
+   ],
+   [
+    "pacsirta"
+   ],
+   [
+    "bagoly"
+   ]
+  ]
+ },
+ {
+  "term": "Asszertív",
+  "definition": "„én is győzök – te is győzöl”; én-üzenet, tény ↔ vélemény, bizalmat kelt.",
+  "section": "12.1",
+  "star": true,
+  "concepts": [
+   [
+    "győzök"
+   ],
+   [
+    "én-üzenet"
+   ],
+   [
+    "bizalom"
+   ]
+  ]
+ },
+ {
+  "term": "Én-üzenet",
+  "definition": "a másik viselkedése (vagy következménye) által kiváltott saját érzés szóbeli megfogalmazása; elemei: Mikor te… · Én érzem… · A hatások… · Inkább…",
+  "section": "12.5",
+  "star": true,
+  "concepts": [
+   [
+    "viselkedés"
+   ],
+   [
+    "saját érzés"
+   ],
+   [
+    "megfogalmaz"
+   ]
+  ]
+ },
+ {
+  "term": "Rejtett te-üzenet",
+  "definition": "te-üzenet „úgy érzem…” álarcban; bűntudatot, védekezést kelt.",
+  "section": "12.6",
+  "star": true,
+  "concepts": [
+   [
+    "te-üzenet"
+   ],
+   [
+    "úgy érzem"
+   ],
+   [
+    "bűntudat",
+    "védekezés"
+   ]
+  ]
+ },
+ {
+  "term": "Asszertív jogok",
+  "definition": "Alberti és Emmons (1974), 11 jog; mindenki másnak is joga van hozzájuk.",
+  "section": "12.3",
+  "concepts": [
+   [
+    "Alberti",
+    "Emmons"
+   ],
+   [
+    "11 jog"
+   ],
+   [
+    "mindenki"
+   ]
+  ]
+ },
+ {
+  "term": "Gordon-módszer",
+  "definition": "erőszakmentes, vesztes nélküli konfliktusmegoldás; TET, PET, LET.",
+  "section": "12.5",
+  "concepts": [
+   [
+    "erőszakmentes"
+   ],
+   [
+    "vesztes nélküli"
+   ],
+   [
+    "konfliktus"
+   ]
+  ]
+ },
+ {
+  "term": "Passzív-agresszív",
+  "definition": "bosszút áll, de konfrontáció nélkül; nem bíznak benne.",
+  "section": "12.2",
+  "concepts": [
+   [
+    "bosszú"
+   ],
+   [
+    "konfrontáció nélkül"
+   ],
+   [
+    "nem bíznak"
+   ]
+  ]
+ },
+ {
+  "term": "Alacsony labda módszer",
+  "definition": "az elköteleződéshez akkor is tartjuk magunkat, ha a feltételek romlanak, a rejtett költségek kiderülnek; az elkötelezettség normáján alapul",
+  "section": "3.8",
+  "concepts": [
+   [
+    "elköteleződés"
+   ],
+   [
+    "feltételek romlanak"
+   ],
+   [
+    "rejtett költség"
+   ]
+  ]
+ },
+ {
+  "term": "Alapvető attribúciós hiba",
+  "definition": "a viselkedés szituációs okainak alábecsülése, túl nagy hangsúly a személyen",
+  "section": "7.7",
+  "concepts": [
+   [
+    "szituációs"
+   ],
+   [
+    "alábecsül"
+   ],
+   [
+    "személy"
+   ]
+  ]
+ },
+ {
+  "term": "Attribúció",
+  "definition": "a viselkedés okaira való következtetés",
+  "section": "7.6",
+  "concepts": [
+   [
+    "viselkedés"
+   ],
+   [
+    "ok"
+   ],
+   [
+    "következtet"
+   ]
+  ]
+ },
+ {
+  "term": "Azonosulás (személyes konformitás)",
+  "definition": "elismert személy vagy csoport véleményének követése",
+  "section": "3.5",
+  "concepts": [
+   [
+    "elismert személy",
+    "csoport"
+   ],
+   [
+    "vélemény"
+   ],
+   [
+    "követ"
+   ]
+  ]
+ },
+ {
+  "term": "Becsapott ajtó módszer",
+  "definition": "túl nagy kérés → visszautasítás → engedményként kisebb kérés; a viszonyosság normáján alapul",
+  "section": "3.8",
+  "concepts": [
+   [
+    "túl nagy kérés"
+   ],
+   [
+    "visszautasít"
+   ],
+   [
+    "kisebb kérés"
+   ],
+   [
+    "viszonyosság"
+   ]
+  ]
+ },
+ {
+  "term": "Behódolás (nyilvános konformitás)",
+  "definition": "engedelmeskedés a magánvélemény fenntartása mellett",
+  "section": "3.5",
+  "concepts": [
+   [
+    "engedelmeskedés"
+   ],
+   [
+    "magánvélemény"
+   ]
+  ]
+ },
+ {
+  "term": "Belső érvényesség",
+  "definition": "mennyire hordoz a kísérlet egyértelmű oksági információt",
+  "section": "6.5",
+  "concepts": [
+   [
+    "kísérlet"
+   ],
+   [
+    "oksági"
+   ],
+   [
+    "egyértelmű"
+   ]
+  ]
+ },
+ {
+  "term": "Belső motiváció",
+  "definition": "maga a tevékenység és a benne rejlő öröm a cél",
+  "section": "4.1",
+  "concepts": [
+   [
+    "tevékenység"
+   ],
+   [
+    "öröm"
+   ],
+   [
+    "cél"
+   ]
+  ]
+ },
+ {
+  "term": "BIRG (Basking in reflected glory)",
+  "definition": "sütkérezés egy közeli személy vagy csoport sikerében",
+  "section": "2.9",
+  "concepts": [
+   [
+    "közeli személy",
+    "csoport"
+   ],
+   [
+    "siker"
+   ],
+   [
+    "sütkérez"
+   ]
+  ]
+ },
+ {
+  "term": "Ceteris paribus",
+  "definition": "egyébként azonos feltételek mellett: egyetlen független változót befolyásolunk",
+  "section": "6.5",
+  "concepts": [
+   [
+    "azonos feltétel"
+   ],
+   [
+    "egyetlen"
+   ],
+   [
+    "független változó"
+   ]
+  ]
+ },
+ {
+  "term": "Csoportnorma",
+  "definition": "a csoport tagjai által helyesnek és követendőnek tartott gondolkodás-, érzés- vagy cselekvésmód",
+  "section": "3.5",
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "helyesnek",
+    "követendő"
+   ],
+   [
+    "gondolkodás",
+    "cselekvés"
+   ]
+  ]
+ },
+ {
+  "term": "Debriefing (lezáró beszélgetés)",
+  "definition": "a kísérlet utáni teljes tájékoztatás, a megtévesztés feltárása",
+  "section": "6.3",
+  "concepts": [
+   [
+    "kísérlet után"
+   ],
+   [
+    "tájékoztat"
+   ],
+   [
+    "megtévesztés"
+   ]
+  ]
+ },
+ {
+  "term": "Diszpozícionális attribúció",
+  "definition": "az ok belső tulajdonság, személyiségjegy, érték",
+  "section": "7.6",
+  "concepts": [
+   [
+    "belső"
+   ],
+   [
+    "tulajdonság",
+    "személyiség"
+   ]
+  ]
+ },
+ {
+  "term": "Domináns válasz",
+  "definition": "Zajonc szerint mások jelenlétében valószínűbb; könnyű feladatnál a jó, nehéznél a rossz",
+  "section": "3.3",
+  "concepts": [
+   [
+    "Zajonc"
+   ],
+   [
+    "mások jelenlét"
+   ],
+   [
+    "könnyű"
+   ],
+   [
+    "nehéz"
+   ]
+  ]
+ },
+ {
+  "term": "Eidetikus emlékezet",
+  "definition": "fényképszerű vizuális emlékezés az RTM-ben",
+  "section": "4.4",
+  "concepts": [
+   [
+    "fényképszerű"
+   ],
+   [
+    "vizuális"
+   ]
+  ]
+ },
+ {
+  "term": "Elsőbbségi hatás",
+  "definition": "az elsőként szerzett információ hat legjobban az összbenyomásra",
+  "section": "7.4",
+  "concepts": [
+   [
+    "első"
+   ],
+   [
+    "információ"
+   ],
+   [
+    "összbenyomás"
+   ]
+  ]
+ },
+ {
+  "term": "Elvárásjellemzők",
+  "definition": "a résztvevőkre ható társas elvárások, amelyek a kísérlet eredményét torzíthatják",
+  "section": "6.6",
+  "concepts": [
+   [
+    "elvárás"
+   ],
+   [
+    "résztvevő"
+   ],
+   [
+    "torzít"
+   ]
+  ]
+ },
+ {
+  "term": "Elvárt én",
+  "definition": "kinek kellene lennem magam vagy mások szerint (Higgins)",
+  "section": "2.10",
+  "concepts": [
+   [
+    "kellene"
+   ],
+   [
+    "mások",
+    "magam"
+   ]
+  ]
+ },
+ {
+  "term": "Empirikus tudomány",
+  "definition": "(közvetlen) érzékszervi tapasztalatból von le következtetéseket",
+  "section": "6.5",
+  "concepts": [
+   [
+    "érzékszervi",
+    "tapasztalat"
+   ],
+   [
+    "következtetés"
+   ]
+  ]
+ },
+ {
+  "term": "Én-komplexitás",
+  "definition": "a kidolgozott én-aspektusok száma, diverzitása (Linville, 1985)",
+  "section": "2.4",
+  "concepts": [
+   [
+    "én-aspektus"
+   ],
+   [
+    "száma"
+   ],
+   [
+    "diverzitás",
+    "sokfélesége"
+   ]
+  ]
+ },
+ {
+  "term": "Énséma",
+  "definition": "énfogalmaink együttese",
+  "section": "7.3",
+  "concepts": [
+   [
+    "énfogalom"
+   ],
+   [
+    "együttese"
+   ]
+  ]
+ },
+ {
+  "term": "Explicit memória",
+  "definition": "tények tárolása",
+  "section": "4.3",
+  "concepts": [
+   [
+    "tény"
+   ],
+   [
+    "tárol"
+   ]
+  ]
+ },
+ {
+  "term": "Fixáció",
+  "definition": "megállás olvasás közben; cél az egy fixációval átfogott betűszám növelése",
+  "section": "5.4",
+  "concepts": [
+   [
+    "megállás"
+   ],
+   [
+    "fixáció",
+    "betű"
+   ],
+   [
+    "növel"
+   ]
+  ]
+ },
+ {
+  "term": "Fogalomtérkép (mind map)",
+  "definition": "központi képből ágazó, kulcsszavas, hierarchikus ábra",
+  "section": "5.6",
+  "concepts": [
+   [
+    "központi"
+   ],
+   [
+    "kulcsszó"
+   ],
+   [
+    "hierarchikus"
+   ]
+  ]
+ },
+ {
+  "term": "Függő változó",
+  "definition": "okozat; mérjük",
+  "section": "6.5",
+  "concepts": [
+   [
+    "okozat"
+   ],
+   [
+    "mérjük"
+   ]
+  ]
+ },
+ {
+  "term": "Független változó",
+  "definition": "ok; manipuláljuk",
+  "section": "6.5",
+  "concepts": [
+   [
+    "ok"
+   ],
+   [
+    "manipulál"
+   ]
+  ]
+ },
+ {
+  "term": "Gyorsolvasás",
+  "definition": "olvasási sebesség > 250 szó/perc",
+  "section": "5.4",
+  "concepts": [
+   [
+    "250"
+   ],
+   [
+    "szó"
+   ],
+   [
+    "perc"
+   ]
+  ]
+ },
+ {
+  "term": "HTM (hosszú távú memória)",
+  "definition": "percektől évekig; jelentés alapú kódolás",
+  "section": "4.6",
+  "concepts": [
+   [
+    "perc",
+    "év"
+   ],
+   [
+    "jelentés"
+   ]
+  ]
+ },
+ {
+  "term": "Holdudvar-hatás",
+  "definition": "egy észlelt tulajdonsághoz konzisztensnek tűnő továbbiakat kapcsolunk",
+  "section": "7.5",
+  "concepts": [
+   [
+    "tulajdonság"
+   ],
+   [
+    "konzisztens",
+    "összeillő"
+   ],
+   [
+    "kapcsol"
+   ]
+  ]
+ },
+ {
+  "term": "I (megismerő én)",
+  "definition": "szubjektum, aktív cselekvő, folyamat",
+  "section": "2.2",
+  "concepts": [
+   [
+    "szubjektum"
+   ],
+   [
+    "cselekvő"
+   ],
+   [
+    "folyamat"
+   ]
+  ]
+ },
+ {
+  "term": "Ideális én",
+  "definition": "ki szeretnék lenni (Higgins); promóciófókusz",
+  "section": "2.10",
+  "concepts": [
+   [
+    "szeretnék lenni"
+   ],
+   [
+    "promóció"
+   ]
+  ]
+ },
+ {
+  "term": "Ideológiai igazolás",
+  "definition": "a cselekedetet indokoló és legitimáló narratíva",
+  "section": "3.11",
+  "concepts": [
+   [
+    "cselekedet"
+   ],
+   [
+    "indokol",
+    "legitimál"
+   ],
+   [
+    "narratíva"
+   ]
+  ]
+ },
+ {
+  "term": "Illuzórikus korreláció",
+  "definition": "korreláció feltételezése, ahol nincs vagy kisebb",
+  "section": "7.12",
+  "concepts": [
+   [
+    "korreláció"
+   ],
+   [
+    "nincs",
+    "kisebb"
+   ]
+  ]
+ },
+ {
+  "term": "Implicit memória",
+  "definition": "készségek, explicit szabályismeret nélkül",
+  "section": "4.3",
+  "concepts": [
+   [
+    "készség"
+   ],
+   [
+    "szabályismeret nélkül"
+   ]
+  ]
+ },
+ {
+  "term": "Implikált személyiségelméletek",
+  "definition": "korlátozott információból alkotott első benyomás mintái, torzításai",
+  "section": "7.9",
+  "concepts": [
+   [
+    "korlátozott információ"
+   ],
+   [
+    "első benyomás"
+   ]
+  ]
+ },
+ {
+  "term": "Informált beleegyezés elve",
+  "definition": "előzetes tájékoztatás a részvételi döntést befolyásoló vonatkozásokról",
+  "section": "6.2",
+  "concepts": [
+   [
+    "előzetes"
+   ],
+   [
+    "tájékoztat"
+   ],
+   [
+    "részvétel"
+   ]
+  ]
+ },
+ {
+  "term": "Kontrollcsoport",
+  "definition": "minden hatásnak kitéve a (vélt) független változó kivételével",
+  "section": "6.5",
+  "concepts": [
+   [
+    "kivéve"
+   ],
+   [
+    "független változó"
+   ]
+  ]
+ },
+ {
+  "term": "Konformitás",
+  "definition": "igazodás az észlelt csoportnormához",
+  "section": "3.5",
+  "concepts": [
+   [
+    "igazod",
+    "alkalmazkod"
+   ],
+   [
+    "csoportnorma"
+   ]
+  ]
+ },
+ {
+  "term": "Korrelációs együttható (r)",
+  "definition": "előjele az irány, nagysága (0–1) a szorosság",
+  "section": "6.7",
+  "concepts": [
+   [
+    "irány"
+   ],
+   [
+    "szorosság",
+    "erősség"
+   ],
+   [
+    "előjel"
+   ]
+  ]
+ },
+ {
+  "term": "Külső érvényesség",
+  "definition": "mennyire általánosíthatók az eredmények",
+  "section": "6.5",
+  "concepts": [
+   [
+    "általánosít"
+   ],
+   [
+    "eredmény"
+   ]
+  ]
+ },
+ {
+  "term": "Külső motiváció",
+  "definition": "kézzelfogható cél, nyereség elérése",
+  "section": "4.1",
+  "concepts": [
+   [
+    "kézzelfogható",
+    "nyereség"
+   ],
+   [
+    "cél"
+   ]
+  ]
+ },
+ {
+  "term": "Külső változó",
+  "definition": "potenciális hibaforrás; állandó értéken kontrolláljuk",
+  "section": "6.5",
+  "concepts": [
+   [
+    "hibaforrás"
+   ],
+   [
+    "állandó",
+    "kontrollál"
+   ]
+  ]
+ },
+ {
+  "term": "Kvalitatív kutatás",
+  "definition": "a jelenségek egyediségét megőrző, kontextusba ágyazott leírás (Szokolszky)",
+  "section": "6.9",
+  "concepts": [
+   [
+    "egyediség"
+   ],
+   [
+    "kontextus"
+   ],
+   [
+    "leírás"
+   ]
+  ]
+ },
+ {
+  "term": "Kvázi- (természetes) kísérlet",
+  "definition": "természetes közeg, a független változót nem a kutató manipulálja",
+  "section": "6.6",
+  "concepts": [
+   [
+    "természetes"
+   ],
+   [
+    "független változó"
+   ],
+   [
+    "nem a kutató"
+   ]
+  ]
+ },
+ {
+  "term": "Laborkísérlet",
+  "definition": "mesterséges környezet, a kutató manipulál",
+  "section": "6.6",
+  "concepts": [
+   [
+    "mesterséges"
+   ],
+   [
+    "kutató"
+   ],
+   [
+    "manipulál"
+   ]
+  ]
+ },
+ {
+  "term": "Lake Wobegon-hatás",
+  "definition": "az átlagnál jobbnak gondoljuk magunkat",
+  "section": "2.7",
+  "concepts": [
+   [
+    "átlag"
+   ],
+   [
+    "jobbnak"
+   ],
+   [
+    "magunk"
+   ]
+  ]
+ },
+ {
+  "term": "Látszatkorreláció",
+  "definition": "két (ritka) esemény együttjárásának túlbecsülése",
+  "section": "7.10",
+  "concepts": [
+   [
+    "ritka"
+   ],
+   [
+    "együttjárás"
+   ],
+   [
+    "túlbecsül"
+   ]
+  ]
+ },
+ {
+  "term": "Lehetséges selfek",
+  "definition": "az én jövőbeli képe: célok + elérésük módja",
+  "section": "2.4",
+  "concepts": [
+   [
+    "jövő"
+   ],
+   [
+    "cél"
+   ],
+   [
+    "elérés"
+   ]
+  ]
+ },
+ {
+  "term": "ME (megismert én)",
+  "definition": "objektum, az énről szerzett ismeretek, struktúra",
+  "section": "2.2",
+  "concepts": [
+   [
+    "objektum"
+   ],
+   [
+    "ismeret"
+   ],
+   [
+    "struktúra"
+   ]
+  ]
+ },
+ {
+  "term": "Megtévesztés",
+  "definition": "a kísérlet valódi céljának elhallgatása; „tulajdonképpen hazugság”",
+  "section": "6.2",
+  "concepts": [
+   [
+    "cél"
+   ],
+   [
+    "elhallgat"
+   ],
+   [
+    "kísérlet"
+   ]
+  ]
+ },
+ {
+  "term": "Minimális ártalom elve",
+  "definition": "a fizikai és mentális ártalmak minimalizálása",
+  "section": "6.2",
+  "concepts": [
+   [
+    "fizikai"
+   ],
+   [
+    "mentális"
+   ],
+   [
+    "minimaliz",
+    "legkisebb"
+   ]
+  ]
+ },
+ {
+  "term": "MURDER",
+  "definition": "Mood, Understand, Recall, Digest, Expand, Review",
+  "section": "4.9",
+  "concepts": [
+   [
+    "Mood"
+   ],
+   [
+    "Understand"
+   ],
+   [
+    "Recall"
+   ],
+   [
+    "Digest"
+   ],
+   [
+    "Expand"
+   ],
+   [
+    "Review"
+   ]
+  ]
+ },
+ {
+  "term": "Munkamemória",
+  "definition": "az RTM mint a gondolkodás mentális munkatere",
+  "section": "4.4",
+  "concepts": [
+   [
+    "RTM",
+    "rövid távú"
+   ],
+   [
+    "mentális",
+    "gondolkodás"
+   ],
+   [
+    "munkatér"
+   ]
+  ]
+ },
+ {
+  "term": "Nem-események",
+  "definition": "a meg sem történt események (a 2 × 2-es tábla „D” rovata), amelyeket nem veszünk figyelembe",
+  "section": "7.11",
+  "concepts": [
+   [
+    "meg sem történt"
+   ],
+   [
+    "nem vesz figyelembe"
+   ]
+  ]
+ },
+ {
+  "term": "Önattribúció",
+  "definition": "saját viselkedésünk okainak kikövetkeztetése, hasonló hibákkal",
+  "section": "7.8",
+  "concepts": [
+   [
+    "viselkedés"
+   ],
+   [
+    "ok"
+   ],
+   [
+    "kikövetkeztet"
+   ]
+  ]
+ },
+ {
+  "term": "Önbeteljesítő jóslat",
+  "definition": "elvárás → viselkedés → válasz → megerősödő elvárás",
+  "section": "7.14",
+  "concepts": [
+   [
+    "elvárás"
+   ],
+   [
+    "viselkedés"
+   ],
+   [
+    "válasz"
+   ],
+   [
+    "megerősít"
+   ]
+  ]
+ },
+ {
+  "term": "Önkiszolgáló torzítás",
+  "definition": "siker: belső ok; kudarc: külső ok",
+  "section": "7.8",
+  "concepts": [
+   [
+    "siker"
+   ],
+   [
+    "belső"
+   ],
+   [
+    "kudarc"
+   ],
+   [
+    "külső"
+   ]
+  ]
+ },
+ {
+  "term": "PQRST / PQ4R",
+  "definition": "Preview, Question, Read, Self recitation, Test / Preview, Question, Read, Reflect, Recite, Review",
+  "section": "4.9",
+  "concepts": [
+   [
+    "Preview"
+   ],
+   [
+    "Question"
+   ],
+   [
+    "Read"
+   ],
+   [
+    "Review",
+    "Test"
+   ]
+  ]
+ },
+ {
+  "term": "Prevenciófókusz",
+  "definition": "az elvárt énhez kötődik; büntetés elkerülése",
+  "section": "2.10",
+  "concepts": [
+   [
+    "elvárt én"
+   ],
+   [
+    "büntetés"
+   ],
+   [
+    "elkerül"
+   ]
+  ]
+ },
+ {
+  "term": "Promóciófókusz",
+  "definition": "az ideális énhez kötődik; jutalom elérése",
+  "section": "2.10",
+  "concepts": [
+   [
+    "ideális én"
+   ],
+   [
+    "jutalom"
+   ],
+   [
+    "elér"
+   ]
+  ]
+ },
+ {
+  "term": "Pygmalion hatás",
+  "definition": "a tanár elvárásai az elvárt teljesítményt hívják elő",
+  "section": "7.14",
+  "concepts": [
+   [
+    "tanár"
+   ],
+   [
+    "elvárás"
+   ],
+   [
+    "teljesítmény"
+   ]
+  ]
+ },
+ {
+  "term": "Regresszió",
+  "definition": "visszatérés a már elolvasottra",
+  "section": "5.1",
+  "concepts": [
+   [
+    "visszatér"
+   ],
+   [
+    "elolvasott"
+   ]
+  ]
+ },
+ {
+  "term": "RTM (rövid távú memória)",
+  "definition": "mp-ektől percekig, főként akusztikus kódolás, 7 ± 2 egység",
+  "section": "4.4",
+  "concepts": [
+   [
+    "mp",
+    "másodperc"
+   ],
+   [
+    "akusztikus"
+   ],
+   [
+    "7"
+   ]
+  ]
+ },
+ {
+  "term": "Selfdiszkrepancia-elmélet",
+  "definition": "az aktuális én eltérése az ideálistól / elvárttól (Higgins, 1997)",
+  "section": "2.10",
+  "concepts": [
+   [
+    "aktuális"
+   ],
+   [
+    "ideális"
+   ],
+   [
+    "elvárt"
+   ],
+   [
+    "eltérés"
+   ]
+  ]
+ },
+ {
+  "term": "Séma",
+  "definition": "emberek, tárgyak, helyzetek osztályainak mentális reprezentációja",
+  "section": "7.3",
+  "concepts": [
+   [
+    "mentális reprezentáció"
+   ],
+   [
+    "osztály"
+   ]
+  ]
+ },
+ {
+  "term": "Személyiségi jogok elve",
+  "definition": "a résztvevők személyiségi jogainak tisztelete",
+  "section": "6.2",
+  "concepts": [
+   [
+    "résztvevő"
+   ],
+   [
+    "jog"
+   ],
+   [
+    "tisztelet"
+   ]
+  ]
+ },
+ {
+  "term": "Szituációs attribúció",
+  "definition": "az ok kívül, a környezetben van",
+  "section": "7.6",
+  "concepts": [
+   [
+    "kívül",
+    "külső"
+   ],
+   [
+    "környezet"
+   ]
+  ]
+ },
+ {
+  "term": "Szociálpszichológia",
+  "definition": "a társas viselkedés tudománya (Allport, 1985)",
+  "section": "6.4",
+  "concepts": [
+   [
+    "társas viselkedés"
+   ],
+   [
+    "tudomány"
+   ]
+  ]
+ },
+ {
+  "term": "Szubvokalizáció",
+  "definition": "a szavak gondolatban való kimondása olvasás közben",
+  "section": "5.1",
+  "concepts": [
+   [
+    "szavak"
+   ],
+   [
+    "gondolat"
+   ],
+   [
+    "kimond"
+   ]
+  ]
+ },
+ {
+  "term": "Szurkoló-hatás (pompomlány effektus)",
+  "definition": "csoportban vonzóbbnak tűnünk",
+  "section": "7.5",
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "vonzóbb"
+   ]
+  ]
+ },
+ {
+  "term": "Sztereotípia",
+  "definition": "személyek csoportjairól alkotott séma; az együttjárások elmélete",
+  "section": "7.11",
+  "concepts": [
+   [
+    "csoport"
+   ],
+   [
+    "séma"
+   ],
+   [
+    "együttjárás"
+   ]
+  ]
+ },
+ {
+  "term": "Társas facilitáció / inhibíció",
+  "definition": "mások jelenlétében javuló / romló teljesítmény",
+  "section": "3.2",
+  "concepts": [
+   [
+    "mások jelenlét"
+   ],
+   [
+    "javul"
+   ],
+   [
+    "roml"
+   ]
+  ]
+ },
+ {
+  "term": "Társas összehasonlítás",
+  "definition": "a self összevetése másokkal; lefelé vagy felfelé",
+  "section": "2.5",
+  "concepts": [
+   [
+    "összevet",
+    "hasonlít"
+   ],
+   [
+    "másokkal"
+   ],
+   [
+    "lefelé",
+    "felfelé"
+   ]
+  ]
+ },
+ {
+  "term": "Terepkísérlet",
+  "definition": "természetes közeg, a kutató manipulál",
+  "section": "6.6",
+  "concepts": [
+   [
+    "természetes"
+   ],
+   [
+    "kutató"
+   ],
+   [
+    "manipulál"
+   ]
+  ]
+ },
+ {
+  "term": "Tömbösítés",
+  "definition": "az RTM-egységek méretének növelése",
+  "section": "4.4",
+  "concepts": [
+   [
+    "egység"
+   ],
+   [
+    "méret"
+   ],
+   [
+    "növel"
+   ]
+  ]
+ },
+ {
+  "term": "Véletlen besorolás",
+  "definition": "az alanyok azonos eséllyel kerülnek bármelyik változatba",
+  "section": "6.5",
+  "concepts": [
+   [
+    "azonos",
+    "egyforma"
+   ],
+   [
+    "eséllyel",
+    "esély"
+   ],
+   [
+    "változat",
+    "csoport"
+   ]
+  ]
+ },
+ {
+  "term": "Viszonyosság normája",
+  "definition": "viszonozzuk a kedvességet, szívességet",
+  "section": "3.8",
+  "concepts": [
+   [
+    "viszonoz"
+   ],
+   [
+    "kedvesség",
+    "szívesség"
+   ]
+  ]
+ },
+ {
+  "term": "Vokalizáció",
+  "definition": "hangos olvasás, mormolás",
+  "section": "5.1",
+  "concepts": [
+   [
+    "hangos"
+   ],
+   [
+    "olvas",
+    "mormol"
+   ]
+  ]
+ },
+ {
+  "term": "William James (1890)",
+  "definition": "The Principles of Psychology – „The Consciousness of Self”; az I (megismerő) és a ME (megismert) én megkülönböztetése",
+  "section": "2.1",
+  "concepts": [
+   [
+    "Principles",
+    "Consciousness",
+    "Psychology"
+   ],
+   [
+    "megismerő"
+   ],
+   [
+    "megismert"
+   ]
+  ]
+ },
+ {
+  "term": "Linville (1985)",
+  "definition": "Én-komplexitás: a kidolgozott én-aspektusok száma és diverzitása; drágább működtetni, de védettebbé tesz",
+  "section": "2.4",
+  "concepts": [
+   [
+    "én-komplexitás"
+   ],
+   [
+    "diverzitás",
+    "száma"
+   ],
+   [
+    "védett"
+   ]
+  ]
+ },
+ {
+  "term": "Higgins (1997)",
+  "definition": "Selfdiszkrepancia-elmélet: aktuális–ideális → csalódottság (promóció); aktuális–elvárt → szorongás (prevenció)",
+  "section": "2.10",
+  "concepts": [
+   [
+    "selfdiszkrepancia"
+   ],
+   [
+    "csalódott",
+    "promóció"
+   ],
+   [
+    "szorongás",
+    "prevenció"
+   ]
+  ]
+ },
+ {
+  "term": "A self négy szintje",
+  "definition": "testi/fizikai · belső/spirituális · személyközi/társas · társadalmi",
+  "section": "2.3",
+  "concepts": [
+   [
+    "testi",
+    "fizikai"
+   ],
+   [
+    "belső",
+    "spirituális"
+   ],
+   [
+    "társas"
+   ],
+   [
+    "társadalmi"
+   ]
+  ]
+ },
+ {
+  "term": "Az önismeret négy forrása",
+  "definition": "saját viselkedés megfigyelése · saját érzések, gondolatok · társas visszajelzés · társas összehasonlítás",
+  "section": "2.5",
+  "concepts": [
+   [
+    "viselkedés"
+   ],
+   [
+    "érzés",
+    "gondolat"
+   ],
+   [
+    "visszajelzés"
+   ],
+   [
+    "összehasonlítás"
+   ]
+  ]
+ },
+ {
+  "term": "Az önértékelés négy lehetséges célja",
+  "definition": "pontos énkép · stabil énkép · pozitív énkép (lefelé hasonlítás) · fejlődés (felfelé hasonlítás)",
+  "section": "2.6",
+  "concepts": [
+   [
+    "pontos"
+   ],
+   [
+    "stabil"
+   ],
+   [
+    "pozitív"
+   ],
+   [
+    "fejlődés"
+   ]
+  ]
+ },
+ {
+  "term": "Norman Triplett (1898)",
+  "definition": "Úszók és biciklisták jobban teljesítenek ellenfeleikkel versenyezve, mint egyedül",
+  "section": "3.2",
+  "concepts": [
+   [
+    "úszó",
+    "bicikli"
+   ],
+   [
+    "ellenfél",
+    "verseny"
+   ]
+  ]
+ },
+ {
+  "term": "Henry Allport (1924)",
+  "definition": "Névírás, illetve a név betűi visszafelé, számokkal váltva – egyedül kevesebbet hibáznak",
+  "section": "3.2",
+  "concepts": [
+   [
+    "névírás",
+    "név"
+   ],
+   [
+    "egyedül"
+   ],
+   [
+    "kevesebb hiba"
+   ]
+  ]
+ },
+ {
+  "term": "Zajonc (1965)",
+  "definition": "Motivációs-drive elmélet: mások jelenléte → arousal → drive → a domináns válasz valószínűsége nő",
+  "section": "3.3",
+  "concepts": [
+   [
+    "arousal",
+    "drive"
+   ],
+   [
+    "domináns válasz"
+   ]
+  ]
+ },
+ {
+  "term": "Baron (1978)",
+  "definition": "Figyelemelmélet: a társak elvonják a figyelem egy részét; a beszűkült figyelem csak begyakorolt feladathoz elég",
+  "section": "3.3",
+  "concepts": [
+   [
+    "figyelem"
+   ],
+   [
+    "elvon"
+   ],
+   [
+    "begyakorolt"
+   ]
+  ]
+ },
+ {
+  "term": "Asch (1951)",
+  "definition": "Konformitás – vonalhossz-becslés; 75% legalább 1-szer, 50% legalább 6-szor konform, 25% végig ellenáll; 3 beépítettnél nő meg",
+  "section": "3.4",
+  "concepts": [
+   [
+    "konformitás"
+   ],
+   [
+    "vonalhossz",
+    "vonal"
+   ],
+   [
+    "75%",
+    "beépített"
+   ]
+  ]
+ },
+ {
+  "term": "Milgram (1963, Yale)",
+  "definition": "Engedelmesség – „memóriakísérlet”, 15 V-os lépések 450 V-ig; 65% a végsőkig",
+  "section": "3.9",
+  "concepts": [
+   [
+    "engedelmesség"
+   ],
+   [
+    "450 V",
+    "áramütés"
+   ],
+   [
+    "65%"
+   ]
+  ]
+ },
+ {
+  "term": "Az engedelmesség négy tényezője (Milgram)",
+  "definition": "fizikai közelség/távolság · felügyelet · a helyzet fokozatos elfajulása · ideológiai igazolás",
+  "section": "3.11",
+  "concepts": [
+   [
+    "közelség",
+    "távolság"
+   ],
+   [
+    "felügyelet"
+   ],
+   [
+    "fokozatos"
+   ],
+   [
+    "ideológi"
+   ]
+  ]
+ },
+ {
+  "term": "Hannah Arendt",
+  "definition": "„A gonosz banalitása” – az Eichmann-per (1961) kapcsán",
+  "section": "3.9",
+  "concepts": [
+   [
+    "banalitás"
+   ],
+   [
+    "Eichmann"
+   ]
+  ]
+ },
+ {
+  "term": "Le Jeu de mort (2010)",
+  "definition": "France 2 – Milgram tévés vetélkedőnek álcázva; 80 résztvevő 82%-a az utolsó kapcsolóig; „kamera-hatás”",
+  "section": "3.12",
+  "concepts": [
+   [
+    "tévé",
+    "vetélkedő"
+   ],
+   [
+    "82%"
+   ],
+   [
+    "utolsó"
+   ]
+  ]
+ },
+ {
+  "term": "Nővér-kísérlet",
+  "definition": "Telefonos „orvos”: 20 mg Astroten (max. 10 mg) – a nővérek 95%-a előkészíti (placebo)",
+  "section": "3.12",
+  "concepts": [
+   [
+    "telefon",
+    "orvos"
+   ],
+   [
+    "Astroten",
+    "gyógyszer"
+   ],
+   [
+    "95%"
+   ]
+  ]
+ },
+ {
+  "term": "A három norma (2. EA)",
+  "definition": "viszonyosság (becsapott ajtó) · elkötelezettség (alacsony labda) · engedelmeskedés",
+  "section": "3.8",
+  "concepts": [
+   [
+    "viszonyosság"
+   ],
+   [
+    "elkötelezettség"
+   ],
+   [
+    "engedelmeskedés"
+   ]
+  ]
+ },
+ {
+  "term": "Az emlékezet három szakasza",
+  "definition": "kódolás → tárolás → előhívás",
+  "section": "4.3",
+  "concepts": [
+   [
+    "kódolás"
+   ],
+   [
+    "tárolás"
+   ],
+   [
+    "előhívás"
+   ]
+  ]
+ },
+ {
+  "term": "Az emlékezet fejlesztésének öt eszköze",
+  "definition": "tömbösítés · szervezés · képzelet a kódolásban · feldolgozás mélysége · előhívás gyakorlása",
+  "section": "4.7",
+  "concepts": [
+   [
+    "tömbösítés"
+   ],
+   [
+    "szervezés"
+   ],
+   [
+    "képzelet"
+   ],
+   [
+    "mélység"
+   ],
+   [
+    "előhívás"
+   ]
+  ]
+ },
+ {
+  "term": "Az eredményes tanulás öt eleme",
+  "definition": "motiváció · szervezés/önszervezés · stílus és környezet · alapkészségek · tanulási módszerek, stratégiák",
+  "section": "4.2",
+  "concepts": [
+   [
+    "motiváció"
+   ],
+   [
+    "szervezés"
+   ],
+   [
+    "környezet"
+   ],
+   [
+    "alapkészség"
+   ],
+   [
+    "módszer",
+    "stratégia"
+   ]
+  ]
+ },
+ {
+  "term": "RTM vs. HTM kódolása",
+  "definition": "RTM: főként akusztikus · HTM: főként jelentés alapú",
+  "section": "4.4",
+  "concepts": [
+   [
+    "akusztikus"
+   ],
+   [
+    "jelentés"
+   ]
+  ]
+ },
+ {
+  "term": "RTM vs. HTM felejtése",
+  "definition": "RTM: kiszorítás · HTM: az információ elvesztése vagy a felidézés hibája",
+  "section": "4.4",
+  "concepts": [
+   [
+    "kiszorítás"
+   ],
+   [
+    "elvesz",
+    "felidézés"
+   ]
+  ]
+ },
+ {
+  "term": "A nyolc rossz olvasási szokás",
+  "definition": "vokalizáció · szubvokalizáció · ujjal kísérés · egyenkénti szóolvasás · regresszió · sorváltási keresgélés · mindig azonos sebesség · ismeretlen szavak",
+  "section": "5.1",
+  "concepts": [
+   [
+    "vokalizáció"
+   ],
+   [
+    "szubvokalizáció"
+   ],
+   [
+    "regresszió"
+   ],
+   [
+    "ujj"
+   ]
+  ]
+ },
+ {
+  "term": "A hét olvasási fajta",
+  "definition": "átfutás · részletes (feltáró, aktív) · böngészés · fürkészés · kiragadás · kritikus · olvasás a tanulás szándékával (min. 3 olvasás)",
+  "section": "5.3",
+  "concepts": [
+   [
+    "átfutás"
+   ],
+   [
+    "böngészés"
+   ],
+   [
+    "fürkészés"
+   ],
+   [
+    "kritikus"
+   ]
+  ]
+ },
+ {
+  "term": "A fogalomtérkép-készítés 8 lépése",
+  "definition": "előkészületek · térkép · kapcsolódási pontok, szabad asszociáció · áttekintés · inkubáció (szünet) · újabb áttekintés · második, lineáris térkép · megvalósítás, értékelő összegzés",
+  "section": "5.7",
+  "concepts": [
+   [
+    "előkészület"
+   ],
+   [
+    "asszociáció"
+   ],
+   [
+    "inkubáció",
+    "szünet"
+   ],
+   [
+    "áttekintés"
+   ]
+  ]
+ },
+ {
+  "term": "Block, Gambrell és Pressley vs. Rand",
+  "definition": "A jó olvasó két leírása (2. GY, dia 6 és 7)",
+  "section": "5.2",
+  "concepts": [
+   [
+    "jó olvasó"
+   ],
+   [
+    "leírás"
+   ]
+  ]
+ },
+ {
+  "term": "Jerry Burger (2009)",
+  "definition": "Milgram etikus replikációja: előszűrés, kiszállás biztosítása (50 $), igazsággal kezdődő debriefing, 150 V-ig; 70% engedelmes, nők és férfiak egyaránt",
+  "section": "6.3",
+  "concepts": [
+   [
+    "Milgram",
+    "replikáció"
+   ],
+   [
+    "150 V"
+   ],
+   [
+    "70%"
+   ]
+  ]
+ },
+ {
+  "term": "Az etikai alapelvek (3)",
+  "definition": "minimális ártalom · informált beleegyezés · személyiségi jogok",
+  "section": "6.2",
+  "concepts": [
+   [
+    "minimális ártalom"
+   ],
+   [
+    "beleegyezés"
+   ],
+   [
+    "személyiségi jog"
+   ]
+  ]
+ },
+ {
+  "term": "Szociálpszichológia (Allport, 1985)",
+  "definition": "A társas viselkedés tudománya: hogyan befolyásolják más emberek az egyén gondolatait, érzéseit, viselkedését",
+  "section": "6.4",
+  "concepts": [
+   [
+    "társas viselkedés"
+   ],
+   [
+    "gondolat",
+    "érzés"
+   ],
+   [
+    "befolyás"
+   ]
+  ]
+ },
+ {
+  "term": "Muzafer és Carolyn Sherif",
+  "definition": "Terepkísérlet gyerekekkel (a dia terepkísérlet-példája)",
+  "section": "6.6",
+  "concepts": [
+   [
+    "terepkísérlet"
+   ],
+   [
+    "gyerek"
+   ]
+  ]
+ },
+ {
+  "term": "Szokolszky",
+  "definition": "A kvalitatív kutatás meghatározása: a jelenségek egyediségét megőrző, kontextusba ágyazott leírás és megértés",
+  "section": "6.9",
+  "concepts": [
+   [
+    "kvalitatív"
+   ],
+   [
+    "egyediség"
+   ],
+   [
+    "kontextus"
+   ]
+  ]
+ },
+ {
+  "term": "Rorschach-teszt",
+  "definition": "Projektív (de klinikai, nem szociálpszichológiai) teszt: 10 szimmetrikus tintapaca; csak kiképzett szakember veheti fel",
+  "section": "6.8",
+  "concepts": [
+   [
+    "projektív"
+   ],
+   [
+    "tintapaca",
+    "10"
+   ],
+   [
+    "szakember"
+   ]
+  ]
+ },
+ {
+  "term": "Fél-projektív teszt",
+  "definition": "Van némi kontextus, de aluldefiniált az inger: rajzértelmezés, mondatbefejezés, képrendezés",
+  "section": "6.8",
+  "concepts": [
+   [
+    "kontextus"
+   ],
+   [
+    "aluldefiniált"
+   ],
+   [
+    "rajz",
+    "mondatbefejezés"
+   ]
+  ]
+ },
+ {
+  "term": "Rosenhan (1973)",
+  "definition": "Problémamentes „álbetegek” 12 pszichiátriai intézetben; átlag 2 hét, nem leplezték le őket",
+  "section": "7.1",
+  "concepts": [
+   [
+    "álbeteg"
+   ],
+   [
+    "pszichiátri"
+   ],
+   [
+    "nem leplez"
+   ]
+  ]
+ },
+ {
+  "term": "Luchins (1957) – Jóska",
+  "definition": "Elsőbbségi hatás: barátságos rész elöl 78%, hátul 18%; csak első fele 95%, csak második 3%",
+  "section": "7.4",
+  "concepts": [
+   [
+    "elsőbbségi"
+   ],
+   [
+    "78%",
+    "barátságos"
+   ]
+  ]
+ },
+ {
+  "term": "Walker és Vul (2013)",
+  "definition": "Szurkoló-hatás: ugyanazok az arcok csoportképen vonzóbbak",
+  "section": "7.5",
+  "concepts": [
+   [
+    "arc"
+   ],
+   [
+    "csoportkép"
+   ],
+   [
+    "vonzóbb"
+   ]
+  ]
+ },
+ {
+  "term": "Jones és Harris (1967)",
+  "definition": "Castro-esszék: pénzfeldobásnál is az író attitűdjének tulajdonították – alapvető attribúciós hiba",
+  "section": "7.7",
+  "concepts": [
+   [
+    "Castro",
+    "esszé"
+   ],
+   [
+    "alapvető attribúciós hiba"
+   ]
+  ]
+ },
+ {
+  "term": "Ross, Amabile és Steinmetz (1977)",
+  "definition": "Kvízjáték: a kérdezők tudását túlbecsülték – alapvető attribúciós hiba",
+  "section": "7.7",
+  "concepts": [
+   [
+    "kvíz",
+    "kérdező"
+   ],
+   [
+    "túlbecsül"
+   ],
+   [
+    "attribúció"
+   ]
+  ]
+ },
+ {
+  "term": "Walster (1966)",
+  "definition": "A következmények súlyosságának hatása: súlyos következménynél nagyobbnak tűnik a felelősség",
+  "section": "7.8",
+  "concepts": [
+   [
+    "következmény"
+   ],
+   [
+    "súlyos"
+   ],
+   [
+    "felelősség"
+   ]
+  ]
+ },
+ {
+  "term": "Chapman (1967)",
+  "definition": "Szópárok: az asszociált és a feltűnő párok gyakoriságát túlbecsülték – illuzórikus korreláció",
+  "section": "7.12",
+  "concepts": [
+   [
+    "szópár"
+   ],
+   [
+    "feltűnő",
+    "asszociált"
+   ],
+   [
+    "illuzórikus"
+   ]
+  ]
+ },
+ {
+  "term": "Snyder, Tanke és Berscheid (1977)",
+  "definition": "Telefonos interjú „szép”/„kevésbé szép” lánnyal – önbeteljesítő jóslat",
+  "section": "7.14",
+  "concepts": [
+   [
+    "telefon",
+    "interjú"
+   ],
+   [
+    "szép"
+   ],
+   [
+    "önbeteljesítő"
+   ]
+  ]
+ },
+ {
+  "term": "Sztereotípia-fenyegetés",
+  "definition": "Csak az összegző dián: a sztereotípiák azokat is befolyásolják, akik úgy érzik, megbélyegezhetik őket (meghatározás nélkül)",
+  "section": "7.13",
+  "concepts": [
+   [
+    "sztereotípia"
+   ],
+   [
+    "megbélyegez"
+   ]
+  ]
+ },
+ {
+  "term": "A 2 × 2-es tábla szabálya",
+  "definition": "A korrelációhoz mind a négy rovat kell; a hamis sztereotípia az „A” rovatra figyelésből és a „D” (nem-események) elhanyagolásából él",
+  "section": "7.11",
+  "concepts": [
+   [
+    "négy rovat"
+   ],
+   [
+    "korreláció"
+   ],
+   [
+    "A rovat",
+    "nem-esemény"
+   ]
+  ]
  }
 ]
